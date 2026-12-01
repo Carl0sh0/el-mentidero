@@ -15,7 +15,7 @@ Medio digital de política, Congreso y economía con datos verificados. *Se habl
 
 - Solo hechos comprobados. Cada noticia lleva sus fuentes; lo que viene de la prensa va atribuido («según…»).
 - Nunca se inventan citas ni cifras. Las estimaciones propias se marcan como tales y explican su método.
-- **Fotos**: solo con licencia que permita publicarlas (Wikimedia Commons, o «Pool Moncloa» citando la fuente). Nada copiado de webs de noticias ni de redes sociales sin permiso del autor.
+- **Fotos**: solo con licencia que permita publicarlas. Primero, fotos recientes de fuentes oficiales: Flickr de partidos e instituciones con licencia CC0 o CC BY (Vox España, Partido Popular Europeo, Parlamento de Andalucía…), «Pool Moncloa» e Irekia (Gobierno Vasco). Mirar la licencia en la ficha de cada foto: cambia de una foto a otra (el Flickr del PP publica ahora «todos los derechos reservados»; el del PSOE, CC BY-NC-ND, que no sirve). Nada con NC (no comercial) ni ND (sin recortes). Wikimedia Commons solo de reserva. Nada copiado de webs de noticias, de Google Imágenes ni de redes sociales sin permiso del autor. El pie de foto dice el acto y la fecha.
 - Ningún cambio se publica sin que lo apruebe la dirección (pull request en GitHub).
 
 ## Herramientas
