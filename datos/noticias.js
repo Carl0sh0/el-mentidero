@@ -7,10 +7,10 @@ imagenes: {
   hemiciclo:{"f":"img/hemiciclo.jpg","autor":"Pool Moncloa/Fernando Calvo","licencia":"Attribution","url":"https://commons.wikimedia.org/wiki/File:Solemne_apertura_de_la_XIV_Legislatura_04.jpg"},
   cortes:{"f":"img/cortes.jpg","autor":"Luis García (Zaqarbal)","licencia":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_(Espa%C3%B1a)_17.jpg"},
   senado:{"f":"img/senado.jpg","autor":"Esetena","licencia":"CC BY-SA 3.0","url":"https://commons.wikimedia.org/wiki/File:Senado_fachada_Madrid.jpg"},
-  sanchez:{"f":"img/sanchez.jpg","autor":"Pool Moncloa/ Carlos Spottorno de las Morenas","licencia":"Attribution","url":"https://commons.wikimedia.org/wiki/File:Pedro_S%C3%A1nchez_in_2026.jpg"},
-  feijoo:{"f":"img/feijoo.jpg","autor":"Partido Popular PP","licencia":"CC0","url":"https://commons.wikimedia.org/wiki/File:ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg"},
-  abascal:{"f":"img/abascal.jpg","autor":"Gage Skidmore from Surprise, AZ, United States of America","licencia":"CC BY-SA 2.0","url":"https://commons.wikimedia.org/wiki/File:Santiago_Abascal_(54349274173)_(cropped).jpg"},
-  colau:{"f":"img/colau.jpg","autor":"Robo71","licencia":"CC0","url":"https://commons.wikimedia.org/wiki/File:Ada-Colau-Encuentro-2024.jpg"},
+  sanchez:{"f":"img/sanchez.jpg","autor":"Vox España (Flickr)","licencia":"CC0","url":"https://www.flickr.com/photos/voxespana/55683973526/"},
+  feijoo:{"f":"img/feijoo.jpg","autor":"Vox España (Flickr)","licencia":"CC0","url":"https://www.flickr.com/photos/voxespana/55683973526/"},
+  abascal:{"f":"img/abascal.jpg","autor":"Vox España (Flickr)","licencia":"CC0","url":"https://www.flickr.com/photos/voxespana/55683973526/"},
+  colau:{"f":"img/colau.jpg","autor":"Vox España (Flickr)","licencia":"CC0","url":"https://www.flickr.com/photos/voxespana/55683973526/"},
   aduana:{"f":"img/aduana.jpg","autor":"Luis García from Madrid (Spain).","licencia":"CC BY-SA 2.0","url":"https://commons.wikimedia.org/wiki/File:Real_Casa_de_la_Aduana_(Madrid)_02.jpg"},
   bde:{"f":"img/bde.jpg","autor":"Luis García (Zaqarbal)","licencia":"CC BY-SA 3.0","url":"https://commons.wikimedia.org/wiki/File:Banco_de_Espa%C3%B1a_(Madrid)_06.jpg"},
   moncloa:{"f":"img/moncloa.png","autor":"Pool Moncloa","licencia":"Attribution","url":"https://commons.wikimedia.org/wiki/File:Fachada_Moncloa.png"},
@@ -18,11 +18,12 @@ imagenes: {
   bilbao:{"f":"img/bilbao.jpg","autor":"Zarateman","licencia":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:Bilbao_-_Ayuntamiento_24.jpg"},
   gipuzkoa:{"f":"img/gipuzkoa.jpg","autor":"Generalpoteito","licencia":"Public domain","url":"https://commons.wikimedia.org/wiki/File:Donostia_Plaza_de_Guip%C3%BAzcoa.JPG"},
   armengol:{"f":"img/armengol.jpg","autor":"Govern de les Illes Balears","licencia":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:Francina_Armengol_2021_(crop2).jpg"},
-  garriga:{"f":"img/garriga.jpg","autor":"Vox España","licencia":"CC0","url":"https://commons.wikimedia.org/wiki/File:Ignacio_Garriga_Abril_2024.jpg"},
-  esteban:{"f":"img/esteban.jpg","autor":"Carmen Moraga / El diario","licencia":"CC BY-SA 3.0 es","url":"https://commons.wikimedia.org/wiki/File:Aitor_Esteban_2016_(cropped).jpg"},
+  garriga:{"f":"img/garriga.jpg","autor":"Vox España (Flickr)","licencia":"CC0","url":"https://www.flickr.com/photos/voxespana/55137846469/"},
+  esteban:{"f":"img/esteban.jpg","autor":"Irekia · Gobierno Vasco","licencia":"CC BY 3.0 ES","url":"https://www.irekia.euskadi.eus/es/news/100628-lehendakari-imanol-pradales-aitor-esteban-abordan-los-principales-retos-pais"},
   parland:{"f":"img/parland.jpg","autor":"Parlamento de Andalucía","licencia":"CC BY 2.0","url":"https://commons.wikimedia.org/wiki/File:30A_PLENO_180524_(41603201804).jpg"},
   leones:{"f":"img/leones.jpg","autor":"Rafesmar","licencia":"CC BY-SA 3.0 es","url":"https://commons.wikimedia.org/wiki/File:Leon_Cortes.jpg"},
-  aljaferia:{"f":"img/aljaferia.jpg","autor":"Fernando","licencia":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:Aljafer%C3%ADa_Palace.jpg"}
+  aljaferia:{"f":"img/aljaferia.jpg","autor":"Fernando","licencia":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:Aljafer%C3%ADa_Palace.jpg"},
+  debate:{"f":"img/debate.jpg","autor":"Vox España (Flickr)","licencia":"CC0","url":"https://www.flickr.com/photos/voxespana/55683973526/"}
 },
 
 fuentes: {
@@ -71,8 +72,8 @@ fuentes: {
 },
 
 noticias: [
-{ id:'a-29n', sec:['politica','congreso','datos'], kicker:'Elecciones 29-N', img:'hemiciclo',
-  alt:'Hemiciclo del Congreso de los Diputados', cap:'Hemiciclo del Congreso de los Diputados (archivo).',
+{ id:'a-29n', sec:['politica','congreso','datos'], kicker:'Elecciones 29-N', img:'debate', pos:'50% 40%',
+  alt:'Abascal, Sánchez, Feijóo y Colau en el plató del debate', cap:'Abascal, Sánchez, Feijóo y Colau, antes del debate de Academia de Televisión (26 nov. 2026).',
   title:'El PP gana, pero solo suma mayoría absoluta con Vox',
   dek:'Los populares obtienen 132 escaños. Con Vox (52) y UPN-PP (2) llegan a 186, diez por encima de la mayoría. El PSOE cae a 116.',
   by:'Lucía Ortega Vidal', time:'1 dic. 2026 · 13:40', seal:'Interior · JEC · BOE',
@@ -91,8 +92,8 @@ noticias: [
    '## Cómo lo hemos verificado',
    'Datos del escrutinio provisional al 99,99 %. No son definitivos hasta la proclamación de electos. Si cambia algún escaño, lo corregiremos indicando hora y motivo.'
   ]},
-{ id:'a-sanchez', sec:['politica'], kicker:'PSOE', img:'sanchez', pos:'50% 22%',
-  alt:'Pedro Sánchez', cap:'Pedro Sánchez, presidente del Gobierno en funciones.',
+{ id:'a-sanchez', sec:['politica'], kicker:'PSOE', img:'sanchez', pos:'50% 30%',
+  alt:'Pedro Sánchez', cap:'Pedro Sánchez, en el debate de Academia de Televisión (26 nov. 2026).',
   title:'Sánchez deja la Secretaría General del PSOE',
   dek:'Seguirá como presidente en funciones hasta la investidura. Una gestora dirigirá el partido hasta un congreso extraordinario.',
   by:'Javier Lozano Ruiz', time:'1 dic. 2026 · 12:20', seal:'BOE · Interior', src:['ce','lgob','interior'],
@@ -105,7 +106,7 @@ noticias: [
    'Es el peor resultado del PSOE desde junio de 2016 (85 escaños). En 2023 obtuvo 121 y Sánchez fue investido con 179 votos.'
   ]},
 { id:'a-cortes', sec:['congreso','politica'], kicker:'Calendario', fig:{n:'23 dic.',l:'Sesión constitutiva'},
-  alt:'Alberto Núñez Feijóo', cap:'Alberto Núñez Feijóo, presidente del PP.',
+  alt:'Alberto Núñez Feijóo', cap:'Alberto Núñez Feijóo, en el debate de Academia de Televisión (26 nov. 2026).',
   title:'El camino hasta la investidura, fecha a fecha',
   dek:'Las Cortes se constituyen el 23 de diciembre. Si en dos meses no hay presidente, habrá nuevas elecciones.',
   by:'Marta Esteban Gil', time:'1 dic. 2026 · 11:05', seal:'BOE · JEC', src:['ce','jec','congreso'],
@@ -133,8 +134,8 @@ noticias: [
    'El Congreso rechazó dos veces la senda de estabilidad. En la segunda votación, el 23 de julio: 176 votos en contra, 166 a favor y 5 abstenciones.',
    'El próximo Gobierno, una vez investido, deberá aprobar su propio techo de gasto antes de presentar las cuentas.'
   ]},
-{ id:'a-vox', sec:['politica'], kicker:'Vox', img:'abascal', pos:'50% 22%',
-  alt:'Santiago Abascal', cap:'Santiago Abascal, presidente de Vox.',
+{ id:'a-vox', sec:['politica'], kicker:'Vox', img:'abascal', pos:'35% 30%',
+  alt:'Santiago Abascal', cap:'Santiago Abascal, en el debate de Academia de Televisión (26 nov. 2026).',
   title:'Vox iguala su récord: 52 escaños',
   dek:'Gana 19 diputados y se convierte en imprescindible para la mayoría del PP.',
   by:'Javier Lozano Ruiz', time:'30 nov. 2026 · 23:50', seal:'Interior', src:['interior'],
@@ -169,8 +170,8 @@ noticias: [
    '## Sí puede',
    'Gestionar el día a día y, en casos de urgencia o interés general, aprobar reales decretos-leyes, que convalida la Diputación Permanente.'
   ]},
-{ id:'a-izq', sec:['politica'], kicker:'Izquierda', img:'colau', pos:'50% 22%',
-  alt:'Ada Colau', cap:'Ada Colau, candidata de Frente Amplio.',
+{ id:'a-izq', sec:['politica'], kicker:'Izquierda', img:'colau', pos:'50% 35%',
+  alt:'Ada Colau', cap:'Ada Colau, en el debate de Academia de Televisión (26 nov. 2026).',
   title:'Frente Amplio logra 10 escaños; Podemos se queda fuera',
   dek:'La coalición de Ada Colau obtiene el 5,07 %. Irene Montero deja la política institucional.',
   by:'Marta Esteban Gil', time:'30 nov. 2026 · 22:15', seal:'Interior', src:['interior'],
@@ -240,8 +241,8 @@ noticias: [
    'Lo hizo después de que el Congreso no convalidara dos reales decretos-leyes sobre vivienda. Antes, la Cámara había rechazado dos veces la senda de déficit para 2027.',
    'El decreto de disolución se publicó en el BOE el 6 de octubre. La campaña se celebró del 13 al 27 de noviembre.'
   ]},
-{ id:'a-feijoo', sec:['politica'], kicker:'PP', img:'feijoo', pos:'50% 22%',
-  alt:'Alberto Núñez Feijóo', cap:'Alberto Núñez Feijóo, presidente del PP.',
+{ id:'a-feijoo', sec:['politica'], kicker:'PP', img:'feijoo', pos:'50% 30%',
+  alt:'Alberto Núñez Feijóo', cap:'Alberto Núñez Feijóo, en el debate de Academia de Televisión (26 nov. 2026).',
   title:'Feijóo promete un Gobierno estable «cuyo objetivo sea gobernar y no aguantar a toda costa»',
   dek:'Reivindica que el PP aporta «el 72 % de los diputados del cambio» y pide «lealtad» al Gobierno en funciones. No menciona a Vox.',
   by:'Javier Lozano Ruiz', time:'1 dic. 2026 · 17:35', seal:'Prensa · Interior', src:['pr_feijoo','pr_garriga','interior'],
@@ -256,8 +257,8 @@ noticias: [
    'En una entrevista en RAC1, el secretario general de Vox, Ignacio Garriga, evitó aclarar si el partido entrará en el Gobierno. Sobre una posible vicepresidencia de Santiago Abascal respondió que «es una reflexión que todavía no se ha hecho», según El Debate.',
    'Garriga sostiene que primero hay que fijar las ideas y después hablar de cargos, y que el PP «no tiene otra opción que llegar a un acuerdo programático con Vox».'
   ]},
-{ id:'a-pacto', sec:['politica'], kicker:'Investidura', img:'garriga', pos:'50% 20%',
-  alt:'Ignacio Garriga', cap:'Ignacio Garriga, secretario general de Vox.',
+{ id:'a-pacto', sec:['politica'], kicker:'Investidura', img:'garriga', pos:'45% 30%',
+  alt:'Ignacio Garriga', cap:'Ignacio Garriga (centro), con Santiago Abascal, en el Comité Ejecutivo de Vox (9 mar. 2026).',
   title:'PP y Vox: contactos sí, negociación todavía no',
   dek:'Vox admite conversaciones con el PP, pero niega que haya empezado la negociación. En Génova apuntan a una investidura a mediados de enero.',
   by:'Javier Lozano Ruiz', time:'1 dic. 2026 · 22:50', seal:'Prensa · BOE', src:['pr_armengol','pr_infolibre','pr_debate','ce'],
@@ -286,8 +287,8 @@ noticias: [
    '## Quién se descarta',
    'Salvador Illa y María Jesús Montero han descartado públicamente asumir ese papel. La gestora dirigirá al PSOE durante la constitución de las Cortes y la investidura.'
   ]},
-{ id:'a-nacionalistas', sec:['politica'], kicker:'Nacionalistas', img:'esteban', pos:'50% 18%',
-  alt:'Aitor Esteban', cap:'Aitor Esteban, presidente del PNV.',
+{ id:'a-nacionalistas', sec:['politica'], kicker:'Nacionalistas', img:'esteban', pos:'50% 25%',
+  alt:'Aitor Esteban', cap:'Aitor Esteban, presidente del PNV, en Ajuria Enea (abr. 2025).',
   title:'ERC y Bildu suben; PNV y Junts retroceden',
   dek:'El PNV cae a 3 escaños y no podrá formar grupo propio. ERC es segunda fuerza en Cataluña.',
   by:'Javier Lozano Ruiz', time:'1 dic. 2026 · 16:30', seal:'Interior · BOE', src:['interior','reglamento'],
