@@ -1,0 +1,47 @@
+#!/usr/bin/env node
+/* El Mentidero · Comprueba que los datos son coherentes antes de publicar.
+   Uso: node herramientas/comprobar.js            (rápido)
+        node herramientas/comprobar.js --enlaces  (además abre cada enlace de las fuentes) */
+const fs = require('fs'), path = require('path');
+const ROOT = path.join(__dirname, '..');
+global.window = {};
+eval(fs.readFileSync(path.join(ROOT, 'datos', 'noticias.js'), 'utf8'));
+const D = window.EL_MENTIDERO, html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+const P = []; const ok = (c, m) => { if (!c) P.push(m); };
+const SECCIONES = ['politica', 'congreso', 'economia', 'autonomias', 'datos'];
+const byId = {};
+D.noticias.forEach(a => {
+  ok(!byId[a.id], 'id duplicado: ' + a.id); byId[a.id] = a;
+  ok(a.fig || D.imagenes[a.img], a.id + ': sin foto ni cifra (img "' + a.img + '")');
+  if (!a.fig) { ok(a.alt, a.id + ': falta alt'); ok(a.cap, a.id + ': falta pie de foto'); }
+  (a.src || []).forEach(k => ok(D.fuentes[k], a.id + ': fuente inexistente ' + k));
+  ok((a.src || []).length, a.id + ': sin fuentes');
+  a.sec.forEach(s => ok(SECCIONES.includes(s), a.id + ': sección inexistente ' + s));
+  ['title', 'dek', 'by', 'time', 'kicker', 'seal'].forEach(f => ok(a[f], a.id + ': falta ' + f));
+  ok(/^\d{1,2} (ene|feb|mar|abr|may|jun|jul|ago|sept|oct|nov|dic)\. \d{4}( · \d\d:\d\d)?$/.test(a.time), a.id + ': fecha con formato raro "' + a.time + '"');
+  ok(Array.isArray(a.body) && a.body.length, a.id + ': sin cuerpo');
+});
+D.portada.forEach(id => ok(byId[id], 'portada: ' + id + ' no existe'));
+ok((D.portada.length - 1) % 3 === 0, 'portada: "Lo último" debería tener 3, 6 o 9 noticias (ahora ' + (D.portada.length - 1) + ')');
+D.ultimaHora.forEach(t => ok(byId[t[2]], 'última hora: ' + t[2] + ' no existe'));
+D.minuto.forEach(l => ok(!l.a || byId[l.a], 'minuto a minuto: ' + l.a + ' no existe'));
+D.examenes.forEach(x => (x.src || []).forEach(k => ok(D.fuentes[k], 'examen "' + x.title + '": fuente ' + k)));
+D.videos.forEach(v => { (v.src || []).forEach(k => ok(D.fuentes[k], 'vídeo ' + v.id + ': fuente ' + k)); ok(v.graphic || D.imagenes[v.img], 'vídeo ' + v.id + ' sin imagen'); });
+Object.entries(D.imagenes).forEach(([k, i]) => { ok(fs.existsSync(path.join(ROOT, i.f)), 'foto ' + k + ': falta el archivo ' + i.f); ok(i.autor && i.licencia && /^https:\/\//.test(i.url), 'foto ' + k + ': falta autor, licencia o ficha'); });
+Object.entries(D.fuentes).forEach(([k, s]) => ok(/^https:\/\//.test(s.u), 'fuente ' + k + ': enlace no https'));
+const seats = D.partidos.reduce((s, p) => s + p.s, 0); ok(seats === 350, 'los escaños suman ' + seats);
+[...new Set([...html.matchAll(/data-open="([^"]+)"/g)].map(m => m[1]))].forEach(k => ok(['newsletter', 'moderacion'].includes(k) || html.includes('  ' + k + ':{'), 'botón sin página: ' + k));
+const porSeccion = {}; D.noticias.forEach(a => a.sec.forEach(s => porSeccion[s] = (porSeccion[s] || 0) + 1));
+console.log('Noticias:', D.noticias.length, '· Fuentes:', Object.keys(D.fuentes).length, '· Fotos:', Object.keys(D.imagenes).length, '· Por sección:', JSON.stringify(porSeccion));
+(async () => {
+  if (process.argv.includes('--enlaces')) {
+    for (const [k, s] of Object.entries(D.fuentes)) {
+      try { const c = new AbortController(); setTimeout(() => c.abort(), 20000);
+        const r = await fetch(s.u, { signal: c.signal, headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/130 Safari/537.36' } });
+        if (!r.ok) console.log('  aviso enlace', r.status, k, s.u);
+      } catch (e) { console.log('  aviso enlace', 'sin respuesta', k, s.u); }
+    }
+  }
+  if (P.length) { console.log('\nPROBLEMAS (' + P.length + '):\n- ' + P.join('\n- ')); process.exit(1); }
+  console.log('Todo correcto.');
+})();
