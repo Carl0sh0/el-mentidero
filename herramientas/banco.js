@@ -64,9 +64,9 @@ function ponerImagen(id, f) {
   blq = blq.replace(/alt:'(?:[^'\\]|\\.)*'/, 'alt:' + q(pie));
   blq = blq.replace(/cap:'(?:[^'\\]|\\.)*'/, 'cap:' + q(pie));
   s = s.slice(0, i) + blq + s.slice(j);
-  if (!new RegExp('\\n  ' + f.id + ':').test(s.slice(s.indexOf('imagenes: {'), s.indexOf('\n}', s.indexOf('imagenes: {'))))) {
+  if (!new RegExp("\\n  '?" + f.id + "'?:").test(s.slice(s.indexOf('imagenes: {'), s.indexOf('\n}', s.indexOf('imagenes: {'))))) {
     const a = s.indexOf('imagenes: {\n'), b = s.indexOf('\n}', a);
-    s = s.slice(0, b) + ',\n  ' + f.id + ':' + JSON.stringify({ f: f.f, autor: f.autor, licencia: f.licencia, url: f.url }) + s.slice(b);
+    s = s.slice(0, b) + ',\n  ' + (/^[A-Za-z_][A-Za-z0-9_]*$/.test(f.id) ? f.id : "'" + f.id + "'") + ':' + JSON.stringify({ f: f.f, autor: f.autor, licencia: f.licencia, url: f.url }) + s.slice(b);
   }
   fs.writeFileSync(DATA, s);
   console.log('✓ ' + id + ' ← ' + f.id + ' (' + pie + ')\n  Revisa que el pie de foto describa el acto y la fecha reales.');
