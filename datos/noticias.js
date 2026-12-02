@@ -2,7 +2,7 @@
    Aquí van las noticias, fuentes, fotos y el directo. La página (index.html) solo los muestra.
    Cada foto lleva autor, licencia y enlace a su ficha original. */
 window.EL_MENTIDERO = {
-actualizado: "2026-12-01T23:00:33.734Z",
+actualizado: "2026-12-02T12:58:44.530Z",
 imagenes: {
   hemiciclo:{"f":"img/hemiciclo.jpg","autor":"Pool Moncloa/Fernando Calvo","licencia":"Attribution","url":"https://commons.wikimedia.org/wiki/File:Solemne_apertura_de_la_XIV_Legislatura_04.jpg"},
   cortes:{"f":"img/cortes.jpg","autor":"Luis García (Zaqarbal)","licencia":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_(Espa%C3%B1a)_17.jpg"},
@@ -68,10 +68,41 @@ fuentes: {
   pr_art14:{o:'Prensa',t:'Artículo 14 · 170.529 millones a cuenta',u:'https://www.articulo14.es/economia/el-gobierno-adelanta-la-financiacion-autonomica-de-2027-para-dejar-encauzados-170-529-millones-antes-de-las-elecciones-20261118.html'},
   pr_feijoo:{o:'Prensa',t:'Europa Press (vía Infobae) · Feijóo ante la Junta Directiva del PP',u:'https://www.infobae.com/america/agencias/2026/12/01/feijoo-pide-lealtad-al-gobierno-en-funciones-y-apela-a-un-gobierno-estable-aunque-sin-mencionar-a-vox/'},
   pr_garriga:{o:'Prensa',t:'El Debate · Garriga, en RAC1, sobre la entrada de Vox en el Gobierno',u:'https://www.eldebate.com/espana/20261201/garriga-aboga-reflexion-interna-sobre-cual-camino-entrar-gobierno-acordar-hoja-ruta_487319.html'},
+  sepe:{o:'SEPE',t:'SEPE · Paro registrado, datos de avance',u:'https://www.sepe.es/HomeSepe/que-es-el-sepe/estadisticas/datos-avance/paro.html'},
+  pr_paro:{o:'Prensa',t:'Europa Press (vía Infobae) · El paro cae en 4.234 personas en noviembre',u:'https://www.infobae.com/america/agencias/2026/12/02/el-paro-cae-en-4234-personas-en-noviembre-su-menor-descenso-en-este-mes-de-los-ultimos-seis-anos/'},
+  pr_afil:{o:'Prensa',t:'El Español · La afiliación cae en noviembre en 11.035 personas',u:'https://www.elespanol.com/invertia/economia/empleo/20261202/afiliacion-cae-mes-noviembre-personas-destruccion-contratos-hosteleria/1003744479945_0.html'},
+  pr_puig1:{o:'Prensa',t:'El Español · Puigdemont pide al PSOE abstenerse en la investidura de Feijóo',u:'https://www.elespanol.com/espana/politica/20261202/puigdemont-suma-pnv-pide-psoe-abstenerse-investidura-feijoo-vox-no-gobierno/1003744480134_0.html'},
+  pr_puig2:{o:'Prensa',t:'Crónica Global · Puigdemont anima al PSOE a abstenerse',u:'https://cronicaglobal.elespanol.com/politica/20261202/puigdemont-anima-psoe-abstenerse-investidura-feijoo/1003742816956_0.html'},
   pr_pens:{o:'Prensa',t:'Finect · Subida de las pensiones en 2027',u:'https://www.finect.com/usuario/davidcarmona/articulos/subida-pensiones-2027-ipc'}
 },
 
 noticias: [
+{ id:'a-puigdemont', sec:['politica'], kicker:'Investidura', fig:{n:'116',l:'Abstenciones que se piden',lt:1},
+  title:'Puigdemont se suma al PNV: pide al PSOE que se abstenga para dejar a Vox fuera',
+  dek:'Con la abstención socialista, Feijóo saldría investido en segunda votación aunque Vox votara en contra.',
+  by:'Javier Lozano Ruiz', time:'2 dic. 2026 · 13:55', seal:'Prensa · Constitución', src:['pr_puig1','pr_puig2','ce'],
+  body:[
+   'Carles Puigdemont ha pedido al PSOE que se abstenga en la investidura de Alberto Núñez Feijóo para que Vox no entre en el Gobierno, en una entrevista con El País recogida por El Español y Crónica Global. Es la misma propuesta que había hecho el PNV.',
+   'Según esas informaciones, Junts no apoyará a Feijóo y votará en contra de un Gobierno de PP y Vox.',
+   '## Las cuentas',
+   'En la segunda votación basta con más síes que noes (art. 99 de la Constitución). Si el PSOE se abstiene con sus 116 escaños, PP y UPN-PP sumarían 134 síes frente a un máximo de 100 noes, aunque Vox votara en contra. Es un cálculo de la redacción con el escrutinio provisional.',
+   '## Lo que falta',
+   'El PSOE no ha fijado posición sobre la abstención. Su dirección provisional se elige el sábado 5 de diciembre.'
+  ]},
+{ id:'a-paro', sec:['economia','datos'], kicker:'Empleo', fig:{n:'2,42 M',l:'Parados · noviembre'},
+  title:'El paro baja en 4.234 personas en noviembre, su menor descenso en seis años',
+  dek:'Hay 2.418.399 parados registrados. La afiliación cae en 11.035 personas por el fin de la temporada en la hostelería.',
+  by:'Elena Prieto Sanz', time:'2 dic. 2026 · 13:50', seal:'Trabajo · Seguridad Social', src:['sepe','ss','pr_paro','pr_afil'],
+  body:[
+   'El paro registrado en las oficinas de empleo bajó en noviembre en 4.234 personas (−0,2 %), hasta 2.418.399, según los datos publicados este miércoles por el Ministerio de Trabajo.',
+   '- **2.418.399** parados registrados: 1.444.681 mujeres y 973.718 hombres.',
+   '- **−4.234** respecto a octubre: el menor descenso en un mes de noviembre en seis años, según Europa Press.',
+   '- **1.382.956** contratos firmados; el 41,21 % indefinidos.',
+   '## Afiliación',
+   'La Seguridad Social perdió 11.035 afiliados de media, hasta 22.613.129, por el fin de la temporada en la hostelería, según El Español. Corregido el efecto de la estación, ganó 48.106.',
+   '## Ojo con las comparaciones',
+   'El paro registrado (SEPE) no es la tasa de paro de la EPA (INE), que mide otra cosa y se publica cada trimestre: fue del 10,18 % en el tercero.'
+  ]},
 { id:'a-29n', sec:['politica','congreso','datos'], kicker:'Elecciones 29-N', img:'debate', pos:'50% 40%',
   alt:'Abascal, Sánchez, Feijóo y Colau en el plató del debate', cap:'Abascal, Sánchez, Feijóo y Colau, antes del debate de Academia de Televisión (26 nov. 2026).',
   title:'El PP gana, pero solo suma mayoría absoluta con Vox',
@@ -433,7 +464,7 @@ noticias: [
   ]}
 ],
 
-portada: ['a-29n','a-feijoo','a-pacto','a-debutantes','a-gestora','a-nacionalistas','a-ipc'],
+portada: ['a-29n','a-puigdemont','a-paro','a-feijoo','a-pacto','a-gestora','a-nacionalistas'],
 
 partidos: [
   {id:'aa',n:'Adelante Andalucía',s:4,p:1.91,d:null,c:'#7FA05E'},
@@ -457,27 +488,27 @@ bloques: [
 ],
 
 ultimaHora: [
+  ['13:55','Puigdemont pide al PSOE que se abstenga para dejar a Vox fuera del Gobierno','a-puigdemont'],
+  ['13:50','El paro baja en 4.234 personas en noviembre: 2.418.399 parados','a-paro'],
   ['22:50','Vox admite contactos con el PP, pero niega que haya negociación','a-pacto'],
   ['20:15','El PSOE propone a Armengol para presidir la gestora','a-gestora'],
   ['17:35','Feijóo promete un Gobierno estable «cuyo objetivo sea gobernar»','a-feijoo'],
   ['13:40','Escrutado el 99,99 %: PP 132, PSOE 116, Vox 52','a-29n'],
   ['12:20','Sánchez deja la Secretaría General del PSOE','a-sanchez'],
-  ['11:05','Las Cortes se constituyen el 23 de diciembre','a-cortes'],
-  ['10:30','2027 empezará con presupuestos prorrogados','a-pge']
+  ['11:05','Las Cortes se constituyen el 23 de diciembre','a-cortes']
 ],
 
 minuto: [
+  {t:'13:55',k:'Investidura',x:'Puigdemont se suma al PNV y pide la abstención del PSOE',a:'a-puigdemont'},
+  {t:'13:50',k:'Empleo',x:'El paro baja en 4.234 personas; la afiliación cae en 11.035',a:'a-paro'},
   {t:'22:50',k:'Investidura',x:'Vox admite contactos con el PP, pero niega que haya negociación',a:'a-pacto'},
   {t:'20:15',k:'PSOE',x:'Ferraz propone a Armengol para presidir la gestora',a:'a-gestora'},
-  {t:'17:35',k:'PP',x:'Feijóo pide «lealtad» al Gobierno en funciones y promete estabilidad',a:'a-feijoo'},
-  {t:'16:30',k:'Congreso',x:'El PNV, con 3 escaños, se queda sin grupo propio',a:'a-nacionalistas'},
-  {t:'13:40',k:'Datos',x:'99,99 % escrutado: PP 132, PSOE 116, Vox 52',a:'a-29n'}
+  {t:'17:35',k:'PP',x:'Feijóo pide «lealtad» al Gobierno en funciones y promete estabilidad',a:'a-feijoo'}
 ],
 
 agenda: [
-  {t:'Hoy',k:'Navarra',x:'Debate de 806 enmiendas a los presupuestos'},
   {t:'4–7 dic.',k:'Juntas electorales',x:'Escrutinio general'},
-  {t:'5 dic.',k:'PSOE',x:'Comité Federal: elección de la gestora'},
+  {t:'Sáb. 5 dic.',k:'PSOE',x:'Comité Federal: elección de la gestora'},
   {t:'8 dic.',k:'Juntas electorales',x:'Proclamación de electos'},
   {t:'22 dic.',k:'Diputación Permanente',x:'Votación de los últimos decretos'},
   {t:'23 dic.',k:'Cortes',x:'Sesión constitutiva, 10.00'},
@@ -490,7 +521,8 @@ rotulos: [
   ['PP + Vox + UPN-PP: 186','Mayoría absoluta: 176'],
   ['Cortes: 23 de diciembre','Escrutinio general del 4 al 7'],
   ['Deuda: 100,3 % del PIB','Banco de España · septiembre'],
-  ['IPC de noviembre: 4,1 %','INE · dato adelantado']
+  ['IPC de noviembre: 4,1 %','INE · dato adelantado'],
+  ['Paro registrado: 2.418.399','−4.234 en noviembre · Trabajo']
 ],
 
 examenes: [
