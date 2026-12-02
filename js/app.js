@@ -194,7 +194,7 @@ function media(a,w){ return foto(a) ? ph(a.img,w,a.alt,a.pos) : !a.fig ? ph(a.im
 var MES = {ene:0,feb:1,mar:2,abr:3,may:4,jun:5,jul:6,ago:7,sep:8,sept:8,oct:9,nov:10,dic:11};
 function ts(a){ var m = a.time.match(/(\d+) ([a-z]+)\.? (\d{4})(?: · (\d\d):(\d\d))?/); return m ? new Date(+m[3],MES[m[2]],+m[1],+(m[4]||0),+(m[5]||0)).getTime() : 0; }
 function byDate(x,y){ return ts(y)-ts(x); }
-function tag(a){ return '<span class="tag"><i style="background:'+SC[a.sec[0]]+'"></i>'+esc(a.kicker)+'</span>'; }
+function tag(a){ return '<span class="tag"><i style="background:'+SC[a.sec[0]]+'"></i>'+esc(a.kicker)+(a.arch ? ' · Archivo' : '')+'</span>'; }
 /* Fecha de hoy y de ayer en Madrid, con el formato de los datos («2 dic. 2026») */
 var MES_C = ['ene','feb','mar','abr','may','jun','jul','ago','sept','oct','nov','dic'];
 function dayLabel(d){ var p = {}; new Intl.DateTimeFormat('en-US',{timeZone:'Europe/Madrid',day:'numeric',month:'numeric',year:'numeric'}).formatToParts(d).forEach(function(x){ p[x.type] = x.value; }); return p.day+' '+MES_C[p.month-1]+'. '+p.year; }
@@ -245,7 +245,7 @@ function gaugeSVG(have,need){
 var current = 'portada';
 function renderFeed(sec){
   var home = (sec==='portada'||sec==='videos');
-  var list = home ? HOME.map(function(id){ return byId[id]; }) : ARTICLES.filter(function(a){ return a.sec.indexOf(sec)>-1; }).sort(byDate);
+  var list = home ? HOME.map(function(id){ return byId[id]; }) : ARTICLES.filter(function(a){ return a.sec.indexOf(sec)>-1 && (sec==='datos' || !a.arch); }).sort(byDate);
   if(!list.length) list = HOME.map(function(id){ return byId[id]; });
   var h = list[0];
   $('#hero').innerHTML = heroHTML(h);
@@ -269,8 +269,8 @@ function renderFeed(sec){
   var used = {}; list.forEach(function(a){ used[a.id] = 1; });
   $('#secrows').innerHTML = home ? ROWS.map(function(r){
     /* En portada, solo noticias con foto (las cifras van dentro de la noticia) */
-    var items = ARTICLES.filter(function(a){ return !used[a.id] && foto(a) && a.sec[0]===r; }).sort(byDate);
-    ARTICLES.filter(function(a){ return !used[a.id] && foto(a) && a.sec[0]!==r && a.sec.indexOf(r)>-1; }).sort(byDate).forEach(function(a){ items.push(a); });
+    var items = ARTICLES.filter(function(a){ return !used[a.id] && !a.arch && foto(a) && a.sec[0]===r; }).sort(byDate);
+    ARTICLES.filter(function(a){ return !used[a.id] && !a.arch && foto(a) && a.sec[0]!==r && a.sec.indexOf(r)>-1; }).sort(byDate).forEach(function(a){ items.push(a); });
     items = items.slice(0,4); items.forEach(function(a){ used[a.id] = 1; });
     return items.length ? '<section class="srow" style="--c:'+SC[r]+'" aria-label="'+esc(SECTIONS[r])+'"><div class="h2"><h2>'+esc(SECTIONS[r])+'</h2><a class="more" href="#seccion/'+r+'">Ver todo →</a></div><div class="grid grid4">'+items.map(cardHTML).join('')+'</div></section>' : '';
   }).join('') : '';

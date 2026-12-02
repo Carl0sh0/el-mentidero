@@ -5,8 +5,8 @@ Actualizada: 2 dic. 2026, 14:45. Marca **(tú)** = depende de la dirección; el 
 ## 1. Ahora mismo
 - [ ] **(tú)** Revisar y fusionar las pull requests abiertas en GitHub, de la más reciente a la más antigua: fusionar la última incluye las anteriores.
 - [x] Conectar GitHub a Claude y dar acceso al repositorio.
-- [x] Tarea automática en la nube creada (2 dic.): noticias + `comprobar.js` + `cotejar.js --guardar`, a las 00:00, 06:00, 12:00 y 18:00 hora de Madrid. https://claude.ai/code/routines/trig_01R57gmp6cRNw352EAnwoKJD
-- [ ] 28 mar. 2027 (cambio de hora): cambiar el horario de la tarea a `0 4,10,16,22 * * *` (UTC).
+- [x] Tarea automática en la nube creada (2 dic.): noticias + `comprobar.js` + `cotejar.js --guardar`, 2 veces al día, a las 06:00 y 18:00 hora de Madrid (`0 5,17 * * *` UTC; en horario de verano, `0 4,16 * * *`). https://claude.ai/code/routines/trig_01R57gmp6cRNw352EAnwoKJD
+- [ ] 28 mar. 2027 (cambio de hora): cambiar el horario de la tarea a `0 4,16 * * *` (UTC).
 - [ ] Revisar la primera pull request que abra la tarea automática y ajustar el prompt si hace falta.
 
 ## 2. Datos y verificación (nuestro sello)
@@ -25,7 +25,8 @@ Actualizada: 2 dic. 2026, 14:45. Marca **(tú)** = depende de la dirección; el 
 
 ## 3. Redacción
 - [x] Reescribir las 7 noticias de portada con nivel de periódico de referencia: entradilla, contexto, «Lo esencial» y lugar.
-- [ ] Llevar el mismo nivel al resto de noticias.
+- [x] Llevar al nivel de portada las noticias que sirven como guías o actualidad (9 hechas). Decisión: el resto pasa a Hemeroteca (`arch:true`), sin reescribirlo.
+- [ ] Guías pendientes: a-dhondt, a-senado-poder, a-pge, a-indicadores.
 - [ ] **(tú)** Firmas reales cuando haya redactores. Hasta entonces, «Redacción» o «Unidad de Datos».
 - [ ] Libro de estilo completo (titulares, citas, cifras, tratamiento de partidos).
 
