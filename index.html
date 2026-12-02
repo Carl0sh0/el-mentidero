@@ -889,7 +889,7 @@ function openCifra(id, from){
 function datosHTML(a){
   var ids = cifrasDe(a); if(!ids.length) return '';
   var dir = ids.filter(function(id){ var c = cifra(id); return c.dir || c.est==='calculo'; }).length;
-  return '<div class="reader-datos"><h4>Los datos de esta noticia</h4><p>'+ids.length+' cifras con ficha · '+dir+' cotejadas o calculadas por la redacción · '+(ids.length-dir)+' pendientes de cotejo directo. Toca cualquiera para ver de dónde sale.</p><ul class="cflist">'+
+  return '<div class="reader-datos"><h4>Los datos de esta noticia</h4><p>'+ids.length+' cifras con ficha · '+dir+' cotejadas o calculadas por la redacción · '+(ids.length-dir)+((ids.length-dir)===1?' pendiente':' pendientes')+' de cotejo directo. Toca cualquiera para ver de dónde sale.</p><ul class="cflist">'+
     ids.map(function(id){ var c = cifra(id); return '<li><b>'+esc(c.v)+'</b><span>'+esc(c.u||'')+'</span><i class="'+(c.dir||c.est==='calculo'?'chk-ok':'chk-no')+'">'+(c.dir||c.est==='calculo'?'✓':'Pendiente')+'</i>'+
       '<button type="button" class="stretch" data-cifra="'+id+'" data-from="'+a.id+'" aria-label="'+esc(c.v+' '+(c.u||'')+'. Ver ficha')+'"></button></li>'; }).join('')+'</ul></div>';
 }
