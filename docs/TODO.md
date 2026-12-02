@@ -26,7 +26,7 @@ Actualizada: 2 dic. 2026, 14:45. Marca **(tú)** = depende de la dirección; el 
 ## 3. Redacción
 - [x] Reescribir las 7 noticias de portada con nivel de periódico de referencia: entradilla, contexto, «Lo esencial» y lugar.
 - [x] Llevar al nivel de portada las noticias que sirven como guías o actualidad (9 hechas). Decisión: el resto pasa a Hemeroteca (`arch:true`), sin reescribirlo.
-- [ ] Guías pendientes: a-dhondt, a-senado-poder, a-pge, a-indicadores.
+- [x] Guías al nivel de portada: a-dhondt, a-senado-poder, a-pge, a-indicadores (13 noticias de nivel periódico; 10 en Hemeroteca).
 - [ ] **(tú)** Firmas reales cuando haya redactores. Hasta entonces, «Redacción» o «Unidad de Datos».
 - [ ] Libro de estilo completo (titulares, citas, cifras, tratamiento de partidos).
 
