@@ -42,6 +42,8 @@ Actualizada: 2 dic. 2026, 14:45. Marca **(tú)** = depende de la dirección; el 
 - [ ] **(tú)** Pedir acreditación de prensa a partidos y a Moncloa (gratis) para recibir fotos.
 - [ ] **(tú)** Valorar suscripción a una agencia (Europa Press o EFE) cuando haya presupuesto.
 - [x] Foto con licencia comprobada en las 30 noticias (9 nuevas: Parlament de Catalunya, Pool Moncloa, Flickr CC0 y Commons CC0/CC BY-SA).
+- [x] Banco de fotos (`datos/banco.json`, 44 fotos) y herramienta `banco.js` (sugerir, poner, buscar-commons, commons, flickr): elegir foto cuesta un comando.
+- [ ] Ampliar el banco: Rufián, Nogueras, Otegi, Montero y Feijóo reciente no tienen aún foto libre en Commons; buscar en Flickr oficial o pedir al partido. Vivienda, pensiones y sanidad genéricas.
 - [ ] Sustituir las fotos de Armengol y de los edificios (aún de Wikimedia Commons) por fotos oficiales recientes.
 
 ## 6. Lanzamiento

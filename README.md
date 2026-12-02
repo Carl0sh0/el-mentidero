@@ -10,6 +10,7 @@ Medio digital de política, Congreso y economía con datos verificados. *Se habl
 | `css/estilos.css` | Diseño: colores, tipografía, maquetación. |
 | `js/app.js` | Funcionamiento: portada, noticias, fichas de cifras, buscador, participación. |
 | `datos/noticias.js` | **Todo el contenido editorial**: noticias, fuentes, cifras con su ficha, fotos, última hora, minuto a minuto, agenda, examen de los datos y vídeos. Es lo que se actualiza cada día. |
+| `datos/banco.json` | **Banco de fotos** con licencia comprobada, etiquetadas por persona, tema y lugar. Se usa con `herramientas/banco.js`. |
 | `img/` | Fotos, guardadas aquí con su autor y licencia (ver `datos/noticias.js` → `imagenes`). |
 | `herramientas/` | Utilidades para la redacción (ver abajo). |
 | `docs/TODO.md` | Lista de tareas pendientes y hechas. |
@@ -32,6 +33,9 @@ node herramientas/comprobar.js --enlaces  # además comprueba que las fuentes re
 node herramientas/comprobar.js --cifras   # lista los números del texto que aún no tienen ficha
 node herramientas/cotejar.js              # coteja las cifras con sus documentos oficiales (campo cot)
 node herramientas/cotejar.js --guardar    # y marca como cotejadas las que coinciden
+node herramientas/banco.js sugerir <id-noticia>   # las 3 mejores fotos del banco para una noticia
+node herramientas/banco.js poner <id-noticia> <id-foto>   # la pone en la noticia
+node herramientas/banco.js buscar-commons <texto>   # fotos nuevas con licencia válida; ver la cabecera de banco.js
 node herramientas/fotos.js commons <clave> es:Título_de_Wikipedia
 node herramientas/fotos.js archivo <clave> Archivo_de_Commons.jpg
 node herramientas/fotos.js url <clave> <url-imagen> "<autor>" "<licencia>" <url-ficha>

@@ -28,6 +28,10 @@ D.ultimaHora.forEach(t => ok(byId[t[2]], 'última hora: ' + t[2] + ' no existe')
 D.minuto.forEach(l => ok(!l.a || byId[l.a], 'minuto a minuto: ' + l.a + ' no existe'));
 D.examenes.forEach(x => (x.src || []).forEach(k => ok(D.fuentes[k], 'examen "' + x.title + '": fuente ' + k)));
 D.videos.forEach(v => { (v.src || []).forEach(k => ok(D.fuentes[k], 'vídeo ' + v.id + ': fuente ' + k)); ok(v.graphic || D.imagenes[v.img], 'vídeo ' + v.id + ' sin imagen'); });
+const MALA = /(NC|ND)|non.?commercial|no.?deriv|all rights reserved|todos los derechos/i;
+Object.values(D.imagenes).forEach(i => ok(!MALA.test(i.licencia), 'foto con licencia no válida (NC/ND/reservada): ' + i.f + ' · ' + i.licencia));
+let banco = []; try { banco = JSON.parse(fs.readFileSync(path.join(ROOT, 'datos', 'banco.json'), 'utf8')); } catch (e) {}
+banco.forEach(f => { ok(fs.existsSync(path.join(ROOT, f.f)), 'banco ' + f.id + ': falta el archivo ' + f.f); ok(f.autor && f.licencia && /^https:/.test(f.url) && f.tags, 'banco ' + f.id + ': falta autor, licencia, ficha o etiquetas'); ok(!MALA.test(f.licencia), 'banco ' + f.id + ': licencia no válida (' + f.licencia + ')'); });
 Object.entries(D.imagenes).forEach(([k, i]) => { ok(fs.existsSync(path.join(ROOT, i.f)), 'foto ' + k + ': falta el archivo ' + i.f); ok(i.autor && i.licencia && /^https:\/\//.test(i.url), 'foto ' + k + ': falta autor, licencia o ficha'); });
 Object.entries(D.fuentes).forEach(([k, s]) => ok(/^https:\/\//.test(s.u), 'fuente ' + k + ': enlace no https'));
 const seats = D.partidos.reduce((s, p) => s + p.s, 0); ok(seats === 350, 'los escaños suman ' + seats);
