@@ -1,6 +1,6 @@
 # El Mentidero · Lista de tareas
 
-Actualizada: 2 dic. 2026. Marca **(tú)** = depende de la dirección; el resto lo puede hacer Claude.
+Actualizada: 2 dic. 2026, 14:45. Marca **(tú)** = depende de la dirección; el resto lo puede hacer Claude.
 
 ## 1. Ahora mismo
 - [ ] **(tú)** Revisar y fusionar las pull requests abiertas en GitHub, de la más reciente a la más antigua: fusionar la última incluye las anteriores.
@@ -10,17 +10,19 @@ Actualizada: 2 dic. 2026. Marca **(tú)** = depende de la dirección; el resto l
 ## 2. Datos y verificación (nuestro sello)
 - [x] Cada cifra con su ficha (valor, qué mide, periodo, fuente, tipo, comprobación).
 - [x] Cotejo automático con SEPE (paro, contratos) y Ministerio de Inclusión (afiliación).
-- [ ] Cotejo automático con el Banco de España (deuda pública).
-- [ ] Cotejo automático con Hacienda (techo de gasto 2027).
-- [ ] Cotejo automático con Interior (escrutinio del 29-N).
-- [ ] INE (IPC, EPA): su servidor corta la conexión desde este equipo. Probar desde la nube o por una fuente oficial alternativa.
-- [ ] Subir la cobertura de fichas del 51 % al 100 % de las cifras del texto (`node herramientas/comprobar.js --cifras`).
+- [x] Cotejo automático con el Banco de España (deuda pública: 100,3 % del PIB y 1.767.154 M€).
+- [x] Cotejo automático con Hacienda (techo de gasto 2027: 226.032 M€, Referencia del Consejo de Ministros).
+- [x] Cotejo automático con Interior: escaños y porcentajes de los 13 partidos, votos, participación (corregida a 79,52 %) y % escrutado.
+- [x] EPA cotejada a través del Boletín Estadístico del Banco de España (fuente: INE) e IPCA a través de Eurostat.
+- [ ] IPC adelantado de noviembre (4,1 %, subyacente 2,6 %, mensual −0,6 %): el INE corta la conexión desde este equipo. Probar desde la nube; desde el 15 dic., cotejar el definitivo en el CSV be2501 del Banco de España.
+- [ ] Cotejar diferencias calculadas (variación de ocupados y parados de la EPA, IPC de octubre a partir del índice).
+- [ ] Subir la cobertura de fichas del 61 % al 100 % de las cifras del texto (`node herramientas/comprobar.js --cifras`).
 - [ ] 8 dic.: sustituir el escrutinio provisional por la proclamación oficial de electos (JEC) y avisar si cambia algún escaño.
 - [ ] Mediados de diciembre: IPC definitivo de noviembre; confirmar o corregir el 4,1 % y la subida de las pensiones (3,5 %).
 - [ ] Informe mensual de calidad: cifras cotejadas, correcciones y tiempo hasta corregir.
 
 ## 3. Redacción
-- [ ] Reescribir las noticias de portada con nivel de periódico de referencia: entradilla, contexto, «Lo esencial» y lugar.
+- [x] Reescribir las 7 noticias de portada con nivel de periódico de referencia: entradilla, contexto, «Lo esencial» y lugar.
 - [ ] Llevar el mismo nivel al resto de noticias.
 - [ ] **(tú)** Firmas reales cuando haya redactores. Hasta entonces, «Redacción» o «Unidad de Datos».
 - [ ] Libro de estilo completo (titulares, citas, cifras, tratamiento de partidos).
@@ -34,6 +36,7 @@ Actualizada: 2 dic. 2026. Marca **(tú)** = depende de la dirección; el resto l
 
 ## 5. Fotos
 - [x] Fotos de actos recientes de fuentes oficiales con licencia comprobada.
+- [x] Portada al estilo El País: toda noticia de portada lleva foto (lo exige `comprobar.js`); las cifras van dentro de la noticia.
 - [ ] **(tú)** Pedir acreditación de prensa a partidos y a Moncloa (gratis) para recibir fotos.
 - [ ] **(tú)** Valorar suscripción a una agencia (Europa Press o EFE) cuando haya presupuesto.
 - [ ] Sustituir las fotos de Armengol y de los edificios (aún de Wikimedia Commons).

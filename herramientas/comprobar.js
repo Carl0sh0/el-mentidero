@@ -21,7 +21,8 @@ D.noticias.forEach(a => {
   ok(/^\d{1,2} (ene|feb|mar|abr|may|jun|jul|ago|sept|oct|nov|dic)\. \d{4}( · \d\d:\d\d)?$/.test(a.time), a.id + ': fecha con formato raro "' + a.time + '"');
   ok(Array.isArray(a.body) && a.body.length, a.id + ': sin cuerpo');
 });
-D.portada.forEach(id => ok(byId[id], 'portada: ' + id + ' no existe'));
+D.portada.forEach(id => { ok(byId[id], 'portada: ' + id + ' no existe'); ok(!byId[id] || D.imagenes[byId[id].img], 'portada: ' + id + ' no tiene foto (en portada, toda noticia lleva foto con licencia)'); });
+D.noticias.forEach(a => { if (a.img && D.imagenes[a.img]) ok(a.alt && a.cap, a.id + ': con foto necesita alt y cap'); });
 ok((D.portada.length - 1) % 3 === 0, 'portada: "Lo último" debería tener 3, 6 o 9 noticias (ahora ' + (D.portada.length - 1) + ')');
 D.ultimaHora.forEach(t => ok(byId[t[2]], 'última hora: ' + t[2] + ' no existe'));
 D.minuto.forEach(l => ok(!l.a || byId[l.a], 'minuto a minuto: ' + l.a + ' no existe'));

@@ -186,7 +186,8 @@ var PAGES = {
 
 /* ========== PLANTILLAS ========== */
 function ph(img,w,alt,pos){ return '<div class="ph" data-img="'+img+'" data-w="'+w+'" data-alt="'+esc(alt)+'"'+(pos?' data-pos="'+pos+'"':'')+'><span class="ph-label">'+esc(alt)+'</span></div>'; }
-function media(a,w){ return a.fig ? '<div class="ph fig loaded'+(a.fig.lt?' lt':'')+'" style="--c:'+SC[a.sec[0]]+'" role="img" aria-label="'+esc(a.fig.n+' · '+a.fig.l)+'"><b>'+esc(a.fig.n)+'</b><span>'+esc(a.fig.l)+'</span></div>' : ph(a.img,w,a.alt,a.pos); }
+function foto(a){ return !!(a.img && IMG[a.img]); }
+function media(a,w){ return foto(a) ? ph(a.img,w,a.alt,a.pos) : !a.fig ? ph(a.img,w,a.alt,a.pos) : '<div class="ph fig loaded'+(a.fig.lt?' lt':'')+'" style="--c:'+SC[a.sec[0]]+'" role="img" aria-label="'+esc(a.fig.n+' · '+a.fig.l)+'"><b>'+esc(a.fig.n)+'</b><span>'+esc(a.fig.l)+'</span></div>'; }
 var MES = {ene:0,feb:1,mar:2,abr:3,may:4,jun:5,jul:6,ago:7,sep:8,sept:8,oct:9,nov:10,dic:11};
 function ts(a){ var m = a.time.match(/(\d+) ([a-z]+)\.? (\d{4})(?: · (\d\d):(\d\d))?/); return m ? new Date(+m[3],MES[m[2]],+m[1],+(m[4]||0),+(m[5]||0)).getTime() : 0; }
 function byDate(x,y){ return ts(y)-ts(x); }
@@ -264,8 +265,9 @@ function renderFeed(sec){
   $('#latest').hidden = list.length<2;
   var used = {}; list.forEach(function(a){ used[a.id] = 1; });
   $('#secrows').innerHTML = home ? ROWS.map(function(r){
-    var items = ARTICLES.filter(function(a){ return !used[a.id] && a.sec[0]===r; }).sort(byDate);
-    ARTICLES.filter(function(a){ return !used[a.id] && a.sec[0]!==r && a.sec.indexOf(r)>-1; }).sort(byDate).forEach(function(a){ items.push(a); });
+    /* En portada, solo noticias con foto (las cifras van dentro de la noticia) */
+    var items = ARTICLES.filter(function(a){ return !used[a.id] && foto(a) && a.sec[0]===r; }).sort(byDate);
+    ARTICLES.filter(function(a){ return !used[a.id] && foto(a) && a.sec[0]!==r && a.sec.indexOf(r)>-1; }).sort(byDate).forEach(function(a){ items.push(a); });
     items = items.slice(0,4); items.forEach(function(a){ used[a.id] = 1; });
     return items.length ? '<section class="srow" style="--c:'+SC[r]+'" aria-label="'+esc(SECTIONS[r])+'"><div class="h2"><h2>'+esc(SECTIONS[r])+'</h2><a class="more" href="#seccion/'+r+'">Ver todo →</a></div><div class="grid grid4">'+items.map(cardHTML).join('')+'</div></section>' : '';
   }).join('') : '';
@@ -340,7 +342,7 @@ function openArticle(id){
     '<h2 class="reader-title" id="modalTitle">'+esc(a.title)+'</h2>'+
     '<p class="reader-dek">'+esc(a.dek)+'</p>'+
     '<div class="reader-meta"><b>'+esc(a.by)+'</b><span>'+(a.lugar ? esc(a.lugar)+' · ' : '')+esc(a.time)+(a.rev ? ' · Actualizado: '+esc(a.rev.replace(/ \d{4}/,'')) : '')+' · '+readMin(a)+' de lectura</span><button type="button" class="seal dark" data-seal="'+a.id+'" data-from="'+a.id+'">'+I.check+' '+esc(a.seal)+'</button></div>'+
-    (a.fig ? '<figure>'+media(a)+'</figure>' : '<figure>'+ph(a.img,1280,a.alt,a.pos)+'<figcaption>'+esc(a.cap)+'<span class="credit"></span></figcaption></figure>')+
+    (!foto(a) && a.fig ? '<figure>'+media(a)+'</figure>' : '<figure>'+ph(a.img,1280,a.alt,a.pos)+'<figcaption>'+esc(a.cap)+'<span class="credit"></span></figcaption></figure>')+
     (a.claves && a.claves.length ? '<aside class="claves" aria-label="Lo esencial"><h4>Lo esencial</h4><ul>'+a.claves.map(function(c){ return '<li>'+esc(c)+'</li>'; }).join('')+'</ul></aside>' : '')+
     '<div class="reader-body">'+bodyHTML(a)+'</div>'+datosHTML(a)+
     '<div class="reader-src"><h4>Fuentes</h4><ul class="srclist">'+srcItems(a.src)+'</ul><div class="reader-actions"><button class="btn" type="button" data-copy="'+a.id+'">Copiar enlace</button></div></div>'+
