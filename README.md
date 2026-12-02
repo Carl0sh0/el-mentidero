@@ -16,6 +16,8 @@ Medio digital de política, Congreso y economía con datos verificados. *Se habl
 - Solo hechos comprobados. Cada noticia lleva sus fuentes; lo que viene de la prensa va atribuido («según…»).
 - Nunca se inventan citas ni cifras. Las estimaciones propias se marcan como tales y explican su método.
 - **Fotos**: solo con licencia que permita publicarlas. Primero, fotos recientes de fuentes oficiales: Flickr de partidos e instituciones con licencia CC0 o CC BY (Vox España, Partido Popular Europeo, Parlamento de Andalucía…), «Pool Moncloa» e Irekia (Gobierno Vasco). Mirar la licencia en la ficha de cada foto: cambia de una foto a otra (el Flickr del PP publica ahora «todos los derechos reservados»; el del PSOE, CC BY-NC-ND, que no sirve). Nada con NC (no comercial) ni ND (sin recortes). Wikimedia Commons solo de reserva. Nada copiado de webs de noticias, de Google Imágenes ni de redes sociales sin permiso del autor. El pie de foto dice el acto y la fecha.
+- **Cada cifra, su ficha.** Los números de las noticias se escriben `{{clave}}` y se definen en `cifras` (`datos/noticias.js`) con su valor, qué mide, el periodo, la fuente, el tipo (oficial, provisional, cálculo de la redacción o atribuido) y cuándo se comprobó. Si un dato no está cotejado directamente en la fuente oficial, la ficha lo dice. Los escaños y porcentajes de cada partido salen solos: `{{esc_pp}}`, `{{pct_vox}}`, `{{dif_psoe}}`.
+- Firmas reales o «Redacción» / «Unidad de Datos». Nada de nombres inventados.
 - Ningún cambio se publica sin que lo apruebe la dirección (pull request en GitHub).
 
 ## Herramientas
@@ -23,6 +25,7 @@ Medio digital de política, Congreso y economía con datos verificados. *Se habl
 ```bash
 node herramientas/comprobar.js            # coherencia de datos (fotos, fuentes, portada, escaños…)
 node herramientas/comprobar.js --enlaces  # además comprueba que las fuentes responden
+node herramientas/comprobar.js --cifras   # lista los números del texto que aún no tienen ficha
 node herramientas/fotos.js commons <clave> es:Título_de_Wikipedia
 node herramientas/fotos.js archivo <clave> Archivo_de_Commons.jpg
 node herramientas/fotos.js url <clave> <url-imagen> "<autor>" "<licencia>" <url-ficha>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>El Mentidero — Se habla de política. Con datos.</title>
-<meta name="description" content="El Mentidero: política, Congreso y economía pública con datos verificados. Señal en directo 24/7.">
+<meta name="description" content="El Mentidero: política, Congreso y economía pública con datos verificados: cada cifra, con su fuente.">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -398,6 +398,37 @@ body.no-scroll{overflow:hidden}
 .srclist .org{font:800 10px var(--f-sans);letter-spacing:.06em;text-transform:uppercase;color:var(--navy);background:#fff;padding:5px 8px;border-radius:3px;white-space:nowrap;flex:none}
 .srclist a{font:500 14px/1.35 var(--f-sans);color:var(--ink)}
 .srclist a:hover{text-decoration:underline}
+/* ---------- Cifras con ficha ---------- */
+.cifra{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-decoration:underline dotted var(--navy-2);text-decoration-thickness:1.5px;text-underline-offset:3px;font-variant-numeric:tabular-nums}
+.cifra:hover{background:var(--navy-soft);text-decoration-style:solid}
+.stat.is-cifra{display:block;width:100%;text-align:left;border:0;cursor:pointer;font:inherit;color:inherit;transition:background .15s}
+.stat.is-cifra:hover{background:var(--paper-3)}
+.stat.is-cifra b{text-decoration:underline dotted var(--rule-2);text-decoration-thickness:1.5px;text-underline-offset:5px}
+.ficha-v{font:700 clamp(40px,8vw,58px)/1 var(--f-serif);letter-spacing:-.015em;color:var(--ink);margin:14px 0 4px;font-variant-numeric:tabular-nums}
+.ficha-u{font:600 15px/1.35 var(--f-sans);color:var(--muted);margin:0 0 18px}
+.ficha{display:grid;grid-template-columns:120px minmax(0,1fr);gap:0;margin:0;border-top:1px solid var(--rule)}
+.ficha dt,.ficha dd{padding:11px 0;border-bottom:1px solid var(--rule);margin:0}
+.ficha dt{font:700 11px/1.6 var(--f-sans);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.ficha dd{font:500 15px/1.45 var(--f-sans);color:var(--ink-2)}
+.ficha dd a{color:var(--navy);text-decoration:underline;text-underline-offset:2px}
+@media (max-width:520px){ .ficha{grid-template-columns:minmax(0,1fr)} .ficha dt{border-bottom:0;padding-bottom:0} .ficha dd{padding-top:2px} }
+.est{display:inline-flex;align-items:center;gap:6px;font:700 11px var(--f-sans);letter-spacing:.04em;text-transform:uppercase;padding:4px 8px;border-radius:3px}
+.est-oficial{background:var(--ok-soft);color:var(--ok)} .est-provisional{background:var(--cond-soft);color:var(--cond)} .est-calculo{background:var(--navy-soft);color:var(--navy)} .est-atribuido{background:var(--paper-3);color:var(--ink-2)}
+.chk-ok{color:var(--ok);font-weight:700} .chk-no{color:var(--cond);font-weight:700}
+.cdeps{display:flex;flex-wrap:wrap;gap:6px}
+.cdeps .cifra{background:var(--paper-2);padding:3px 8px;border-radius:3px;text-decoration:none;font:600 14px var(--f-sans)}
+.cdeps .cifra:hover{background:var(--navy-soft)}
+.reader-datos{margin:28px 0 0;padding:18px;border-radius:6px;background:var(--paper-2)}
+.reader-datos h4{font:700 11.5px var(--f-sans);letter-spacing:.09em;text-transform:uppercase;margin:0 0 4px}
+.reader-datos p{font:500 13.5px/1.45 var(--f-sans);color:var(--muted);margin:0 0 12px}
+.cflist{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.cflist li{position:relative;display:grid;grid-template-columns:minmax(92px,auto) minmax(0,1fr) auto;gap:12px;align-items:center;padding:8px 10px;background:#fff;border-radius:4px}
+.cflist b{font:700 16px var(--f-serif);font-variant-numeric:tabular-nums;white-space:nowrap}
+.cflist span{font:500 13.5px/1.35 var(--f-sans);color:var(--ink-2)}
+.cflist i{font-style:normal;font:700 13px var(--f-sans)}
+.cflist li:hover{background:var(--navy-soft)}
+.cflist .stretch{background:none;border:0;padding:0;width:0;height:0;cursor:pointer}
+@media (max-width:520px){ .cflist li{grid-template-columns:minmax(0,1fr) auto} .cflist span{grid-column:1/-1;grid-row:2} }
 .m-foot{margin-top:20px;font:500 12px var(--f-sans);color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
 .back-btn{font:600 13px var(--f-sans);color:var(--navy)}
 .levels{display:grid;gap:8px}
@@ -524,7 +555,7 @@ table.res{width:100%;border-collapse:collapse;font:500 13.5px var(--f-sans);font
       <span class="logo-word">El Mentidero</span>
     </a>
     <div class="mast-r">
-      <a class="live-link" href="#directo"><span class="live-dot"></span>Directo <small>24/7</small></a>
+      <a class="live-link" href="#directo"><span class="live-dot"></span>Al minuto</a>
       <button class="icon-btn js-search" type="button" id="searchBtn" aria-label="Buscar" aria-expanded="false" aria-controls="searchPanel"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2"/></svg></button>
       <button class="btn-news" type="button" data-open="newsletter">Boletín</button>
     </div>
@@ -580,29 +611,29 @@ table.res{width:100%;border-collapse:collapse;font:500 13.5px var(--f-sans);font
         <div class="stats" id="stats"></div>
       </div>
 
-      <aside class="live" id="directo" aria-label="Señal en directo 24/7">
+      <aside class="live" id="directo" aria-label="Datos del día y minuto a minuto">
         <div class="live-h">
-          <span class="live-badge"><span class="live-dot"></span>EN DIRECTO 24/7</span>
-          <span class="live-chan">El Mentidero TV</span>
+          <span class="live-badge"><span class="live-dot"></span>AL MINUTO</span>
+          <span class="live-chan">El Mentidero TV · próximamente</span>
         </div>
         <div class="player-shell" id="playerShell">
           <div class="player" id="player">
             <div class="bg" id="plBg"></div>
             <div class="vig"></div>
-            <div class="pl-live"><span class="live-dot w"></span>EN DIRECTO</div>
-            <div class="pl-bug"><svg aria-hidden="true"><use href="#mark-w"/></svg>24H</div>
+            <div class="pl-live"><span class="live-dot w"></span>DATOS DEL DÍA</div>
+            <div class="pl-bug"><svg aria-hidden="true"><use href="#mark-w"/></svg></div>
             <div class="pl-lower" id="plLower"><span class="l1">Especial 29-N</span><span class="l2">La aritmética del nuevo Congreso</span></div>
             <div class="pl-crawl"><span class="clock" id="plClock">--:--</span><div class="crawl-vp"><div class="crawl-track" id="plCrawl"></div></div></div>
-            <div class="pl-paused" id="plPaused" hidden>Señal en pausa</div>
+            <div class="pl-paused" id="plPaused" hidden>En pausa</div>
           </div>
           <div class="pl-controls">
             <button type="button" id="plPlay" aria-label="Pausar la señal"></button>
-            <button type="button" id="plMute" aria-label="Activar sonido"></button>
-            <span class="pl-name">Especial 29-N · Análisis de redacción</span>
+            <button type="button" id="plMute" hidden aria-label="Activar sonido"></button>
+            <span class="pl-name">Titulares y cifras del día</span>
             <button type="button" id="plFs" aria-label="Pantalla completa"></button>
           </div>
         </div>
-        <div class="now"><b>Ahora: Especial 29-N</b><a href="#" id="ytLink" target="_blank" rel="noopener">Ver en YouTube ↗</a></div>
+        <div class="now"><b id="nowTxt">El Mentidero TV: canal en preparación</b><a href="#" id="ytLink" hidden target="_blank" rel="noopener">Ver en YouTube ↗</a></div>
         <div class="seg" role="tablist" aria-label="Actualizaciones">
           <button role="tab" id="tab-live" aria-selected="true" aria-controls="panel-live" type="button">Minuto a minuto</button>
           <button role="tab" id="tab-agenda" aria-selected="false" aria-controls="panel-agenda" type="button" tabindex="-1">Agenda del Congreso</button>
@@ -630,25 +661,25 @@ table.res{width:100%;border-collapse:collapse;font:500 13.5px var(--f-sans);font
           <div class="bars" id="bars"></div>
         </div>
         <div class="tiles">
-          <button class="tile" type="button" data-open="indicadores">
+          <button class="tile" type="button" data-cifra="deuda_pib">
             <span class="tile-k">Deuda pública</span>
             <span class="tile-v">100,3<small>% PIB</small></span>
             <span class="tile-viz"><span class="mbars" title="103,2 % (3T 2025) · 101,4 % (2T 2026) · 100,3 % (sept. 2026)"><i style="height:86%" data-l="3T 25"></i><i style="height:56%" data-l="2T 26"></i><i class="on" style="height:37%" data-l="Sept."></i></span></span>
             <span class="tile-s">Banco de España · sept.</span>
           </button>
-          <button class="tile" type="button" data-open="indicadores">
+          <button class="tile" type="button" data-cifra="ipc_nov">
             <span class="tile-k">Inflación</span>
             <span class="tile-v">4,1<small>%</small></span>
             <span class="tile-viz"><span class="track"><i class="fill" style="width:68.3%"></i><i class="mark" style="left:33.3%" data-l="BCE 2 %"></i></span></span>
             <span class="tile-s">INE · noviembre (avance)</span>
           </button>
-          <button class="tile" type="button" data-open="indicadores">
+          <button class="tile" type="button" data-cifra="e_part">
             <span class="tile-k">Participación</span>
             <span class="tile-v">79,5<small>%</small></span>
             <span class="tile-viz"><svg class="donut" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="15.9" fill="none" stroke="#EFEDE7" stroke-width="6"/><circle cx="20" cy="20" r="15.9" fill="none" stroke="#1B365D" stroke-width="6" stroke-dasharray="79.5 20.5" stroke-dashoffset="25" stroke-linecap="round"/></svg></span>
             <span class="tile-s">Interior · 29-N</span>
           </button>
-          <button class="tile" type="button" data-open="indicadores">
+          <button class="tile" type="button" data-cifra="techo">
             <span class="tile-k">Techo de gasto 2027</span>
             <span class="tile-v">226.032<small>M€</small></span>
             <span class="tile-viz"><span class="delta">▲ 6,6 %</span></span>
@@ -672,8 +703,8 @@ table.res{width:100%;border-collapse:collapse;font:500 13.5px var(--f-sans);font
 
   <section class="wrap block" id="videos" aria-labelledby="vidT">
     <div class="h2">
-      <h2 id="vidT">Documentales y Análisis en Vídeo</h2>
-      <a class="yt-pill" id="subBtn" href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#mark-sq"/></svg><span>El Mentidero TV</span><b>Suscribirse</b></a>
+      <h2 id="vidT">Próximamente en vídeo</h2>
+      <a class="yt-pill" id="subBtn" hidden href="#" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#mark-sq"/></svg><span>El Mentidero TV</span><b>Suscribirse</b></a>
     </div>
     <div class="vgrid" id="vgrid"></div>
   </section>
@@ -711,7 +742,7 @@ table.res{width:100%;border-collapse:collapse;font:500 13.5px var(--f-sans);font
     <div class="foot-bottom">
       <span>© 2026 El Mentidero</span>
       <!-- Aviso de maqueta: eliminar antes de publicar -->
-      <span>Versión de demostración · Datos del 1 dic. 2026 pendientes de cotejo oficial</span>
+      <span id="demoNote">Versión de prueba</span>
     </div>
   </div>
 </footer>
@@ -805,6 +836,63 @@ var EXAMS = DATA.examenes;
 var VIDEOS = DATA.videos;
 
 function srcItems(keys){ return keys.map(function(k){ var s = SRC[k]; return '<li><span class="org">'+esc(s.o)+'</span><a href="'+s.u+'" target="_blank" rel="noopener">'+esc(s.t)+'</a></li>'; }).join(''); }
+/* ========== CIFRAS CON FICHA ========== */
+var CIF = DATA.cifras || {};
+var EST = {oficial:'Dato oficial', provisional:'Oficial provisional', calculo:'Cálculo de la redacción', atribuido:'Información atribuida'};
+function cifra(id){
+  if(CIF[id] && id.charAt(0)!=='_') return CIF[id];
+  var m = /^(esc|pct|dif)_(\w+)$/.exec(id); if(!m) return null;
+  var p = PARTIES.filter(function(x){ return x.id===m[2]; })[0]; if(!p) return null;
+  var b = CIF._esc || {}, o = {per:b.per, src:b.src, est:b.est, ok:b.ok, dir:b.dir, via:b.via};
+  if(m[1]==='esc'){ o.v = String(p.s); o.u = 'escaños de '+p.n; o.q = 'Diputados que obtiene '+p.n+' en el Congreso'; }
+  else if(m[1]==='pct'){ o.v = fmt(p.p,2)+' %'; o.u = 'de los votos, '+p.n; o.q = 'Porcentaje de voto de '+p.n; }
+  else { if(p.d===null) return null; o.v = (p.d>0?'+':'−')+Math.abs(p.d); o.u = 'escaños de '+p.n+' respecto a 2023'; o.q = 'Diferencia de escaños frente a las elecciones de 2023'; }
+  return o;
+}
+var DTF = new Intl.DateTimeFormat('es-ES',{day:'numeric',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Madrid'});
+var DF = new Intl.DateTimeFormat('es-ES',{day:'numeric',month:'short',year:'numeric',timeZone:'Europe/Madrid'});
+function fdate(s){ if(!s) return ''; try{ return s.length<=10 ? DF.format(new Date(s+'T12:00:00Z')) : DTF.format(new Date(s)).replace(',',' a las'); }catch(e){ return s; } }
+function cifBtn(id, from, label){ var c = cifra(id); if(!c) return esc(id); return '<button type="button" class="cifra" data-cifra="'+id+'"'+(from?' data-from="'+from+'"':'')+' aria-label="'+esc(c.v+' '+(c.u||'')+'. Ver la ficha del dato')+'">'+esc(label||c.v)+'</button>'; }
+function richC(s, from){ return rich(s).replace(/\{\{(\w+)\}\}/g, function(_,id){ return cifBtn(id, from); }); }
+function plainC(s){ return String(s).replace(/\{\{(\w+)\}\}/g, function(_,id){ var c = cifra(id); return c ? c.v : ''; }); }
+function cifrasDe(a){
+  var ids = [], seen = {};
+  function add(id){ if(id && !seen[id] && cifra(id)){ seen[id] = 1; ids.push(id); } }
+  (a.stats||[]).forEach(function(s){ add(s.k); });
+  a.body.join(' ').replace(/\{\{(\w+)\}\}/g, function(_,id){ add(id); });
+  return ids;
+}
+function checkLine(c){
+  if(c.est==='calculo') return '<span class="chk-ok">Calculado por la redacción</span> el '+esc(fdate(c.ok))+'.';
+  if(c.dir) return '<span class="chk-ok">✓ Cotejado en la fuente oficial</span> el '+esc(fdate(c.ok))+'.';
+  var via = (c.via||[]).map(function(k){ return SRC[k] ? esc(SRC[k].t.split(' · ')[0]) : ''; }).filter(Boolean);
+  if(c.est==='atribuido') return 'No es un dato oficial: lo afirma la fuente citada. Recogido el '+esc(fdate(c.ok))+'.';
+  return '<span class="chk-no">Pendiente de cotejo directo</span> con la fuente oficial. '+(via.length ? 'Tomado de '+via.join(', ')+' el ' : 'Registrado el ')+esc(fdate(c.ok))+'.';
+}
+function openCifra(id, from){
+  var c = cifra(id); if(!c) return;
+  var s = SRC[c.src];
+  var deps = (c.de||[]).map(function(d){ return cifBtn(d, from, (cifra(d)||{}).v+' · '+((cifra(d)||{}).u||'')); }).join('');
+  openModal('<div class="m-eyebrow">Ficha del dato</div>'+
+    '<div class="ficha-v" id="modalTitle">'+esc(c.v)+'</div><p class="ficha-u">'+esc(c.u||'')+'</p>'+
+    '<div class="m-body"><dl class="ficha">'+
+      '<dt>Qué mide</dt><dd>'+esc(c.q||'')+'</dd>'+
+      (c.per ? '<dt>Periodo</dt><dd>'+esc(c.per)+'</dd>' : '')+
+      '<dt>Tipo</dt><dd><span class="est est-'+c.est+'">'+esc(EST[c.est]||c.est)+'</span></dd>'+
+      (s ? '<dt>Fuente</dt><dd><a href="'+s.u+'" target="_blank" rel="noopener">'+esc(s.t)+'</a></dd>' : '')+
+      (c.m ? '<dt>Método</dt><dd>'+esc(c.m)+'</dd>' : '')+
+      (deps ? '<dt>Calculado con</dt><dd><div class="cdeps">'+deps+'</div></dd>' : '')+
+      '<dt>Comprobación</dt><dd>'+checkLine(c)+'</dd>'+
+    '</dl></div>'+
+    '<div class="m-foot">'+(from?'<button type="button" class="back-btn" data-article="'+from+'">← Volver a la noticia</button>':'<span></span>')+'<span>Si ves un error, avísanos: lo corregimos y lo explicamos.</span></div>');
+}
+function datosHTML(a){
+  var ids = cifrasDe(a); if(!ids.length) return '';
+  var dir = ids.filter(function(id){ var c = cifra(id); return c.dir || c.est==='calculo'; }).length;
+  return '<div class="reader-datos"><h4>Los datos de esta noticia</h4><p>'+ids.length+' cifras con ficha · '+dir+' cotejadas o calculadas por la redacción · '+(ids.length-dir)+' pendientes de cotejo directo. Toca cualquiera para ver de dónde sale.</p><ul class="cflist">'+
+    ids.map(function(id){ var c = cifra(id); return '<li><b>'+esc(c.v)+'</b><span>'+esc(c.u||'')+'</span><i class="'+(c.dir||c.est==='calculo'?'chk-ok':'chk-no')+'">'+(c.dir||c.est==='calculo'?'✓':'Pendiente')+'</i>'+
+      '<button type="button" class="stretch" data-cifra="'+id+'" data-from="'+a.id+'" aria-label="'+esc(c.v+' '+(c.u||'')+'. Ver ficha')+'"></button></li>'; }).join('')+'</ul></div>';
+}
 var LEVELS = '<div class="levels"><div><b class="n">1</b><span><strong>Dato oficial</strong>, con enlace a la fuente primaria.</span></div><div><b class="n">2</b><span><strong>Estimación propia</strong>, con el método publicado.</span></div><div><b class="n">3</b><span><strong>Información atribuida</strong>, siempre con «según».</span></div></div>';
 var PAGES = {
   principios:{e:'El periódico',t:'Principios editoriales',h:'<ul><li><strong>Dato antes que relato.</strong> Cada cifra, con fuente y fecha.</li><li><strong>Información separada de opinión.</strong></li><li><strong>Mismo nivel de exigencia</strong> para todos los partidos.</li><li><strong>Correcciones visibles</strong>, con hora y motivo.</li><li><strong>Imágenes reales</strong>, nunca generadas o manipuladas.</li></ul>'},
@@ -841,7 +929,7 @@ function heroHTML(a){
   return '<article class="hero">'+media(a,1280)+
     '<div class="hero-over">'+tag(a)+
       '<h2 class="hero-t"><a class="stretch" href="#articulo/'+a.id+'">'+esc(a.title)+'</a></h2>'+
-      '<div class="hero-meta"><span>'+esc(a.by)+' · '+esc(when(a.time))+'</span><button type="button" class="seal" data-seal="'+a.id+'">'+I.check+' Verificado</button></div>'+
+      '<div class="hero-meta"><span>'+esc(a.by)+' · '+esc(when(a.time))+'</span><button type="button" class="seal" data-seal="'+a.id+'">'+I.check+' '+a.src.length+' fuentes'+(cifrasDe(a).length ? ' · '+cifrasDe(a).length+' datos' : '')+'</button></div>'+
     '</div></article>';
 }
 function cardHTML(a){
@@ -858,11 +946,11 @@ function bodyHTML(a){
   var out = '', list = [];
   function flush(){ if(list.length){ out += '<ul class="figs">'+list.join('')+'</ul>'; list = []; } }
   a.body.forEach(function(p){
-    if(p.indexOf('- ')===0){ list.push('<li>'+rich(p.slice(2))+'</li>'); return; }
+    if(p.indexOf('- ')===0){ list.push('<li>'+richC(p.slice(2), a.id)+'</li>'); return; }
     flush();
     if(p==='[[resultados]]') out += resultsTable();
     else if(p.indexOf('## ')===0) out += '<h3>'+esc(p.slice(3))+'</h3>';
-    else out += '<p>'+rich(p)+'</p>';
+    else out += '<p>'+richC(p, a.id)+'</p>';
   });
   flush(); return out;
 }
@@ -885,7 +973,10 @@ function renderFeed(sec){
   if(!list.length) list = HOME.map(function(id){ return byId[id]; });
   var h = list[0];
   $('#hero').innerHTML = heroHTML(h);
-  $('#stats').innerHTML = (h.stats||[]).map(function(s){ return '<div class="stat"><b>'+esc(s.v)+'</b><span>'+esc(s.l)+'</span><em class="pill '+s.c+'">'+esc(s.p)+'</em></div>'; }).join('');
+  $('#stats').innerHTML = (h.stats||[]).map(function(s){
+    var inner = '<b>'+esc(s.v)+'</b><span>'+esc(s.l)+'</span><em class="pill '+s.c+'">'+esc(s.p)+'</em>';
+    return s.k && cifra(s.k) ? '<button type="button" class="stat is-cifra" data-cifra="'+s.k+'" aria-label="'+esc(s.v+' '+s.l+'. Ver la ficha del dato')+'">'+inner+'</button>' : '<div class="stat">'+inner+'</div>';
+  }).join('');
   $('#stats').hidden = !h.stats;
   $('#grid').innerHTML = list.slice(1).map(cardHTML).join('');
   $('#latest').hidden = list.length<2;
@@ -968,7 +1059,7 @@ function openArticle(id){
     '<p class="reader-dek">'+esc(a.dek)+'</p>'+
     '<div class="reader-meta"><b>'+esc(a.by)+'</b><span>'+esc(a.time)+' · '+readMin(a)+' de lectura</span><button type="button" class="seal dark" data-seal="'+a.id+'" data-from="'+a.id+'">'+I.check+' '+esc(a.seal)+'</button></div>'+
     (a.fig ? '<figure>'+media(a)+'</figure>' : '<figure>'+ph(a.img,1280,a.alt,a.pos)+'<figcaption>'+esc(a.cap)+'<span class="credit"></span></figcaption></figure>')+
-    '<div class="reader-body">'+bodyHTML(a)+'</div>'+
+    '<div class="reader-body">'+bodyHTML(a)+'</div>'+datosHTML(a)+
     '<div class="reader-src"><h4>Fuentes</h4><ul class="srclist">'+srcItems(a.src)+'</ul><div class="reader-actions"><button class="btn" type="button" data-copy="'+a.id+'">Copiar enlace</button></div></div>'+
     '<section class="talk" id="talk" data-art="'+a.id+'" aria-label="Comentarios"></section>'+
     (rel.length ? '<div class="related"><h4>Sigue leyendo</h4><div class="rel-grid">'+rel.map(cardHTML).join('')+'</div></div>' : '')+
@@ -979,7 +1070,7 @@ function openSources(id, from){
   var a = byId[id]; if(!a) return;
   openModal('<div class="m-eyebrow">Fuentes y metodología</div><h2 class="m-title" id="modalTitle">'+esc(a.title)+'</h2>'+
     '<div class="m-body"><ul class="srclist">'+srcItems(a.src)+'</ul><h3>Cómo verificamos</h3>'+LEVELS+'</div>'+
-    '<div class="m-foot">'+(from?'<button type="button" class="back-btn" data-article="'+from+'">← Volver a la noticia</button>':'<span></span>')+'<span>Comprobado: 1 dic. 2026</span></div>');
+    '<div class="m-foot">'+(from?'<button type="button" class="back-btn" data-article="'+from+'">← Volver a la noticia</button>':'<span></span>')+'<span>Publicado: '+esc(a.time)+'</span></div>');
 }
 function openExam(i){
   var x = EXAMS[i]; if(!x) return;
@@ -989,14 +1080,16 @@ function openExam(i){
     '<p><span class="vb '+x.v+'"><i>'+L[0]+'</i>'+L[1]+'</span></p><p>'+esc(x.whyLong)+'</p>'+
     '<h3>Posiciones</h3><ul class="xpos">'+x.pos.map(function(p){ return '<li><span class="chip" style="color:'+p.c+'">'+esc(p.w)+'</span><span>'+esc(p.x)+'</span></li>'; }).join('')+'</ul>'+
     '<h3>Método</h3><p>'+esc(x.method)+'</p><h3>Fuentes oficiales</h3><ul class="srclist">'+srcItems(x.src)+'</ul></div>'+
-    '<div class="m-foot"><span>Comprobado: 1 dic. 2026</span></div>');
+    '<div class="m-foot"><span>Datos actualizados el '+esc(fdate(DATA.actualizado))+'</span></div>');
 }
 function openVideo(id){
   var v = VIDEOS.filter(function(x){ return x.id===id; })[0]; if(!v) return;
-  openModal('<div class="m-eyebrow">'+esc(v.type)+' · '+esc(v.dur)+'</div><h2 class="m-title" id="modalTitle">'+esc(v.title)+'</h2>'+
-    '<div class="m-body"><p>'+esc(v.sum)+'</p><h3>Capítulos</h3><ul class="chap">'+v.chap.map(function(c){ return '<li><time>'+c[0]+'</time><span>'+esc(c[1])+'</span></li>'; }).join('')+'</ul>'+
+  var live = !!CONFIG.youtubeChannelId;
+  openModal('<div class="m-eyebrow">'+esc(v.type)+' · '+(live ? esc(v.dur) : 'En producción')+'</div><h2 class="m-title" id="modalTitle">'+esc(v.title)+'</h2>'+
+    '<div class="m-body"><p>'+esc(v.sum)+'</p><h3>'+(live ? 'Capítulos' : 'Guion previsto')+'</h3><ul class="chap">'+v.chap.map(function(c){ return '<li>'+(live ? '<time>'+c[0]+'</time>' : '')+'<span>'+esc(c[1])+'</span></li>'; }).join('')+'</ul>'+
     '<h3>Fuentes</h3><ul class="srclist">'+srcItems(v.src)+'</ul></div>'+
-    '<div class="m-foot"><span>'+esc(v.date)+'</span><a class="btn btn-navy" href="'+CONFIG.youtubeChannelUrl+'" target="_blank" rel="noopener">'+I.vplay+' Ver en YouTube</a></div>');
+    (live ? '<div class="m-foot"><span>'+esc(v.date)+'</span><a class="btn btn-navy" href="'+CONFIG.youtubeChannelUrl+'" target="_blank" rel="noopener">'+I.vplay+' Ver en YouTube</a></div>'
+          : '<div class="m-foot"><span>Estreno por anunciar en El Mentidero TV</span></div>'));
 }
 function openPage(key){
   if(key==='moderacion'){ if(P.admin) openMod(); return; }
@@ -1260,7 +1353,7 @@ function initSearch(){
     var v = q.value.trim(); act = -1;
     if(v.length<2){ sr.innerHTML = HINT; return; }
     var nv = norm(v);
-    var res = ARTICLES.filter(function(a){ return norm(a.sec.map(function(x){ return SECTIONS[x]; }).join(' ')+' '+a.kicker+' '+a.title+' '+a.dek+' '+a.body.join(' ')).indexOf(nv)>-1; }).slice(0,6);
+    var res = ARTICLES.filter(function(a){ return norm(a.sec.map(function(x){ return SECTIONS[x]; }).join(' ')+' '+a.kicker+' '+a.title+' '+a.dek+' '+plainC(a.body.join(' '))).indexOf(nv)>-1; }).slice(0,6);
     var vids = VIDEOS.filter(function(x){ return norm(x.title+' '+x.sum).indexOf(nv)>-1; });
     sr.innerHTML = (res.map(function(a){ return '<a href="#articulo/'+a.id+'">'+media(a,250)+'<span><span class="sr-t">'+mark(a.title,v)+'</span><span class="sr-s">'+esc(SECTIONS[a.sec[0]])+' · '+esc(when(a.time))+'</span></span></a>'; }).join('')+
       vids.map(function(x){ return '<a href="#videos" data-video="'+x.id+'"><span class="ph loaded" style="background:var(--navy)"></span><span><span class="sr-t">'+mark(x.title,v)+'</span><span class="sr-s">Vídeo · '+esc(x.dur)+'</span></span></a>'; }).join('')) || HINT;
@@ -1300,6 +1393,10 @@ function initPlayer(){
   $('#plCrawl').innerHTML = crawl+crawl;
   bgImage($('#plBg'),'cortes');
   if(CONFIG.youtubeChannelId){
+    /* Con canal real: etiquetas de directo */
+    muteB.hidden = false; $('#ytLink').hidden = false; $('#subBtn').hidden = false;
+    $('.live-badge').lastChild.textContent = 'EN DIRECTO'; $('.live-chan').textContent = 'El Mentidero TV';
+    $('.pl-live').lastChild.textContent = 'EN DIRECTO'; $('#nowTxt').textContent = 'El Mentidero TV en directo';
     var f = document.createElement('iframe');
     f.src = 'https://www.youtube.com/embed/live_stream?channel='+encodeURIComponent(CONFIG.youtubeChannelId)+'&autoplay=1&mute=1';
     f.title = 'El Mentidero TV en directo'; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
@@ -1331,10 +1428,14 @@ function initExams(){
   }).join('');
 }
 function initVideos(){
+  /* Pie: transparencia sobre la comprobación de las cifras */
+  var ids = Object.keys(CIF).filter(function(k){ return k.charAt(0)!=='_'; });
+  var ok = ids.filter(function(k){ return CIF[k].dir || CIF[k].est==='calculo'; }).length;
+  $('#demoNote').textContent = 'Versión de prueba · Datos actualizados el '+fdate(DATA.actualizado)+' · '+ids.length+' cifras con ficha, '+ok+' cotejadas o calculadas por la redacción';
   $('#vgrid').innerHTML = VIDEOS.map(function(v,i){
     var media = v.graphic ? '<span class="vgraphic" aria-hidden="true"><b>'+esc(v.graphic)+'</b></span>' : ph(v.img,i===0?1280:640,v.title);
     return '<a class="vt'+(i===0?' vt-lg':'')+'" href="#videos" data-video="'+v.id+'"><span class="vt-sizer"></span>'+media+
-      '<span class="vplay">'+I.vplay+'</span><span class="vt-over"><span class="vt-badges"><b>'+esc(v.type)+'</b><b>'+esc(v.dur)+'</b></span><span class="vt-t">'+esc(v.title)+'</span></span></a>';
+      '<span class="vplay">'+I.vplay+'</span><span class="vt-over"><span class="vt-badges"><b>'+esc(v.type)+'</b><b>'+(CONFIG.youtubeChannelId ? esc(v.dur) : 'En producción')+'</b></span><span class="vt-t">'+esc(v.title)+'</span></span></a>';
   }).join('');
   hydrate($('#vgrid'));
 }
@@ -1344,6 +1445,7 @@ function initGlobal(){
   document.addEventListener('click', function(e){
     var t;
     if((t = e.target.closest('[data-close]'))){ closeModal(); return; }
+    if((t = e.target.closest('[data-cifra]'))){ e.preventDefault(); e.stopPropagation(); openCifra(t.getAttribute('data-cifra'), t.getAttribute('data-from')); return; }
     if((t = e.target.closest('[data-seal]'))){ e.preventDefault(); e.stopPropagation(); openSources(t.getAttribute('data-seal'), t.getAttribute('data-from')); return; }
     if((t = e.target.closest('[data-article]'))){ openArticle(t.getAttribute('data-article')); return; }
     if((t = e.target.closest('[data-exam]'))){ openExam(+t.getAttribute('data-exam')); return; }
