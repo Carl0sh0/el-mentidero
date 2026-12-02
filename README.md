@@ -9,6 +9,7 @@ Medio digital de política, Congreso y economía con datos verificados. *Se habl
 | `index.html` | Estructura de la página. Rara vez cambia. |
 | `css/estilos.css` | Diseño: colores, tipografía, maquetación. |
 | `js/app.js` | Funcionamiento: portada, noticias, fichas de cifras, buscador, participación. |
+| `noticia/` | Una página propia por noticia (enlace compartible, la lee Google). **Se genera**: no se edita a mano. Más `sitemap.xml` y `robots.txt`. |
 | `datos/noticias.js` | **Todo el contenido editorial**: noticias, fuentes, cifras con su ficha, fotos, última hora, minuto a minuto, agenda, examen de los datos y vídeos. Es lo que se actualiza cada día. |
 | `datos/banco.json` | **Banco de fotos** con licencia comprobada, etiquetadas por persona, tema y lugar. Se usa con `herramientas/banco.js`. |
 | `img/` | Fotos, guardadas aquí con su autor y licencia (ver `datos/noticias.js` → `imagenes`). |
@@ -28,6 +29,7 @@ Medio digital de política, Congreso y economía con datos verificados. *Se habl
 ## Herramientas
 
 ```bash
+node herramientas/generar-paginas.js     # regenera noticia/, sitemap.xml y robots.txt (tras tocar noticias o index.html)
 node herramientas/comprobar.js            # coherencia de datos (fotos, fuentes, portada, escaños…)
 node herramientas/comprobar.js --enlaces  # además comprueba que las fuentes responden
 node herramientas/comprobar.js --cifras   # lista los números del texto que aún no tienen ficha

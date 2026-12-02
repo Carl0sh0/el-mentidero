@@ -33,7 +33,8 @@ Actualizada: 2 dic. 2026, 14:45. Marca **(tú)** = depende de la dirección; el 
 - [x] Código ordenado: `index.html` (estructura), `css/estilos.css`, `js/app.js`, `datos/noticias.js`.
 - [x] Bloque «Por qué fiarte» en portada y página «Cómo trabajamos».
 - [x] Fe de errores automática a partir de los apartados «## Corrección».
-- [ ] Páginas propias para cada noticia (enlace compartible y buscable en Google), en lugar de la ventana.
+- [x] Páginas propias para cada noticia (`noticia/<id>.html`, con título, Open Graph y datos estructurados para Google) y mapa del sitio. Se regeneran con `node herramientas/generar-paginas.js`.
+- [ ] Al publicar con dominio: `BASE_URL=https://dominio node herramientas/generar-paginas.js` (canonical, sitemap y fotos de vista previa con dirección absoluta).
 - [ ] Revisión de accesibilidad y velocidad antes del lanzamiento.
 
 ## 5. Fotos

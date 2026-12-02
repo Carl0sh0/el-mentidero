@@ -28,6 +28,11 @@ D.ultimaHora.forEach(t => ok(byId[t[2]], 'última hora: ' + t[2] + ' no existe')
 D.minuto.forEach(l => ok(!l.a || byId[l.a], 'minuto a minuto: ' + l.a + ' no existe'));
 D.examenes.forEach(x => (x.src || []).forEach(k => ok(D.fuentes[k], 'examen "' + x.title + '": fuente ' + k)));
 D.videos.forEach(v => { (v.src || []).forEach(k => ok(D.fuentes[k], 'vídeo ' + v.id + ': fuente ' + k)); ok(v.graphic || D.imagenes[v.img], 'vídeo ' + v.id + ' sin imagen'); });
+if (fs.existsSync(path.join(ROOT, 'noticia'))) {
+  const hay = fs.readdirSync(path.join(ROOT, 'noticia')).filter(f => f.endsWith('.html')).map(f => f.slice(0, -5));
+  const faltan = D.noticias.filter(a => !hay.includes(a.id)).map(a => a.id), sobran = hay.filter(id => !byId[id]);
+  ok(!faltan.length && !sobran.length, 'noticia/: páginas desactualizadas (faltan: ' + faltan.join(', ') + ' · sobran: ' + sobran.join(', ') + '). Ejecuta: node herramientas/generar-paginas.js');
+}
 const MALA = /(NC|ND)|non.?commercial|no.?deriv|all rights reserved|todos los derechos/i;
 Object.values(D.imagenes).forEach(i => ok(!MALA.test(i.licencia), 'foto con licencia no válida (NC/ND/reservada): ' + i.f + ' · ' + i.licencia));
 let banco = []; try { banco = JSON.parse(fs.readFileSync(path.join(ROOT, 'datos', 'banco.json'), 'utf8')); } catch (e) {}
