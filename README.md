@@ -42,6 +42,6 @@ node herramientas/construir-prueba.js     # copia para el enlace de prueba en Cl
 
 - Cotejar las cifras con las fuentes oficiales y quitar el aviso de demostración del pie.
 - Conectar el boletín a un servicio de envío.
-- ID del canal de YouTube en `CONFIG.youtubeChannelId` (`index.html`).
+- ID del canal de YouTube en `CONFIG.youtubeChannelId` (`js/app.js`).
 - Datos de la sociedad editora en Aviso legal, Privacidad y Normas.
 - Alojamiento y dominio; registro de usuarios para los comentarios.

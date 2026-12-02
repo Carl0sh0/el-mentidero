@@ -173,8 +173,9 @@ noticias: [
   title:'Sánchez deja la Secretaría General del PSOE',
   dek:'Seguirá como presidente en funciones hasta la investidura. Una gestora dirigirá el partido hasta un congreso extraordinario.',
   by:'Redacción', time:'1 dic. 2026 · 12:20', seal:'BOE · Interior', src:['ce','lgob','interior'],
+  lugar:'Madrid', claves:['Pedro Sánchez renuncia a la Secretaría General del PSOE tras lograr 116 escaños.','Seguirá como presidente del Gobierno en funciones hasta la nueva investidura.','Una comisión gestora dirigirá el partido hasta un congreso extraordinario.'],
   body:[
-   'Pedro Sánchez ha renunciado a la Secretaría General del PSOE tras las elecciones del 29 de noviembre, en las que los socialistas han obtenido 116 escaños (28,87 %).',
+   'Pedro Sánchez ha renunciado a la Secretaría General del PSOE tras las elecciones del 29 de noviembre, en las que los socialistas han obtenido {{esc_psoe}} escaños ({{pct_psoe}}).',
    'Una comisión gestora dirigirá el partido hasta un congreso extraordinario, cuya fecha aún no está decidida.',
    '## Presidente en funciones',
    'La renuncia afecta al partido, no al Gobierno. Según el artículo 101 de la Constitución, el Gobierno sigue en funciones hasta la toma de posesión del nuevo.',
@@ -186,6 +187,7 @@ noticias: [
   title:'El camino hasta la investidura, fecha a fecha',
   dek:'Las Cortes se constituyen el 23 de diciembre. Si en dos meses no hay presidente, habrá nuevas elecciones.',
   by:'Redacción', time:'1 dic. 2026 · 11:05', seal:'BOE · JEC', src:['ce','jec','congreso'],
+  lugar:'Madrid', claves:['El escrutinio general es del 4 al 7 de diciembre y la proclamación, el 8 de diciembre.','Congreso y Senado se constituyen el 23 de diciembre para elegir sus Mesas.','La investidura requiere 176 votos en primera votación o mayoría simple 48 horas después.'],
   body:[
    'Estas son las etapas que quedan hasta que el Congreso elija presidente del Gobierno.',
    '## 4–7 de diciembre · Escrutinio general',
@@ -195,17 +197,18 @@ noticias: [
    '## Después · Consultas del Rey',
    'El Rey recibe a los grupos y propone un candidato a través de la Presidencia del Congreso (art. 99 de la Constitución).',
    '## Investidura',
-   'Hacen falta 176 votos en la primera votación o más síes que noes en la segunda, 48 horas después. Si en dos meses no hay presidente, se disuelven las Cortes.'
+   'Hacen falta {{mayoria}} votos en la primera votación o más síes que noes en la segunda, {{inv_48h}} después. Si en {{inv_2meses}} no hay presidente, se disuelven las Cortes.'
   ]},
 { id:'a-pge', sec:['economia'], kicker:'Presupuestos', img:'aduana',
   alt:'Real Casa de la Aduana, sede de Hacienda', cap:'Real Casa de la Aduana, sede del Ministerio de Hacienda.',
   title:'2027 empezará sin presupuestos nuevos',
   dek:'Un Gobierno en funciones no puede presentarlos. Las cuentas vigentes se prorrogan automáticamente.',
   by:'Unidad de Datos', time:'1 dic. 2026 · 10:30', seal:'BOE · Hacienda', src:['lgob','ce','lgp','hac','airef','congreso'],
+  lugar:'Madrid', claves:['Un Gobierno en funciones no puede presentar Presupuestos; se prorrogan los vigentes el 1 de enero.','El límite de gasto aprobado para 2027 era de 226.032 millones, un 6,6 % más.','El próximo Ejecutivo deberá aprobar su propio techo de gasto tras la investidura.'],
   body:[
    'La Ley del Gobierno (art. 21.5) impide al Gobierno en funciones aprobar el proyecto de Presupuestos. El 1 de enero se prorrogarán las cuentas vigentes (art. 134.4 de la Constitución).',
    '## El techo de gasto',
-   'El Consejo de Ministros aprobó para 2027 un límite de gasto de 226.032 millones, un 6,6 % más que el año anterior, con un objetivo de déficit del 1,5 % del PIB.',
+   'El Consejo de Ministros aprobó para 2027 un límite de gasto de {{techo}}, un 6,6 % más que el año anterior, con un objetivo de déficit del 1,5 % del PIB.',
    '## Dos rechazos',
    'El Congreso rechazó dos veces la senda de estabilidad. En la segunda votación, el 23 de julio: 176 votos en contra, 166 a favor y 5 abstenciones.',
    'El próximo Gobierno, una vez investido, deberá aprobar su propio techo de gasto antes de presentar las cuentas.'
@@ -215,9 +218,10 @@ noticias: [
   title:'Vox iguala su récord: 52 escaños',
   dek:'Gana 19 diputados y se convierte en imprescindible para la mayoría del PP.',
   by:'Redacción', time:'30 nov. 2026 · 23:50', seal:'Interior', src:['interior'],
+  lugar:'Madrid', claves:['Vox logra 52 escaños y el 16,10 % de los votos, igualando su marca de 2019.','PP y UPN-PP suman 134 diputados sin Vox, a 42 de la mayoría absoluta.','Se Acabó la Fiesta obtiene el 1,63 % y queda fuera del Congreso.'],
   body:[
-   'Vox obtiene 52 escaños y 4.555.225 votos (16,10 %). Iguala su mejor resultado, el de noviembre de 2019, y suma 19 diputados más que en 2023.',
-   'Sin Vox, PP y UPN-PP suman 134 escaños, 42 por debajo de la mayoría absoluta.',
+   'Vox obtiene {{esc_vox}} escaños y 4.555.225 votos ({{pct_vox}}). Iguala su mejor resultado, el de noviembre de 2019, y suma 19 diputados más que en 2023.',
+   'Sin Vox, PP y UPN-PP suman {{e_ppupn}} escaños, 42 por debajo de la mayoría absoluta.',
    '## Condiciones publicadas',
    'Según distintos medios, Vox pide entrar en el Gobierno y aplicar la «prioridad nacional» en ayudas. Lo analizamos en El Examen de los Datos.',
    '## Fuera del Congreso',
@@ -228,8 +232,9 @@ noticias: [
   title:'La deuda baja al 100,3 % del PIB, pero bate récord en euros',
   dek:'Las Administraciones deben 1,767 billones. El dato trimestral llega el 15 de diciembre.',
   by:'Unidad de Datos', time:'17 nov. 2026', seal:'Banco de España', src:['bde','airef'],
+  lugar:'Madrid', claves:['La deuda pública alcanza en septiembre un máximo histórico de 1.767.154 millones de euros.','Sobre el PIB baja al 100,3 % desde el 101,4 % del segundo trimestre y el 103,2 % de hace un año.','El dato trimestral definitivo se publica el 15 de diciembre.'],
   body:[
-   'La deuda de las Administraciones Públicas fue en septiembre del 100,3 % del PIB, según el Banco de España: 1.767.154 millones de euros, máximo histórico.',
+   'La deuda de las Administraciones Públicas fue en septiembre del {{deuda_pib}} del PIB, según el Banco de España: {{deuda_eur}} millones de euros, máximo histórico.',
    'La ratio baja desde el 101,4 % del segundo trimestre y el 103,2 % de un año antes porque el PIB crece más deprisa que la deuda.',
    '## Nota metodológica',
    'En los meses que no cierran trimestre, el Banco de España usa un PIB estimado. El dato del 15 de diciembre puede variar ligeramente.'
@@ -239,6 +244,7 @@ noticias: [
   title:'Qué puede hacer, y qué no, un Gobierno en funciones',
   dek:'Despacho ordinario y decretos urgentes, sí. Presupuestos y proyectos de ley, no.',
   by:'Redacción', time:'30 nov. 2026', seal:'BOE', src:['ce','lgob'],
+  lugar:'Madrid', claves:['El Gobierno cesa tras las elecciones y sigue en funciones hasta la toma de posesión del nuevo.','No puede aprobar Presupuestos, presentar proyectos de ley ni disolver las Cortes.','Sí puede gestionar el despacho ordinario y aprobar decretos-leyes urgentes.'],
   body:[
    'El Gobierno cesa tras las elecciones y sigue en funciones hasta que toma posesión el nuevo (art. 101 de la Constitución). Sus límites están en el artículo 21 de la Ley del Gobierno.',
    '## No puede',
@@ -251,8 +257,9 @@ noticias: [
   title:'Frente Amplio logra 10 escaños; Podemos se queda fuera',
   dek:'La coalición de Ada Colau obtiene el 5,07 %. Irene Montero deja la política institucional.',
   by:'Redacción', time:'30 nov. 2026 · 22:15', seal:'Interior', src:['interior'],
+  lugar:'Madrid', claves:['Frente Amplio consigue 10 escaños y 1.434.767 votos (5,07 %).','Podemos se queda sin representación con 91.891 votos (0,32 %) e Irene Montero deja la política institucional.','En 2023 Sumar y Podemos concurrieron juntos y lograron 31 diputados.'],
   body:[
-   'Frente Amplio (IU, Movimiento Sumar, Comuns, Más Madrid y otros) obtiene 10 escaños y 1.434.767 votos (5,07 %).',
+   'Frente Amplio (IU, Movimiento Sumar, Comuns, Más Madrid y otros) obtiene {{esc_fa}} escaños y 1.434.767 votos ({{pct_fa}}).',
    'Podemos, en solitario, logra 91.891 votos (0,32 %) y ningún escaño. Irene Montero ha anunciado que deja la política institucional.',
    'En 2023, Sumar —con Podemos dentro— obtuvo 31 escaños; las cifras no son directamente comparables.'
   ]},
@@ -261,6 +268,7 @@ noticias: [
   title:'El PP gana 126 senadores y se encamina a la mayoría',
   dek:'Con UPN-PP suma 128 escaños electos. Faltan los senadores autonómicos.',
   by:'Redacción', time:'1 dic. 2026 · 09:45', seal:'Interior · Senado', src:['interior','senado','ce'],
+  lugar:'Madrid', claves:['El PP logra 126 senadores electos y alcanza 128 junto a UPN-PP.','El reparto definitivo de la Cámara Alta depende de los senadores autonómicos.','La mayoría del Senado es clave para el artículo 155 y las reformas constitucionales.'],
   body:[
    'El PP obtiene 126 senadores, más 2 de UPN-PP en Navarra. El reparto final dependerá también de los senadores que designen los parlamentos autonómicos.',
    '## Por qué importa',
@@ -271,6 +279,7 @@ noticias: [
   title:'Navarra debate 806 enmiendas a sus presupuestos',
   dek:'Rechazadas las enmiendas a la totalidad de UPN, PP y Vox.',
   by:'Redacción', time:'1 dic. 2026 · 09:10', seal:'Parlamento de Navarra', src:['navarra'],
+  lugar:'Pamplona', claves:['El Parlamento de Navarra rechazó las enmiendas a la totalidad de UPN, PP y Vox.','Las cuentas forales de 2027 pasan ahora a fase de comisión.','Se debaten 806 enmiendas parciales a los presupuestos.'],
   body:[
    'El Parlamento de Navarra rechazó el 19 y el 20 de noviembre las enmiendas a la totalidad de UPN, PP y Vox a los presupuestos forales de 2027.',
    'Desde hoy, la comisión debate 806 enmiendas parciales.'
@@ -280,6 +289,7 @@ noticias: [
   title:'Bilbao salva su presupuesto e incorpora 16 enmiendas',
   dek:'PNV y PSE aceptan cambios de la oposición por 1,27 millones.',
   by:'Redacción', time:'1 dic. 2026 · 08:40', seal:'Ayuntamiento de Bilbao', src:['bilbao'],
+  lugar:'Bilbao', claves:['PNV y PSE-EE rechazan las enmiendas a la totalidad de EH Bildu, PP y Elkarrekin Podemos.','El gobierno municipal incorpora 16 enmiendas parciales de la oposición.','Los cambios aceptados al presupuesto de 2027 suman 1.266.500 euros.'],
   body:[
    'PNV y PSE-EE rechazan las enmiendas a la totalidad de EH Bildu, PP y Elkarrekin Podemos al presupuesto municipal de 2027.',
    'El gobierno municipal acepta 16 enmiendas parciales por 1.266.500 euros.'
@@ -289,6 +299,7 @@ noticias: [
   title:'Gipuzkoa: ninguna enmienda a la totalidad',
   dek:'La oposición registra 312 enmiendas parciales. Votación el 18 de diciembre.',
   by:'Redacción', time:'30 nov. 2026', seal:'Juntas Generales', src:['gipuzkoa'],
+  lugar:'San Sebastián', claves:['Los presupuestos forales de 2027 no reciben enmiendas a la totalidad.','EH Bildu, PP y Elkarrekin Podemos registran 312 enmiendas parciales.','Las cuentas de Gipuzkoa se votan el 18 de diciembre.'],
   body:[
    'Los presupuestos forales de 2027 no han recibido enmiendas a la totalidad, por lo que se suspende ese debate.',
    'EH Bildu, PP y Elkarrekin Podemos registran 312 enmiendas parciales. Las cuentas se votan el 18 de diciembre.'
@@ -298,6 +309,7 @@ noticias: [
   title:'Del 23-J al 29-N, en seis cifras',
   dek:'Escaños, bloques, participación y deuda: qué ha cambiado.',
   by:'Unidad de Datos', time:'1 dic. 2026 · 07:30', seal:'Interior · BdE', src:['interior','bde','congreso'],
+  lugar:'Madrid', claves:['PP y PSOE pierden cinco escaños cada uno frente a las generales de 2023; Vox sube de 33 a 52.','El bloque de la investidura de 2023 pasa de 179 votos a 157 escaños.','La participación sube al 79,52 % y la deuda baja del 103,2 % al 100,3 % del PIB.'],
   body:[
    'Comparativa con las generales del 23 de julio de 2023.',
    '- **{{esc_pp}}** escaños del PP (137 en 2023).',
@@ -312,6 +324,7 @@ noticias: [
   title:'Cómo se llegó al 29-N',
   dek:'Del rechazo de los decretos de vivienda a la disolución del 5 de octubre.',
   by:'Unidad de Datos', time:'29 nov. 2026', seal:'BOE · Congreso', src:['moncloa','congreso','ce'],
+  lugar:'Madrid', claves:['Sánchez disolvió las Cortes el 5 de octubre tras no convalidarse dos decretos de vivienda.','Antes, el Congreso había rechazado dos veces la senda de déficit para 2027.','La campaña electoral se celebró del 13 al 27 de noviembre.'],
   body:[
    'El 5 de octubre de 2026, Pedro Sánchez anunció la disolución de las Cortes y elecciones para el 29 de noviembre.',
    'Lo hizo después de que el Congreso no convalidara dos reales decretos-leyes sobre vivienda. Antes, la Cámara había rechazado dos veces la senda de déficit para 2027.',
@@ -413,6 +426,7 @@ noticias: [
   title:'174 diputados se estrenarán en el Congreso, según un primer recuento',
   dek:'Casi la mitad de la Cámara. Es un cálculo preliminar que puede cambiar con el voto exterior y las renuncias.',
   by:'Unidad de Datos', time:'1 dic. 2026 · 12:45', seal:'Prensa (Público)', src:['pr_publico','jec'],
+  lugar:'Madrid', claves:['Un análisis preliminar de Público cifra en 174 los diputados sin escaño en la legislatura anterior.','Supondría renovar el 49,7 % de la Cámara y el segundo Congreso con más mujeres.','El dato es provisional hasta el escrutinio general y las posibles renuncias de actas.'],
   body:[
    'Según un análisis preliminar del diario Público, 174 de los 350 diputados electos el 29-N no tenían escaño en la legislatura anterior: el 49,7 % de la Cámara.',
    'El mismo análisis apunta a que será el segundo Congreso con más mujeres de la historia.',
@@ -424,6 +438,7 @@ noticias: [
   title:'Los últimos decretos de Sánchez se votan el 22 de diciembre',
   dek:'La Diputación Permanente decidirá sobre cuatro decretos, un día antes de que se constituyan las nuevas Cortes.',
   by:'Redacción', time:'1 dic. 2026 · 11:40', seal:'Constitución · Prensa', src:['ce','congreso','pr_decretos','pr_vivienda'],
+  lugar:'Madrid', claves:['La Diputación Permanente votará el 22 de diciembre los cuatro últimos decretos-leyes del Gobierno.','Afectan a permisos, banca, créditos al consumo y ayudas al transporte público hasta 2027.','Su composición responde al Congreso saliente, no al elegido el 29-N.'],
   body:[
    'La Diputación Permanente del Congreso votará el 22 de diciembre los cuatro últimos decretos-leyes del Gobierno, según Demócrata. Tratan sobre permisos, banca, créditos al consumo y ayudas al transporte público hasta 2027.',
    'Están en vigor desde su publicación, pero deben someterse a votación en los 30 días siguientes (art. 86 de la Constitución).',
@@ -437,6 +452,7 @@ noticias: [
   title:'Cómo se reparten los 350 escaños',
   dek:'Dos por provincia, el resto según la población y la ley D’Hondt dentro de cada circunscripción.',
   by:'Redacción', time:'30 nov. 2026', seal:'BOE (LOREG)', src:['loreg','ce'],
+  lugar:'Madrid', claves:['Cada provincia parte con dos diputados (uno Ceuta y Melilla) y 248 se reparten por población.','Solo optan al reparto las listas que alcanzan al menos el 3 % de los votos válidos en la provincia.','Los escaños se asignan mediante la fórmula D’Hondt dentro de cada circunscripción.'],
   body:[
    'La Ley Electoral (LOREG, arts. 161 a 163) fija cómo se convierten los votos en escaños.',
    '## Entre provincias',
@@ -451,6 +467,7 @@ noticias: [
   title:'Qué puede hacer, y qué no, el Senado',
   dek:'Puede vetar o enmendar leyes, pero el Congreso tiene la última palabra. Es decisivo para el 155 y las reformas constitucionales.',
   by:'Redacción', time:'1 dic. 2026 · 08:15', seal:'Constitución', src:['ce','senado'],
+  lugar:'Madrid', claves:['El Senado dispone de dos meses (20 días si es urgente) para vetar o enmendar leyes del Congreso.','El Congreso puede levantar el veto y aceptar o rechazar las enmiendas de la Cámara Alta.','Su mayoría es imprescindible para aplicar el artículo 155 y las reformas constitucionales, pero no vota la investidura.'],
   body:[
    '## Leyes',
    'El Senado tiene dos meses para vetar o enmendar un proyecto aprobado por el Congreso; veinte días si es urgente (art. 90). El veto exige mayoría absoluta.',
@@ -465,6 +482,7 @@ noticias: [
   title:'La inflación baja al 4,1 % en noviembre',
   dek:'Ocho décimas menos que en octubre, por el abaratamiento de los carburantes. La subyacente cae al 2,6 %.',
   by:'Unidad de Datos', time:'27 nov. 2026', seal:'INE', src:['ine11','ine'],
+  lugar:'Madrid', claves:['El IPC adelantado de noviembre cae al 4,1 % anual, ocho décimas menos que en octubre.','La inflación subyacente baja al 2,6 % y los precios retroceden un 0,6 % respecto al mes anterior.','El descenso se debe sobre todo al abaratamiento de los carburantes frente a noviembre de 2025.'],
   body:[
    'El indicador adelantado del INE sitúa la inflación anual en el {{ipc_nov}} en noviembre, frente al {{ipc_oct}} de octubre.',
    '- **{{ipc_nov}}**: IPC general, tasa anual.',
@@ -481,6 +499,7 @@ noticias: [
   title:'Las pensiones subirían un 3,5 % en 2027',
   dek:'Es la media del IPC de diciembre a noviembre con el dato adelantado. Falta el definitivo de noviembre.',
   by:'Unidad de Datos', time:'28 nov. 2026', seal:'BOE · INE', src:['lpens','ine11','ss','pr_pens'],
+  lugar:'Madrid', claves:['Con el IPC adelantado de noviembre, la media anual de los últimos 12 meses queda en el 3,5 %.','Ese porcentaje supondría unos 774 euros más al año para la pensión media de jubilación.','La subida definitiva depende del IPC definitivo de noviembre y puede aprobarse por decreto-ley.'],
   body:[
    'La Ley 21/2021 actualiza cada enero las pensiones contributivas con la media de las tasas anuales del IPC de diciembre a noviembre. Con el dato adelantado de noviembre ({{ipc_nov}}), esa media queda en el {{pens_2027}}, según los cálculos publicados a partir de los datos del INE.',
    'En 2026 la subida fue del {{pens_2026}}.',
@@ -494,6 +513,7 @@ noticias: [
   title:'Las comunidades recibirán 170.529 millones a cuenta en 2027',
   dek:'Un 8,1 % más. Con la liquidación de 2025, el total llega a 185.593 millones. El decreto debe convalidarse.',
   by:'Unidad de Datos', time:'17 nov. 2026', seal:'Hacienda · Prensa', src:['hac','pr_fin','pr_art14'],
+  lugar:'Madrid', claves:['Las comunidades de régimen común recibirán 170.529 millones en entregas a cuenta en 2027 (+8,1 %).','Sumando la liquidación de 2025, la financiación alcanza los 185.593 millones (+9,1 %).','La medida va incluida en el decreto-ley del salario mínimo, pendiente de convalidación parlamentaria.'],
   body:[
    'El Consejo de Ministros del 17 de noviembre actualizó las entregas a cuenta de 2027: el adelanto mensual de impuestos que el Estado transfiere a las comunidades de régimen común.',
    '- **170.529 M€** en entregas a cuenta, un 8,1 % más.',
@@ -509,6 +529,7 @@ noticias: [
   title:'Cinco cifras que hereda el próximo Gobierno',
   dek:'Más empleo y más paro, inflación a la baja y deuda por encima del 100 % del PIB.',
   by:'Unidad de Datos', time:'1 dic. 2026 · 07:00', seal:'INE · Banco de España', src:['epa','ine11','bde'],
+  lugar:'Madrid', claves:['El empleo alcanza 22.852.600 ocupados en el tercer trimestre, aunque la tasa de paro sube al 10,18 %.','La inflación adelantada de noviembre modera al 4,1 % y la subyacente baja al 2,6 %.','La deuda pública se sitúa en 1.767.154 millones de euros, el 100,3 % del PIB en septiembre.'],
   body:[
    'Los últimos datos oficiales antes de que se forme Gobierno.',
    '- **{{epa_ocup}}** ocupados en el tercer trimestre, {{epa_ocup_var}} más que hace un año (EPA).',
@@ -522,6 +543,7 @@ noticias: [
   title:'Andalucía tramita 1.538 enmiendas a su presupuesto de 2027',
   dek:'Las primeras cuentas del Gobierno de PP y Vox suman 54.716,7 millones, un 6 % más.',
   by:'Redacción', time:'1 dic. 2026 · 10:10', seal:'Parlamento · Prensa', src:['parland','pr_and1','pr_and2'],
+  lugar:'Sevilla', claves:['El presupuesto andaluz de 2027 asciende a 54.716,7 millones (+6 %) y superó la totalidad el 11 de noviembre.','Los grupos presentan 1.538 enmiendas parciales, frente a las 2.660 del ejercicio anterior.','La oposición no acudió al debate de totalidad al coincidir con una huelga general.'],
   body:[
    'El proyecto superó el debate de totalidad el 11 de noviembre. La oposición no acudió al Pleno, que coincidió con una huelga general, y sus enmiendas se votaron sin defensa.',
    '## Las enmiendas parciales',
@@ -536,6 +558,7 @@ noticias: [
   title:'Así van las cuentas de 2027 en las comunidades',
   dek:'Aragón y Canarias superan el primer examen. Andalucía y Navarra, en fase de enmiendas.',
   by:'Unidad de Datos', time:'1 dic. 2026 · 09:00', seal:'Parlamentos · Prensa', src:['parland','aragon','parcan','navarra','gipuzkoa','pr_ara','pr_can'],
+  lugar:'Madrid', claves:['Aragón (9.594,7 M€) y Canarias (13.209 M€) superan las enmiendas a la totalidad de sus cuentas de 2027.','Andalucía (1.538 enmiendas parciales) y Navarra (806) tramitan ya sus cambios en comisión.','Gipuzkoa pasa sin enmiendas a la totalidad hacia su votación final el 18 de diciembre.'],
   body:[
    'Situación de los presupuestos de 2027 en los territorios cuya tramitación hemos comprobado.',
    '- **Andalucía**: 54.716,7 M€ (+6 %). Superó la totalidad el 11 de noviembre; 1.538 enmiendas parciales.',
@@ -619,6 +642,11 @@ cifras: {
   inv_48h:{v:'48 horas',u:'entre la primera y la segunda votación',q:'Tiempo que debe pasar entre la primera votación de investidura y la segunda',src:'ce',est:'oficial',per:'Constitución, art. 99',dir:1,ok:'2026-12-02T13:36:49Z'},
   inv_2meses:{v:'2 meses',u:'de plazo desde la primera votación',q:'Si en ese plazo ningún candidato obtiene la confianza, el Rey disuelve las Cortes y convoca elecciones',src:'ce',est:'oficial',per:'Constitución, art. 99',dir:1,ok:'2026-12-02T13:36:49Z'},
   pens_774:{v:'774 €',u:'más al año para la pensión media de jubilación',q:'Cálculo del Ministerio de Inclusión recogido por la prensa',src:'pr_pens',est:'atribuido',per:'2027',ok:'2026-11-28'}
+  // ---- cifras: lote A (nuevas, añadir justo aquí) ----
+
+
+  // ---- cifras: lote B (nuevas, añadir justo aquí) ----
+
 },
 
 portada: ['a-29n','a-puigdemont','a-paro','a-feijoo','a-pacto','a-gestora','a-nacionalistas'],

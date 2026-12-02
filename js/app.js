@@ -167,7 +167,7 @@ function metodoHTML(){
 }
 var PAGES = {
   principios:{e:'El periódico',t:'Principios editoriales',h:'<ul><li><strong>Dato antes que relato.</strong> Cada cifra, con fuente y fecha.</li><li><strong>Información separada de opinión.</strong></li><li><strong>Mismo nivel de exigencia</strong> para todos los partidos.</li><li><strong>Correcciones visibles</strong>, con hora y motivo.</li><li><strong>Imágenes reales</strong>, nunca generadas o manipuladas.</li></ul>'},
-  estilo:{e:'El periódico',t:'Libro de estilo y verificación',h:'<p>Cada dato se clasifica en tres niveles:</p>'+LEVELS},
+  estilo:{e:'El periódico',t:'Libro de estilo y verificación',h:'<p>Cada dato se clasifica en cuatro niveles:</p>'+LEVELS},
   metodologia:{e:'Verificación',t:'Fuentes y metodología',h:LEVELS+'<h3>Fuentes de referencia</h3><ul class="srclist">'+srcItems(['interior','jec','ce','bde','ine','airef','hac','congreso'])+'</ul>'},
   redaccion:{e:'El periódico',t:'Redacción',h:'<p>Política, Congreso, Economía, Autonomías, Unidad de Datos y Vídeo. La Unidad de Datos revisa cada cifra antes de publicarla.</p>'},
   correcciones:{e:'El periódico',t:'Fe de errores',h:correccionesHTML()},
@@ -178,10 +178,10 @@ var PAGES = {
   contacto:{e:'Legal',t:'Contacto',h:'<p>Redacción: [correo] · Correcciones: [correo] · Publicidad: [correo]</p>'},
   creditos:{e:'El periódico',t:'Créditos de las fotos',h:'<p>Fotos con licencia libre o de uso libre citando la fuente. Pulsa en cada una para ver su ficha y su licencia.</p><ul class="srclist">'+Object.keys(IMG).map(function(k){ var i = IMG[k], a = ARTICLES.filter(function(x){ return x.img===k; })[0]; return '<li><span class="org">'+esc(i.licencia)+'</span><a href="'+esc(i.url)+'" target="_blank" rel="noopener">'+esc(a ? a.alt : k)+' · '+esc(i.autor)+'</a></li>'; }).join('')+'</ul>'},
   indicadores:{e:'En datos',t:'Fuentes de los datos',h:'<ul class="srclist">'+
-    '<li><span class="org">BdE</span><a href="'+SRC.bde.u+'" target="_blank" rel="noopener">Deuda: 100,3 % del PIB (sept. 2026). Serie: 103,2 % (3T 2025), 101,4 % (2T 2026)</a></li>'+
-    '<li><span class="org">INE</span><a href="'+SRC.ine11.u+'" target="_blank" rel="noopener">IPC: 4,1 % interanual (nov. 2026, avance). Objetivo del BCE: 2 %</a></li>'+
-    '<li><span class="org">Interior</span><a href="'+SRC.interior.u+'" target="_blank" rel="noopener">Participación provisional del 29-N: 79,5 %</a></li>'+
-    '<li><span class="org">Hacienda</span><a href="'+SRC.hac.u+'" target="_blank" rel="noopener">Techo de gasto 2027: 226.032 M€ (+6,6 %)</a></li></ul>'}
+    '<li><span class="org">BdE</span><a href="'+SRC.bde.u+'" target="_blank" rel="noopener">Deuda: '+esc((cifra('deuda_pib')||{}).v||'100,3 %')+' del PIB (sept. 2026). Serie: 103,2 % (3T 2025), 101,4 % (2T 2026)</a></li>'+
+    '<li><span class="org">INE</span><a href="'+SRC.ine11.u+'" target="_blank" rel="noopener">IPC: '+esc((cifra('ipc_nov')||{}).v||'4,1 %')+' interanual (nov. 2026, avance). Objetivo del BCE: 2 %</a></li>'+
+    '<li><span class="org">Interior</span><a href="'+SRC.interior.u+'" target="_blank" rel="noopener">Participación provisional del 29-N: '+esc((cifra('e_part')||{}).v||'79,52 %')+'</a></li>'+
+    '<li><span class="org">Hacienda</span><a href="'+SRC.hac.u+'" target="_blank" rel="noopener">Techo de gasto 2027: '+esc((cifra('techo')||{}).v||'226.032 M€')+' (+6,6 %)</a></li></ul>'}
 };
 
 /* ========== PLANTILLAS ========== */

@@ -4,8 +4,10 @@ Actualizada: 2 dic. 2026, 14:45. Marca **(tú)** = depende de la dirección; el 
 
 ## 1. Ahora mismo
 - [ ] **(tú)** Revisar y fusionar las pull requests abiertas en GitHub, de la más reciente a la más antigua: fusionar la última incluye las anteriores.
-- [ ] **(tú)** Conectar GitHub a Claude en https://claude.ai/connect-github para activar la actualización automática cada 6 horas.
-- [ ] Crear la tarea automática en la nube: noticias + `comprobar.js` + `cotejar.js --guardar` en cada pasada.
+- [x] Conectar GitHub a Claude y dar acceso al repositorio.
+- [x] Tarea automática en la nube creada (2 dic.): noticias + `comprobar.js` + `cotejar.js --guardar`, a las 00:00, 06:00, 12:00 y 18:00 hora de Madrid. https://claude.ai/code/routines/trig_01R57gmp6cRNw352EAnwoKJD
+- [ ] 28 mar. 2027 (cambio de hora): cambiar el horario de la tarea a `0 4,10,16,22 * * *` (UTC).
+- [ ] Revisar la primera pull request que abra la tarea automática y ajustar el prompt si hace falta.
 
 ## 2. Datos y verificación (nuestro sello)
 - [x] Cada cifra con su ficha (valor, qué mide, periodo, fuente, tipo, comprobación).

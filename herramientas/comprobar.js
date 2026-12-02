@@ -68,7 +68,7 @@ D.noticias.forEach(a => {
     if (/^(19|20)\d\d$/.test(n)) continue;                                   // años
     if (antes.lastIndexOf('«') > antes.lastIndexOf('»')) continue;            // dentro de una cita
     if (/(arts?\.|artículos?|Ley|Directiva|Decreto|Reglamento)\s*$/i.test(antes)) continue;
-    if (/^\d{1,2}\.\d\d$/.test(n)) continue;                                  // horas (10.00)
+    if (/^\d{1,2}\.\d\d$/.test(n) || /^:\d\d\b/.test(despues) || /\b\d{1,2}:$/.test(antes)) continue; // horas (10.00 o 14:25)
     if (new RegExp('^\\s*(de ' + MESES + '|al \\d|y \\d+ de ' + MESES + '|-N)').test(despues)) continue; // fechas
     if (/^(1|2)$/.test(n)) continue;                                          // «1», «2» sueltos
     (sinFicha[a.id] = sinFicha[a.id] || []).push(n); nSin++;
