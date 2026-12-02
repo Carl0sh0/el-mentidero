@@ -2,15 +2,15 @@
    Aquí van las noticias, fuentes, fotos y el directo. La página (index.html) solo los muestra.
    Cada foto lleva autor, licencia y enlace a su ficha original. */
 window.EL_MENTIDERO = {
-actualizado: "2026-12-01T23:00:33.734Z",
+actualizado: "2026-12-02T13:26:01.472Z",
 imagenes: {
   hemiciclo:{"f":"img/hemiciclo.jpg","autor":"Pool Moncloa/Fernando Calvo","licencia":"Attribution","url":"https://commons.wikimedia.org/wiki/File:Solemne_apertura_de_la_XIV_Legislatura_04.jpg"},
   cortes:{"f":"img/cortes.jpg","autor":"Luis García (Zaqarbal)","licencia":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_(Espa%C3%B1a)_17.jpg"},
   senado:{"f":"img/senado.jpg","autor":"Esetena","licencia":"CC BY-SA 3.0","url":"https://commons.wikimedia.org/wiki/File:Senado_fachada_Madrid.jpg"},
-  sanchez:{"f":"img/sanchez.jpg","autor":"Pool Moncloa/ Carlos Spottorno de las Morenas","licencia":"Attribution","url":"https://commons.wikimedia.org/wiki/File:Pedro_S%C3%A1nchez_in_2026.jpg"},
-  feijoo:{"f":"img/feijoo.jpg","autor":"Partido Popular PP","licencia":"CC0","url":"https://commons.wikimedia.org/wiki/File:ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg"},
-  abascal:{"f":"img/abascal.jpg","autor":"Gage Skidmore from Surprise, AZ, United States of America","licencia":"CC BY-SA 2.0","url":"https://commons.wikimedia.org/wiki/File:Santiago_Abascal_(54349274173)_(cropped).jpg"},
-  colau:{"f":"img/colau.jpg","autor":"Robo71","licencia":"CC0","url":"https://commons.wikimedia.org/wiki/File:Ada-Colau-Encuentro-2024.jpg"},
+  sanchez:{"f":"img/sanchez.jpg","autor":"Vox España (Flickr)","licencia":"CC0","url":"https://www.flickr.com/photos/voxespana/55683973526/"},
+  feijoo:{"f":"img/feijoo.jpg","autor":"Vox España (Flickr)","licencia":"CC0","url":"https://www.flickr.com/photos/voxespana/55683973526/"},
+  abascal:{"f":"img/abascal.jpg","autor":"Vox España (Flickr)","licencia":"CC0","url":"https://www.flickr.com/photos/voxespana/55683973526/"},
+  colau:{"f":"img/colau.jpg","autor":"Vox España (Flickr)","licencia":"CC0","url":"https://www.flickr.com/photos/voxespana/55683973526/"},
   aduana:{"f":"img/aduana.jpg","autor":"Luis García from Madrid (Spain).","licencia":"CC BY-SA 2.0","url":"https://commons.wikimedia.org/wiki/File:Real_Casa_de_la_Aduana_(Madrid)_02.jpg"},
   bde:{"f":"img/bde.jpg","autor":"Luis García (Zaqarbal)","licencia":"CC BY-SA 3.0","url":"https://commons.wikimedia.org/wiki/File:Banco_de_Espa%C3%B1a_(Madrid)_06.jpg"},
   moncloa:{"f":"img/moncloa.png","autor":"Pool Moncloa","licencia":"Attribution","url":"https://commons.wikimedia.org/wiki/File:Fachada_Moncloa.png"},
@@ -18,11 +18,12 @@ imagenes: {
   bilbao:{"f":"img/bilbao.jpg","autor":"Zarateman","licencia":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:Bilbao_-_Ayuntamiento_24.jpg"},
   gipuzkoa:{"f":"img/gipuzkoa.jpg","autor":"Generalpoteito","licencia":"Public domain","url":"https://commons.wikimedia.org/wiki/File:Donostia_Plaza_de_Guip%C3%BAzcoa.JPG"},
   armengol:{"f":"img/armengol.jpg","autor":"Govern de les Illes Balears","licencia":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:Francina_Armengol_2021_(crop2).jpg"},
-  garriga:{"f":"img/garriga.jpg","autor":"Vox España","licencia":"CC0","url":"https://commons.wikimedia.org/wiki/File:Ignacio_Garriga_Abril_2024.jpg"},
-  esteban:{"f":"img/esteban.jpg","autor":"Carmen Moraga / El diario","licencia":"CC BY-SA 3.0 es","url":"https://commons.wikimedia.org/wiki/File:Aitor_Esteban_2016_(cropped).jpg"},
+  garriga:{"f":"img/garriga.jpg","autor":"Vox España (Flickr)","licencia":"CC0","url":"https://www.flickr.com/photos/voxespana/55137846469/"},
+  esteban:{"f":"img/esteban.jpg","autor":"Irekia · Gobierno Vasco","licencia":"CC BY 3.0 ES","url":"https://www.irekia.euskadi.eus/es/news/100628-lehendakari-imanol-pradales-aitor-esteban-abordan-los-principales-retos-pais"},
   parland:{"f":"img/parland.jpg","autor":"Parlamento de Andalucía","licencia":"CC BY 2.0","url":"https://commons.wikimedia.org/wiki/File:30A_PLENO_180524_(41603201804).jpg"},
   leones:{"f":"img/leones.jpg","autor":"Rafesmar","licencia":"CC BY-SA 3.0 es","url":"https://commons.wikimedia.org/wiki/File:Leon_Cortes.jpg"},
-  aljaferia:{"f":"img/aljaferia.jpg","autor":"Fernando","licencia":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:Aljafer%C3%ADa_Palace.jpg"}
+  aljaferia:{"f":"img/aljaferia.jpg","autor":"Fernando","licencia":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:Aljafer%C3%ADa_Palace.jpg"},
+  debate:{"f":"img/debate.jpg","autor":"Vox España (Flickr)","licencia":"CC0","url":"https://www.flickr.com/photos/voxespana/55683973526/"}
 },
 
 fuentes: {
@@ -67,35 +68,69 @@ fuentes: {
   pr_art14:{o:'Prensa',t:'Artículo 14 · 170.529 millones a cuenta',u:'https://www.articulo14.es/economia/el-gobierno-adelanta-la-financiacion-autonomica-de-2027-para-dejar-encauzados-170-529-millones-antes-de-las-elecciones-20261118.html'},
   pr_feijoo:{o:'Prensa',t:'Europa Press (vía Infobae) · Feijóo ante la Junta Directiva del PP',u:'https://www.infobae.com/america/agencias/2026/12/01/feijoo-pide-lealtad-al-gobierno-en-funciones-y-apela-a-un-gobierno-estable-aunque-sin-mencionar-a-vox/'},
   pr_garriga:{o:'Prensa',t:'El Debate · Garriga, en RAC1, sobre la entrada de Vox en el Gobierno',u:'https://www.eldebate.com/espana/20261201/garriga-aboga-reflexion-interna-sobre-cual-camino-entrar-gobierno-acordar-hoja-ruta_487319.html'},
+  sepe:{o:'SEPE',t:'SEPE · Paro registrado, datos de avance',u:'https://www.sepe.es/HomeSepe/que-es-el-sepe/estadisticas/datos-avance/paro.html'},
+  pr_paro:{o:'Prensa',t:'Europa Press (vía Infobae) · El paro cae en 4.234 personas en noviembre',u:'https://www.infobae.com/america/agencias/2026/12/02/el-paro-cae-en-4234-personas-en-noviembre-su-menor-descenso-en-este-mes-de-los-ultimos-seis-anos/'},
+  pr_afil:{o:'Prensa',t:'El Español · La afiliación cae en noviembre en 11.035 personas',u:'https://www.elespanol.com/invertia/economia/empleo/20261202/afiliacion-cae-mes-noviembre-personas-destruccion-contratos-hosteleria/1003744479945_0.html'},
+  pr_puig1:{o:'Prensa',t:'El Español · Puigdemont pide al PSOE abstenerse en la investidura de Feijóo',u:'https://www.elespanol.com/espana/politica/20261202/puigdemont-suma-pnv-pide-psoe-abstenerse-investidura-feijoo-vox-no-gobierno/1003744480134_0.html'},
+  pr_puig2:{o:'Prensa',t:'Crónica Global · Puigdemont anima al PSOE a abstenerse',u:'https://cronicaglobal.elespanol.com/politica/20261202/puigdemont-anima-psoe-abstenerse-investidura-feijoo/1003742816956_0.html'},
+  inclusion:{o:'Inclusión',t:'Ministerio de Inclusión · Afiliación a la Seguridad Social, noviembre 2026',u:'https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/021226-afiliados-seguridad-social-noviembre.aspx'},
   pr_pens:{o:'Prensa',t:'Finect · Subida de las pensiones en 2027',u:'https://www.finect.com/usuario/davidcarmona/articulos/subida-pensiones-2027-ipc'}
 },
 
 noticias: [
-{ id:'a-29n', sec:['politica','congreso','datos'], kicker:'Elecciones 29-N', img:'hemiciclo',
-  alt:'Hemiciclo del Congreso de los Diputados', cap:'Hemiciclo del Congreso de los Diputados (archivo).',
+{ id:'a-puigdemont', sec:['politica'], kicker:'Investidura', fig:{n:'116',l:'Abstenciones que se piden',lt:1},
+  title:'Puigdemont se suma al PNV: pide al PSOE que se abstenga para dejar a Vox fuera',
+  dek:'Con la abstención socialista, Feijóo saldría investido en segunda votación aunque Vox votara en contra.',
+  by:'Redacción', time:'2 dic. 2026 · 13:55', seal:'Prensa · Constitución', src:['pr_puig1','pr_puig2','ce'],
+  body:[
+   'Carles Puigdemont ha pedido al PSOE que se abstenga en la investidura de Alberto Núñez Feijóo para que Vox no entre en el Gobierno, en una entrevista con El País recogida por El Español y Crónica Global. Es la misma propuesta que había hecho el PNV.',
+   'Según esas informaciones, Junts no apoyará a Feijóo y votará en contra de un Gobierno de PP y Vox.',
+   '## Las cuentas',
+   'En la segunda votación basta con más síes que noes (art. 99 de la Constitución). Si el PSOE se abstiene con sus {{esc_psoe}} escaños, PP y UPN-PP sumarían {{e_ppupn}} síes frente a un máximo de {{p_noes}} noes, aunque Vox votara en contra. Es un cálculo de la redacción con el escrutinio provisional.',
+   '## Lo que falta',
+   'El PSOE no ha fijado posición sobre la abstención. Su dirección provisional se elige el sábado 5 de diciembre.'
+  ]},
+{ id:'a-paro', sec:['economia','datos'], kicker:'Empleo', fig:{n:'2,42 M',l:'Parados · noviembre'},
+  title:'El paro baja en 4.234 personas en noviembre, su menor descenso en seis años',
+  dek:'Hay 2.418.399 parados registrados. La afiliación cae en 11.036 personas por el fin de la temporada en la hostelería.',
+  by:'Unidad de Datos', time:'2 dic. 2026 · 13:50', seal:'Trabajo · Seguridad Social', src:['sepe','inclusion','pr_paro','pr_afil'],
+  body:[
+   'El paro registrado en las oficinas de empleo bajó en noviembre en {{paro_var}} personas ({{paro_varpct}}), hasta {{paro_nov}}, según los datos publicados este miércoles por el Ministerio de Trabajo.',
+   '- **{{paro_nov}}** parados registrados: {{paro_muj}} mujeres y {{paro_hom}} hombres.',
+   '- **{{paro_var}}** respecto a octubre: el menor descenso en un mes de noviembre en seis años, según Europa Press.',
+   '- **{{contratos}}** contratos firmados; el {{contratos_ind}} indefinidos.',
+   '## Afiliación',
+   'La Seguridad Social perdió {{afil_var}} afiliados de media, hasta {{afil_media}}, por el fin de la temporada en la hostelería, según El Español. Corregido el efecto de la estación, ganó {{afil_desest}}.',
+   '## Ojo con las comparaciones',
+   'El paro registrado (SEPE) no es la tasa de paro de la EPA (INE), que mide otra cosa y se publica cada trimestre: fue del {{epa_tasa}} en el tercero.',
+   '## Corrección',
+   '2 dic. 2026, 14:25. La afiliación bajó en 11.036 personas, según la nota oficial del Ministerio de Inclusión. Antes dábamos 11.035, la cifra publicada por la prensa. Lo detectó nuestro cotejo automático con la fuente oficial.'
+  ]},
+{ id:'a-29n', sec:['politica','congreso','datos'], kicker:'Elecciones 29-N', img:'debate', pos:'50% 40%',
+  alt:'Abascal, Sánchez, Feijóo y Colau en el plató del debate', cap:'Abascal, Sánchez, Feijóo y Colau, antes del debate de Academia de Televisión (26 nov. 2026).',
   title:'El PP gana, pero solo suma mayoría absoluta con Vox',
   dek:'Los populares obtienen 132 escaños. Con Vox (52) y UPN-PP (2) llegan a 186, diez por encima de la mayoría. El PSOE cae a 116.',
-  by:'Lucía Ortega Vidal', time:'1 dic. 2026 · 13:40', seal:'Interior · JEC · BOE',
-  stats:[{v:'186',l:'PP + Vox + UPN-PP',p:'Mayoría',c:'p-ok'},{v:'116',l:'Escaños del PSOE',p:'−5',c:'p-no'},{v:'23 dic.',l:'Se constituyen las Cortes',p:'Calendario',c:'p-navy'}],
+  by:'Redacción', time:'1 dic. 2026 · 13:40', seal:'Interior · JEC · BOE',
+  stats:[{v:'186',k:'e_bloque',l:'PP + Vox + UPN-PP',p:'Mayoría',c:'p-ok'},{v:'116',k:'esc_psoe',l:'Escaños del PSOE',p:'−5',c:'p-no'},{v:'23 dic.',k:'cortes',l:'Se constituyen las Cortes',p:'Calendario',c:'p-navy'}],
   src:['interior','jec','ce','loreg'],
   body:[
-   'Con el 99,99 % escrutado, el Partido Popular ha ganado las elecciones generales del 29 de noviembre. La candidatura de Alberto Núñez Feijóo obtiene 132 diputados y 9.203.551 votos (32,53 %). Es la primera fuerza, pero pierde cinco escaños respecto a 2023 y se queda a 44 de la mayoría absoluta.',
+   'Con el {{e_escrutado}} escrutado, el Partido Popular ha ganado las elecciones generales del 29 de noviembre. La candidatura de Alberto Núñez Feijóo obtiene {{esc_pp}} diputados y {{e_pp_votos}} votos ({{pct_pp}}). Es la primera fuerza, pero pierde cinco escaños respecto a 2023 ({{dif_pp}}) y se queda a {{e_pp_falta}} de la mayoría absoluta.',
    '## Vox, decisivo',
-   'Vox logra 52 escaños (16,10 %), 19 más que en 2023, e iguala su mejor resultado, el de noviembre de 2019. Con los dos de UPN-PP en Navarra, el bloque suma 186 diputados.',
+   'Vox logra {{esc_vox}} escaños ({{pct_vox}}), {{dif_vox}} respecto a 2023, e iguala su mejor resultado, el de noviembre de 2019. Con los dos de UPN-PP en Navarra, el bloque suma {{e_bloque}} diputados.',
    '## Sin alternativa para el PSOE',
-   'El PSOE cae a 116 escaños (28,87 %). Las fuerzas que apoyaron la investidura de Sánchez en 2023 suman ahora 157, 19 por debajo de la mayoría. Ni con Compromís y Adelante Andalucía pasarían de 164.',
+   'El PSOE cae a {{esc_psoe}} escaños ({{pct_psoe}}). Las fuerzas que apoyaron la investidura de Sánchez en 2023 suman ahora {{e_inv2023}}, {{e_inv2023_falta}} por debajo de la mayoría. Ni con Compromís y Adelante Andalucía pasarían de {{e_inv2023_max}}.',
    '## Resultados completos',
    '[[resultados]]',
    '## Lo que viene',
-   'Escrutinio general del 4 al 7 de diciembre y proclamación de electos el 8. Las Cortes se constituyen el 23 de diciembre a las 10.00. Después, consultas del Rey e investidura: 176 votos en la primera votación o mayoría simple en la segunda.',
+   'Escrutinio general del 4 al 7 de diciembre y proclamación de electos el 8. Las Cortes se constituyen el {{cortes}} a las 10.00. Después, consultas del Rey e investidura: {{mayoria}} votos en la primera votación o mayoría simple en la segunda.',
    '## Cómo lo hemos verificado',
-   'Datos del escrutinio provisional al 99,99 %. No son definitivos hasta la proclamación de electos. Si cambia algún escaño, lo corregiremos indicando hora y motivo.'
+   'Datos del escrutinio provisional al {{e_escrutado}}. No son definitivos hasta la proclamación de electos. Si cambia algún escaño, lo corregiremos indicando hora y motivo.'
   ]},
-{ id:'a-sanchez', sec:['politica'], kicker:'PSOE', img:'sanchez', pos:'50% 22%',
-  alt:'Pedro Sánchez', cap:'Pedro Sánchez, presidente del Gobierno en funciones.',
+{ id:'a-sanchez', sec:['politica'], kicker:'PSOE', img:'sanchez', pos:'50% 30%',
+  alt:'Pedro Sánchez', cap:'Pedro Sánchez, en el debate de Academia de Televisión (26 nov. 2026).',
   title:'Sánchez deja la Secretaría General del PSOE',
   dek:'Seguirá como presidente en funciones hasta la investidura. Una gestora dirigirá el partido hasta un congreso extraordinario.',
-  by:'Javier Lozano Ruiz', time:'1 dic. 2026 · 12:20', seal:'BOE · Interior', src:['ce','lgob','interior'],
+  by:'Redacción', time:'1 dic. 2026 · 12:20', seal:'BOE · Interior', src:['ce','lgob','interior'],
   body:[
    'Pedro Sánchez ha renunciado a la Secretaría General del PSOE tras las elecciones del 29 de noviembre, en las que los socialistas han obtenido 116 escaños (28,87 %).',
    'Una comisión gestora dirigirá el partido hasta un congreso extraordinario, cuya fecha aún no está decidida.',
@@ -105,10 +140,10 @@ noticias: [
    'Es el peor resultado del PSOE desde junio de 2016 (85 escaños). En 2023 obtuvo 121 y Sánchez fue investido con 179 votos.'
   ]},
 { id:'a-cortes', sec:['congreso','politica'], kicker:'Calendario', fig:{n:'23 dic.',l:'Sesión constitutiva'},
-  alt:'Alberto Núñez Feijóo', cap:'Alberto Núñez Feijóo, presidente del PP.',
+  alt:'Alberto Núñez Feijóo', cap:'Alberto Núñez Feijóo, en el debate de Academia de Televisión (26 nov. 2026).',
   title:'El camino hasta la investidura, fecha a fecha',
   dek:'Las Cortes se constituyen el 23 de diciembre. Si en dos meses no hay presidente, habrá nuevas elecciones.',
-  by:'Marta Esteban Gil', time:'1 dic. 2026 · 11:05', seal:'BOE · JEC', src:['ce','jec','congreso'],
+  by:'Redacción', time:'1 dic. 2026 · 11:05', seal:'BOE · JEC', src:['ce','jec','congreso'],
   body:[
    'Estas son las etapas que quedan hasta que el Congreso elija presidente del Gobierno.',
    '## 4–7 de diciembre · Escrutinio general',
@@ -124,7 +159,7 @@ noticias: [
   alt:'Real Casa de la Aduana, sede de Hacienda', cap:'Real Casa de la Aduana, sede del Ministerio de Hacienda.',
   title:'2027 empezará sin presupuestos nuevos',
   dek:'Un Gobierno en funciones no puede presentarlos. Las cuentas vigentes se prorrogan automáticamente.',
-  by:'Andrés Navarro Pastor', time:'1 dic. 2026 · 10:30', seal:'BOE · Hacienda', src:['lgob','ce','lgp','hac','airef','congreso'],
+  by:'Unidad de Datos', time:'1 dic. 2026 · 10:30', seal:'BOE · Hacienda', src:['lgob','ce','lgp','hac','airef','congreso'],
   body:[
    'La Ley del Gobierno (art. 21.5) impide al Gobierno en funciones aprobar el proyecto de Presupuestos. El 1 de enero se prorrogarán las cuentas vigentes (art. 134.4 de la Constitución).',
    '## El techo de gasto',
@@ -133,11 +168,11 @@ noticias: [
    'El Congreso rechazó dos veces la senda de estabilidad. En la segunda votación, el 23 de julio: 176 votos en contra, 166 a favor y 5 abstenciones.',
    'El próximo Gobierno, una vez investido, deberá aprobar su propio techo de gasto antes de presentar las cuentas.'
   ]},
-{ id:'a-vox', sec:['politica'], kicker:'Vox', img:'abascal', pos:'50% 22%',
-  alt:'Santiago Abascal', cap:'Santiago Abascal, presidente de Vox.',
+{ id:'a-vox', sec:['politica'], kicker:'Vox', img:'abascal', pos:'35% 30%',
+  alt:'Santiago Abascal', cap:'Santiago Abascal, en el debate de Academia de Televisión (26 nov. 2026).',
   title:'Vox iguala su récord: 52 escaños',
   dek:'Gana 19 diputados y se convierte en imprescindible para la mayoría del PP.',
-  by:'Javier Lozano Ruiz', time:'30 nov. 2026 · 23:50', seal:'Interior', src:['interior'],
+  by:'Redacción', time:'30 nov. 2026 · 23:50', seal:'Interior', src:['interior'],
   body:[
    'Vox obtiene 52 escaños y 4.555.225 votos (16,10 %). Iguala su mejor resultado, el de noviembre de 2019, y suma 19 diputados más que en 2023.',
    'Sin Vox, PP y UPN-PP suman 134 escaños, 42 por debajo de la mayoría absoluta.',
@@ -150,7 +185,7 @@ noticias: [
   alt:'Sede del Banco de España', cap:'Sede del Banco de España, en Madrid.',
   title:'La deuda baja al 100,3 % del PIB, pero bate récord en euros',
   dek:'Las Administraciones deben 1,767 billones. El dato trimestral llega el 15 de diciembre.',
-  by:'Elena Prieto Sanz', time:'17 nov. 2026', seal:'Banco de España', src:['bde','airef'],
+  by:'Unidad de Datos', time:'17 nov. 2026', seal:'Banco de España', src:['bde','airef'],
   body:[
    'La deuda de las Administraciones Públicas fue en septiembre del 100,3 % del PIB, según el Banco de España: 1.767.154 millones de euros, máximo histórico.',
    'La ratio baja desde el 101,4 % del segundo trimestre y el 103,2 % de un año antes porque el PIB crece más deprisa que la deuda.',
@@ -169,11 +204,11 @@ noticias: [
    '## Sí puede',
    'Gestionar el día a día y, en casos de urgencia o interés general, aprobar reales decretos-leyes, que convalida la Diputación Permanente.'
   ]},
-{ id:'a-izq', sec:['politica'], kicker:'Izquierda', img:'colau', pos:'50% 22%',
-  alt:'Ada Colau', cap:'Ada Colau, candidata de Frente Amplio.',
+{ id:'a-izq', sec:['politica'], kicker:'Izquierda', img:'colau', pos:'50% 35%',
+  alt:'Ada Colau', cap:'Ada Colau, en el debate de Academia de Televisión (26 nov. 2026).',
   title:'Frente Amplio logra 10 escaños; Podemos se queda fuera',
   dek:'La coalición de Ada Colau obtiene el 5,07 %. Irene Montero deja la política institucional.',
-  by:'Marta Esteban Gil', time:'30 nov. 2026 · 22:15', seal:'Interior', src:['interior'],
+  by:'Redacción', time:'30 nov. 2026 · 22:15', seal:'Interior', src:['interior'],
   body:[
    'Frente Amplio (IU, Movimiento Sumar, Comuns, Más Madrid y otros) obtiene 10 escaños y 1.434.767 votos (5,07 %).',
    'Podemos, en solitario, logra 91.891 votos (0,32 %) y ningún escaño. Irene Montero ha anunciado que deja la política institucional.',
@@ -183,7 +218,7 @@ noticias: [
   alt:'Palacio del Senado', cap:'Palacio del Senado, en Madrid.',
   title:'El PP gana 126 senadores y se encamina a la mayoría',
   dek:'Con UPN-PP suma 128 escaños electos. Faltan los senadores autonómicos.',
-  by:'Marta Esteban Gil', time:'1 dic. 2026 · 09:45', seal:'Interior · Senado', src:['interior','senado','ce'],
+  by:'Redacción', time:'1 dic. 2026 · 09:45', seal:'Interior · Senado', src:['interior','senado','ce'],
   body:[
    'El PP obtiene 126 senadores, más 2 de UPN-PP en Navarra. El reparto final dependerá también de los senadores que designen los parlamentos autonómicos.',
    '## Por qué importa',
@@ -193,7 +228,7 @@ noticias: [
   alt:'Parlamento de Navarra', cap:'Sede del Parlamento de Navarra, en Pamplona.',
   title:'Navarra debate 806 enmiendas a sus presupuestos',
   dek:'Rechazadas las enmiendas a la totalidad de UPN, PP y Vox.',
-  by:'Irene Calvo Méndez', time:'1 dic. 2026 · 09:10', seal:'Parlamento de Navarra', src:['navarra'],
+  by:'Redacción', time:'1 dic. 2026 · 09:10', seal:'Parlamento de Navarra', src:['navarra'],
   body:[
    'El Parlamento de Navarra rechazó el 19 y el 20 de noviembre las enmiendas a la totalidad de UPN, PP y Vox a los presupuestos forales de 2027.',
    'Desde hoy, la comisión debate 806 enmiendas parciales.'
@@ -202,7 +237,7 @@ noticias: [
   alt:'Casa Consistorial de Bilbao', cap:'Casa Consistorial de Bilbao.',
   title:'Bilbao salva su presupuesto e incorpora 16 enmiendas',
   dek:'PNV y PSE aceptan cambios de la oposición por 1,27 millones.',
-  by:'Irene Calvo Méndez', time:'1 dic. 2026 · 08:40', seal:'Ayuntamiento de Bilbao', src:['bilbao'],
+  by:'Redacción', time:'1 dic. 2026 · 08:40', seal:'Ayuntamiento de Bilbao', src:['bilbao'],
   body:[
    'PNV y PSE-EE rechazan las enmiendas a la totalidad de EH Bildu, PP y Elkarrekin Podemos al presupuesto municipal de 2027.',
    'El gobierno municipal acepta 16 enmiendas parciales por 1.266.500 euros.'
@@ -211,7 +246,7 @@ noticias: [
   alt:'Diputación Foral de Gipuzkoa', cap:'Palacio de la Diputación Foral de Gipuzkoa.',
   title:'Gipuzkoa: ninguna enmienda a la totalidad',
   dek:'La oposición registra 312 enmiendas parciales. Votación el 18 de diciembre.',
-  by:'Irene Calvo Méndez', time:'30 nov. 2026', seal:'Juntas Generales', src:['gipuzkoa'],
+  by:'Redacción', time:'30 nov. 2026', seal:'Juntas Generales', src:['gipuzkoa'],
   body:[
    'Los presupuestos forales de 2027 no han recibido enmiendas a la totalidad, por lo que se suspende ese debate.',
    'EH Bildu, PP y Elkarrekin Podemos registran 312 enmiendas parciales. Las cuentas se votan el 18 de diciembre.'
@@ -240,33 +275,33 @@ noticias: [
    'Lo hizo después de que el Congreso no convalidara dos reales decretos-leyes sobre vivienda. Antes, la Cámara había rechazado dos veces la senda de déficit para 2027.',
    'El decreto de disolución se publicó en el BOE el 6 de octubre. La campaña se celebró del 13 al 27 de noviembre.'
   ]},
-{ id:'a-feijoo', sec:['politica'], kicker:'PP', img:'feijoo', pos:'50% 22%',
-  alt:'Alberto Núñez Feijóo', cap:'Alberto Núñez Feijóo, presidente del PP.',
+{ id:'a-feijoo', sec:['politica'], kicker:'PP', img:'feijoo', pos:'50% 30%',
+  alt:'Alberto Núñez Feijóo', cap:'Alberto Núñez Feijóo, en el debate de Academia de Televisión (26 nov. 2026).',
   title:'Feijóo promete un Gobierno estable «cuyo objetivo sea gobernar y no aguantar a toda costa»',
   dek:'Reivindica que el PP aporta «el 72 % de los diputados del cambio» y pide «lealtad» al Gobierno en funciones. No menciona a Vox.',
-  by:'Javier Lozano Ruiz', time:'1 dic. 2026 · 17:35', seal:'Prensa · Interior', src:['pr_feijoo','pr_garriga','interior'],
+  by:'Redacción', time:'1 dic. 2026 · 17:35', seal:'Prensa · Interior', src:['pr_feijoo','pr_garriga','interior'],
   body:[
    'Alberto Núñez Feijóo ha comparecido ante la Junta Directiva Nacional del PP, con Mariano Rajoy y José María Aznar entre los asistentes. «Nuestra misión es convertir esa esperanza colectiva en un Gobierno estable, cuyo objetivo sea gobernar y no aguantar a toda costa», dijo, según recoge Europa Press.',
    '## El 72 %, comprobado',
-   'Feijóo afirmó que el PP aporta «el 72 % de los diputados del cambio». La cifra cuadra si se suman sus 132 escaños y los 2 de UPN-PP: 134 de los 186 que reúne con Vox (72,0 %). Sin UPN-PP sería el 71 %.',
+   'Feijóo afirmó que el PP aporta «el 72 % de los diputados del cambio». La cifra cuadra si se suman sus {{esc_pp}} escaños y los {{esc_upn}} de UPN-PP: {{e_ppupn}} de los {{e_bloque}} que reúne con Vox ({{f_72}}). Sin UPN-PP sería el {{f_71}}.',
    '## Lealtad y memoria',
    'Pidió «lealtad» al Gobierno en funciones en los «asuntos que comprometen» el futuro de España y advirtió: «No voy a perder la memoria de lo que ha ocurrido».',
-   'Según dijo, el PP ha ganado en 40 de las 52 circunscripciones. No citó a Vox en ningún momento.',
+   'Según dijo, el PP ha ganado en {{f_circ}} circunscripciones. No citó a Vox en ningún momento.',
    '## La respuesta de Vox',
    'En una entrevista en RAC1, el secretario general de Vox, Ignacio Garriga, evitó aclarar si el partido entrará en el Gobierno. Sobre una posible vicepresidencia de Santiago Abascal respondió que «es una reflexión que todavía no se ha hecho», según El Debate.',
    'Garriga sostiene que primero hay que fijar las ideas y después hablar de cargos, y que el PP «no tiene otra opción que llegar a un acuerdo programático con Vox».'
   ]},
-{ id:'a-pacto', sec:['politica'], kicker:'Investidura', img:'garriga', pos:'50% 20%',
-  alt:'Ignacio Garriga', cap:'Ignacio Garriga, secretario general de Vox.',
+{ id:'a-pacto', sec:['politica'], kicker:'Investidura', img:'garriga', pos:'45% 30%',
+  alt:'Ignacio Garriga', cap:'Ignacio Garriga (centro), con Santiago Abascal, en el Comité Ejecutivo de Vox (9 mar. 2026).',
   title:'PP y Vox: contactos sí, negociación todavía no',
   dek:'Vox admite conversaciones con el PP, pero niega que haya empezado la negociación. En Génova apuntan a una investidura a mediados de enero.',
-  by:'Javier Lozano Ruiz', time:'1 dic. 2026 · 22:50', seal:'Prensa · BOE', src:['pr_armengol','pr_infolibre','pr_debate','ce'],
+  by:'Redacción', time:'1 dic. 2026 · 22:50', seal:'Prensa · BOE', src:['pr_armengol','pr_infolibre','pr_debate','ce'],
   body:[
    'Vox ha confirmado «conversaciones» con el PP, pero niega que haya empezado una negociación para formar Gobierno, según Europa Press.',
    '## Las cuentas',
-   'PP (132), Vox (52) y UPN-PP (2) suman 186 escaños. La mayoría absoluta, necesaria en la primera votación de investidura, es de 176.',
+   'PP ({{esc_pp}}), Vox ({{esc_vox}}) y UPN-PP ({{esc_upn}}) suman {{e_bloque}} escaños. La mayoría absoluta, necesaria en la primera votación de investidura, es de {{mayoria}}.',
    '## Tres caminos',
-   'Feijóo puede ser investido con Vox dentro del Gobierno, con su apoyo desde fuera o con la abstención del PSOE (116 escaños).',
+   'Feijóo puede ser investido con Vox dentro del Gobierno, con su apoyo desde fuera o con la abstención del PSOE ({{esc_psoe}} escaños).',
    '## Los plazos',
    'Según infoLibre, en Génova se marcan mediados de enero como horizonte para la investidura. No hay fecha oficial: antes deben constituirse las Cortes (23 de diciembre) y celebrarse las consultas del Rey.',
    '## Las líneas rojas',
@@ -276,29 +311,29 @@ noticias: [
   alt:'Francina Armengol', cap:'Francina Armengol, presidenta del Congreso.',
   title:'El PSOE propone a Armengol para presidir la gestora',
   dek:'La presidenta del Congreso estudia la oferta. El Comité Federal decidirá el sábado 5 de diciembre.',
-  by:'Marta Esteban Gil', time:'1 dic. 2026 · 20:15', seal:'Prensa (Europa Press)', src:['pr_armengol','psoe'],
+  by:'Redacción', time:'1 dic. 2026 · 20:15', seal:'Prensa (Europa Press)', src:['pr_armengol','psoe'],
   body:[
    'El PSOE ha pedido a Francina Armengol, secretaria general del PSIB y presidenta del Congreso, que presida la comisión gestora tras la dimisión de Pedro Sánchez, según fuentes socialistas citadas por Europa Press. Su entorno asegura que está valorando la oferta.',
    '## Cómo se decide',
    'La secretaria de Organización, Rebeca Torró, propone la composición. La aprueban primero la Ejecutiva Federal y después el Comité Federal. Ferraz prevé celebrar ambas reuniones el sábado 5 de diciembre.',
    '## Plazos',
-   'Según las mismas fuentes, la gestora tendrá 90 días, prorrogables, para convocar un congreso extraordinario que elija al nuevo secretario general.',
+   'Según las mismas fuentes, la gestora tendrá {{gestora_90}}, prorrogables, para convocar un congreso extraordinario que elija al nuevo secretario general.',
    '## Quién se descarta',
    'Salvador Illa y María Jesús Montero han descartado públicamente asumir ese papel. La gestora dirigirá al PSOE durante la constitución de las Cortes y la investidura.'
   ]},
-{ id:'a-nacionalistas', sec:['politica'], kicker:'Nacionalistas', img:'esteban', pos:'50% 18%',
-  alt:'Aitor Esteban', cap:'Aitor Esteban, presidente del PNV.',
+{ id:'a-nacionalistas', sec:['politica'], kicker:'Nacionalistas', img:'esteban', pos:'50% 25%',
+  alt:'Aitor Esteban', cap:'Aitor Esteban, presidente del PNV, en Ajuria Enea (abr. 2025).',
   title:'ERC y Bildu suben; PNV y Junts retroceden',
   dek:'El PNV cae a 3 escaños y no podrá formar grupo propio. ERC es segunda fuerza en Cataluña.',
-  by:'Javier Lozano Ruiz', time:'1 dic. 2026 · 16:30', seal:'Interior · BOE', src:['interior','reglamento'],
+  by:'Redacción', time:'1 dic. 2026 · 16:30', seal:'Interior · BOE', src:['interior','reglamento'],
   body:[
    'Los partidos nacionalistas y regionalistas que apoyaron la investidura de 2023 tienen resultados desiguales.',
-   '- **ERC**: 11 escaños (+4). Segunda fuerza en Cataluña, tras el PSC.',
-   '- **EH Bildu**: 7 (+1). **BNG**: 3 (+2). **CC-Primero Canarias**: 2 (+1).',
-   '- **Junts**: 5 (−2). **EAJ-PNV**: 3 (−2).',
+   '- **ERC**: {{esc_erc}} escaños ({{dif_erc}}). Segunda fuerza en Cataluña, tras el PSC.',
+   '- **EH Bildu**: {{esc_bildu}} ({{dif_bildu}}). **BNG**: {{esc_bng}} ({{dif_bng}}). **CC-Primero Canarias**: {{esc_cc}} ({{dif_cc}}).',
+   '- **Junts**: {{esc_junts}} ({{dif_junts}}). **EAJ-PNV**: {{esc_pnv}} ({{dif_pnv}}).',
    '## Sin grupo propio',
-   'El Reglamento del Congreso (art. 23) exige 15 diputados para formar grupo, o al menos 5 con una media del 10 % de los votos en las circunscripciones donde se obtuvo escaño, o el 3 % en toda España.',
-   'Con 3 y 2 escaños, PNV y Coalición Canaria no alcanzan el mínimo y, salvo acuerdo, irán al Grupo Mixto.'
+   'El Reglamento del Congreso (art. 23) exige {{reg_15}} diputados para formar grupo, o al menos {{reg_5}} con una media del {{reg_10}} de los votos en las circunscripciones donde se obtuvo escaño, o el {{reg_3}} en toda España.',
+   'Con {{esc_pnv}} y {{esc_cc}} escaños, PNV y Coalición Canaria no alcanzan el mínimo y, salvo acuerdo, irán al Grupo Mixto.'
   ]},
 { id:'a-debutantes', sec:['congreso','datos'], kicker:'Nuevo Congreso', fig:{n:'174',l:'Diputados nuevos'},
   title:'174 diputados se estrenarán en el Congreso, según un primer recuento',
@@ -314,7 +349,7 @@ noticias: [
   alt:'León de bronce a la entrada del Congreso', cap:'Uno de los leones de la puerta del Congreso de los Diputados.',
   title:'Los últimos decretos de Sánchez se votan el 22 de diciembre',
   dek:'La Diputación Permanente decidirá sobre cuatro decretos, un día antes de que se constituyan las nuevas Cortes.',
-  by:'Marta Esteban Gil', time:'1 dic. 2026 · 11:40', seal:'Constitución · Prensa', src:['ce','congreso','pr_decretos','pr_vivienda'],
+  by:'Redacción', time:'1 dic. 2026 · 11:40', seal:'Constitución · Prensa', src:['ce','congreso','pr_decretos','pr_vivienda'],
   body:[
    'La Diputación Permanente del Congreso votará el 22 de diciembre los cuatro últimos decretos-leyes del Gobierno, según Demócrata. Tratan sobre permisos, banca, créditos al consumo y ayudas al transporte público hasta 2027.',
    'Están en vigor desde su publicación, pero deben someterse a votación en los 30 días siguientes (art. 86 de la Constitución).',
@@ -352,13 +387,13 @@ noticias: [
 { id:'a-ipc', sec:['economia','datos'], kicker:'Inflación', fig:{n:'4,1 %',l:'IPC · noviembre'},
   title:'La inflación baja al 4,1 % en noviembre',
   dek:'Ocho décimas menos que en octubre, por el abaratamiento de los carburantes. La subyacente cae al 2,6 %.',
-  by:'Elena Prieto Sanz', time:'27 nov. 2026', seal:'INE', src:['ine11','ine'],
+  by:'Unidad de Datos', time:'27 nov. 2026', seal:'INE', src:['ine11','ine'],
   body:[
-   'El indicador adelantado del INE sitúa la inflación anual en el 4,1 % en noviembre, frente al 4,9 % de octubre.',
-   '- **4,1 %**: IPC general, tasa anual.',
-   '- **2,6 %**: inflación subyacente (sin alimentos no elaborados ni energía), cinco décimas menos.',
-   '- **−0,6 %**: variación de los precios respecto a octubre.',
-   '- **4,1 %**: IPCA, el índice armonizado europeo.',
+   'El indicador adelantado del INE sitúa la inflación anual en el {{ipc_nov}} en noviembre, frente al {{ipc_oct}} de octubre.',
+   '- **{{ipc_nov}}**: IPC general, tasa anual.',
+   '- **{{ipc_sub}}**: inflación subyacente (sin alimentos no elaborados ni energía), cinco décimas menos.',
+   '- **{{ipc_mes}}**: variación de los precios respecto a octubre.',
+   '- **{{ipca_nov}}**: IPCA, el índice armonizado europeo.',
    '## Por qué baja',
    'Sobre todo por los carburantes, que bajan frente a la subida de noviembre de 2025. También pesa el vestido y calzado, que sube menos que hace un año.',
    '## Pendiente',
@@ -367,19 +402,19 @@ noticias: [
 { id:'a-pensiones', sec:['economia'], kicker:'Pensiones', fig:{n:'3,5 %',l:'Pensiones 2027',lt:1},
   title:'Las pensiones subirían un 3,5 % en 2027',
   dek:'Es la media del IPC de diciembre a noviembre con el dato adelantado. Falta el definitivo de noviembre.',
-  by:'Andrés Navarro Pastor', time:'28 nov. 2026', seal:'BOE · INE', src:['lpens','ine11','ss','pr_pens'],
+  by:'Unidad de Datos', time:'28 nov. 2026', seal:'BOE · INE', src:['lpens','ine11','ss','pr_pens'],
   body:[
-   'La Ley 21/2021 actualiza cada enero las pensiones contributivas con la media de las tasas anuales del IPC de diciembre a noviembre. Con el dato adelantado de noviembre (4,1 %), esa media queda en el 3,5 %, según los cálculos publicados a partir de los datos del INE.',
-   'En 2026 la subida fue del 2,7 %.',
+   'La Ley 21/2021 actualiza cada enero las pensiones contributivas con la media de las tasas anuales del IPC de diciembre a noviembre. Con el dato adelantado de noviembre ({{ipc_nov}}), esa media queda en el {{pens_2027}}, según los cálculos publicados a partir de los datos del INE.',
+   'En 2026 la subida fue del {{pens_2026}}.',
    '## Cuánto supone',
-   'Unos 774 euros más al año para la pensión media de jubilación, según cálculos del Ministerio de Inclusión recogidos por Finect.',
+   'Unos {{pens_774}} más al año para la pensión media de jubilación, según cálculos del Ministerio de Inclusión recogidos por Finect.',
    '## Cuándo será oficial',
    'Falta el IPC definitivo de noviembre. Después, el Gobierno, aunque esté en funciones, puede aprobar la subida por real decreto-ley, como en años anteriores. Lo analizamos en El Examen de los Datos.'
   ]},
 { id:'a-financiacion', sec:['economia','autonomias'], kicker:'Financiación', fig:{n:'+8,1 %',l:'Entregas a cuenta'},
   title:'Las comunidades recibirán 170.529 millones a cuenta en 2027',
   dek:'Un 8,1 % más. Con la liquidación de 2025, el total llega a 185.593 millones. El decreto debe convalidarse.',
-  by:'Andrés Navarro Pastor', time:'17 nov. 2026', seal:'Hacienda · Prensa', src:['hac','pr_fin','pr_art14'],
+  by:'Unidad de Datos', time:'17 nov. 2026', seal:'Hacienda · Prensa', src:['hac','pr_fin','pr_art14'],
   body:[
    'El Consejo de Ministros del 17 de noviembre actualizó las entregas a cuenta de 2027: el adelanto mensual de impuestos que el Estado transfiere a las comunidades de régimen común.',
    '- **170.529 M€** en entregas a cuenta, un 8,1 % más.',
@@ -396,17 +431,17 @@ noticias: [
   by:'Unidad de Datos', time:'1 dic. 2026 · 07:00', seal:'INE · Banco de España', src:['epa','ine11','bde'],
   body:[
    'Los últimos datos oficiales antes de que se forme Gobierno.',
-   '- **22.852.600** ocupados en el tercer trimestre, 465.500 más que hace un año (EPA).',
-   '- **10,18 %** de paro: 2.591.200 personas, 95.900 más que en el trimestre anterior.',
-   '- **4,1 %** de inflación en noviembre (dato adelantado), desde el 4,9 % de octubre.',
-   '- **2,6 %** de inflación subyacente.',
-   '- **100,3 %** del PIB de deuda pública en septiembre: 1,767 billones de euros.'
+   '- **{{epa_ocup}}** ocupados en el tercer trimestre, {{epa_ocup_var}} más que hace un año (EPA).',
+   '- **{{epa_tasa}}** de paro: {{epa_parados}} personas, {{epa_parados_var}} más que en el trimestre anterior.',
+   '- **{{ipc_nov}}** de inflación en noviembre (dato adelantado), desde el {{ipc_oct}} de octubre.',
+   '- **{{ipc_sub}}** de inflación subyacente.',
+   '- **{{deuda_pib}}** del PIB de deuda pública en septiembre: {{deuda_eur}} de euros.'
   ]},
 { id:'a-andalucia', sec:['autonomias'], kicker:'Andalucía', img:'parland',
   alt:'Sede del Parlamento de Andalucía', cap:'Antiguo Hospital de las Cinco Llagas, sede del Parlamento de Andalucía, en Sevilla.',
   title:'Andalucía tramita 1.538 enmiendas a su presupuesto de 2027',
   dek:'Las primeras cuentas del Gobierno de PP y Vox suman 54.716,7 millones, un 6 % más.',
-  by:'Irene Calvo Méndez', time:'1 dic. 2026 · 10:10', seal:'Parlamento · Prensa', src:['parland','pr_and1','pr_and2'],
+  by:'Redacción', time:'1 dic. 2026 · 10:10', seal:'Parlamento · Prensa', src:['parland','pr_and1','pr_and2'],
   body:[
    'El proyecto superó el debate de totalidad el 11 de noviembre. La oposición no acudió al Pleno, que coincidió con una huelga general, y sus enmiendas se votaron sin defensa.',
    '## Las enmiendas parciales',
@@ -432,7 +467,63 @@ noticias: [
   ]}
 ],
 
-portada: ['a-29n','a-feijoo','a-pacto','a-debutantes','a-gestora','a-nacionalistas','a-ipc'],
+
+/* ===== CIFRAS: cada número de la web con su ficha =====
+   En el texto se escriben así: {{clave}}. Al tocarlas, el lector ve la ficha.
+   est: oficial | provisional (avance, escrutinio) | calculo (de la redacción: requiere m y de) | atribuido (lo dice alguien: src de prensa)
+   dir: 1 = cotejada directamente en la fuente oficial; 0 = pendiente de cotejo (tomada de los medios en via)
+   ok: cuándo se comprobó (ISO). Las claves esc_<partido>, pct_<partido> y dif_<partido> salen solas de «partidos». */
+cifras: {
+  _esc:{per:'Elecciones generales del 29-N · escrutinio provisional al 99,99 %',src:'interior',est:'provisional',ok:'2026-12-01T12:40:00Z'},
+  e_escrutado:{v:'99,99 %',u:'escrutado',q:'Porcentaje de mesas escrutadas en el recuento provisional',per:'Elecciones generales del 29-N',src:'interior',est:'provisional',ok:'2026-12-01T12:40:00Z'},
+  e_pp_votos:{v:'9.203.551',u:'votos del PP',q:'Votos obtenidos por el PP en el recuento provisional',per:'Elecciones generales del 29-N',src:'interior',est:'provisional',ok:'2026-12-01T12:40:00Z'},
+  e_part:{v:'79,5 %',u:'de participación',q:'Votantes sobre el censo, en el recuento provisional',per:'Elecciones generales del 29-N',src:'interior',est:'provisional',ok:'2026-12-01T12:40:00Z'},
+  mayoria:{v:'176',u:'escaños para la mayoría absoluta',q:'Votos necesarios en la primera votación de investidura: la mitad más uno de 350',per:'Permanente',src:'ce',est:'oficial',dir:1,ok:'2026-12-01'},
+  e_bloque:{v:'186',u:'escaños de PP, Vox y UPN-PP',q:'Suma de los escaños de PP, Vox y UPN-PP',per:'Elecciones generales del 29-N',src:'interior',est:'calculo',m:'132 + 52 + 2, con el escrutinio provisional.',de:['esc_pp','esc_vox','esc_upn'],ok:'2026-12-01T12:40:00Z'},
+  e_ppupn:{v:'134',u:'escaños de PP y UPN-PP',q:'Suma de los escaños del PP y de UPN-PP. Algunos medios dan «134 del PP» porque cuentan juntos los dos',per:'Elecciones generales del 29-N',src:'interior',est:'calculo',m:'132 + 2, con el escrutinio provisional.',de:['esc_pp','esc_upn'],ok:'2026-12-01T12:40:00Z'},
+  e_pp_falta:{v:'44',u:'escaños le faltan al PP para la mayoría',q:'Diferencia entre la mayoría absoluta y los escaños del PP',per:'Elecciones generales del 29-N',src:'interior',est:'calculo',m:'176 − 132.',de:['mayoria','esc_pp'],ok:'2026-12-01T12:40:00Z'},
+  e_inv2023:{v:'157',u:'escaños del bloque de la investidura de 2023',q:'Suma de PSOE, Frente Amplio, ERC, EH Bildu, Junts, PNV, BNG y CC-Primero Canarias',per:'Elecciones generales del 29-N',src:'interior',est:'calculo',m:'116 + 10 + 11 + 7 + 5 + 3 + 3 + 2, con el escrutinio provisional.',de:['esc_psoe','esc_fa','esc_erc','esc_bildu','esc_junts','esc_pnv','esc_bng','esc_cc'],ok:'2026-12-01T12:40:00Z'},
+  e_inv2023_falta:{v:'19',u:'escaños por debajo de la mayoría',q:'Lo que le falta al bloque de la investidura de 2023 para la mayoría absoluta',per:'Elecciones generales del 29-N',src:'interior',est:'calculo',m:'176 − 157.',de:['mayoria','e_inv2023'],ok:'2026-12-01T12:40:00Z'},
+  e_inv2023_max:{v:'164',u:'escaños como máximo',q:'El bloque de 2023 más Compromís y Adelante Andalucía',per:'Elecciones generales del 29-N',src:'interior',est:'calculo',m:'157 + 3 + 4.',de:['e_inv2023','esc_comp','esc_aa'],ok:'2026-12-01T12:40:00Z'},
+  f_72:{v:'72,0 %',u:'de los diputados del bloque son de PP y UPN-PP',q:'Peso de PP y UPN-PP dentro de los 186 escaños del bloque con Vox. Comprueba la cifra que dio Feijóo («el 72 %»)',per:'Elecciones generales del 29-N',src:'interior',est:'calculo',m:'134 / 186 = 0,7204.',de:['e_ppupn','e_bloque'],ok:'2026-12-01T12:40:00Z'},
+  f_71:{v:'71 %',u:'solo con los escaños del PP',q:'Peso del PP, sin UPN-PP, dentro de los 186 escaños del bloque',per:'Elecciones generales del 29-N',src:'interior',est:'calculo',m:'132 / 186 = 0,7097.',de:['esc_pp','e_bloque'],ok:'2026-12-01T12:40:00Z'},
+  f_circ:{v:'40 de 52',u:'circunscripciones ganadas por el PP',q:'Circunscripciones en las que el PP fue primera fuerza, según Feijóo',per:'Elecciones generales del 29-N',src:'pr_feijoo',est:'atribuido',ok:'2026-12-01T16:35:00Z'},
+  p_noes:{v:'100',u:'noes como máximo',q:'Votos en contra posibles si el PSOE se abstiene: los 350 escaños menos los 116 del PSOE y los 134 de PP y UPN-PP',per:'Investidura (segunda votación)',src:'interior',est:'calculo',m:'350 − 116 − 134. En la segunda votación basta con más síes que noes (art. 99 de la Constitución).',de:['esc_psoe','e_ppupn'],ok:'2026-12-02T12:55:00Z'},
+  cortes:{v:'23 dic.',u:'sesión constitutiva de las Cortes',q:'Fecha en la que se constituyen el Congreso y el Senado, a las 10.00',per:'XVI legislatura',src:'congreso',est:'oficial',ok:'2026-12-01'},
+  paro_nov:{v:'2.418.399',u:'parados registrados',q:'Personas inscritas como paradas en las oficinas públicas de empleo, último día del mes',src:'sepe',est:'oficial',per:'Noviembre de 2026',via:['pr_paro'],dir:1,ok:'2026-12-02T13:25:09Z',cot:{url:'https://www.sepe.es/SiteSepe/contenidos/que_es_el_sepe/estadisticas/datos_avance/pdf/empleo/parosexedasect.pdf',periodo:'NOVIEMBRE DE 2026',fila:'^AMBOS SEXOS',col:0}},
+  paro_var:{v:'−4.234',u:'parados respecto a octubre',q:'Variación mensual del paro registrado',src:'sepe',est:'oficial',per:'Noviembre de 2026',via:['pr_paro'],dir:1,ok:'2026-12-02T13:25:09Z',cot:{url:'https://www.sepe.es/SiteSepe/contenidos/que_es_el_sepe/estadisticas/datos_avance/pdf/empleo/parosexedasect.pdf',periodo:'NOVIEMBRE DE 2026',fila:'^AMBOS SEXOS',col:1}},
+  paro_varpct:{v:'−0,17 %',u:'respecto a octubre',q:'Variación mensual del paro registrado, en porcentaje',src:'sepe',est:'oficial',per:'Noviembre de 2026',via:['pr_paro'],dir:1,ok:'2026-12-02T13:25:09Z',cot:{url:'https://www.sepe.es/SiteSepe/contenidos/que_es_el_sepe/estadisticas/datos_avance/pdf/empleo/parosexedasect.pdf',periodo:'NOVIEMBRE DE 2026',fila:'^AMBOS SEXOS',col:2}},
+  paro_muj:{v:'1.444.681',u:'mujeres en paro registrado',q:'Paro registrado de mujeres',src:'sepe',est:'oficial',per:'Noviembre de 2026',via:['pr_paro'],dir:1,ok:'2026-12-02T13:25:09Z',cot:{url:'https://www.sepe.es/SiteSepe/contenidos/que_es_el_sepe/estadisticas/datos_avance/pdf/empleo/parosexedasect.pdf',periodo:'NOVIEMBRE DE 2026',fila:'^MUJER',col:0}},
+  paro_hom:{v:'973.718',u:'hombres en paro registrado',q:'Paro registrado de hombres',src:'sepe',est:'oficial',per:'Noviembre de 2026',via:['pr_paro'],dir:1,ok:'2026-12-02T13:25:09Z',cot:{url:'https://www.sepe.es/SiteSepe/contenidos/que_es_el_sepe/estadisticas/datos_avance/pdf/empleo/parosexedasect.pdf',periodo:'NOVIEMBRE DE 2026',fila:'^HOMBRE',col:0}},
+  contratos:{v:'1.382.956',u:'contratos registrados',q:'Contratos de trabajo comunicados a los servicios públicos de empleo en el mes',src:'sepe',est:'oficial',per:'Noviembre de 2026',via:['pr_paro'],dir:1,ok:'2026-12-02T13:25:09Z',cot:{url:'https://www.sepe.es/SiteSepe/contenidos/que_es_el_sepe/estadisticas/datos_avance/pdf/contratos/evolconindef_temp.pdf',periodo:'NOVIEMBRE 2026',fila:'^TOTAL CONTRATOS [0-9]',col:0}},
+  contratos_ind:{v:'41,21 %',u:'de los contratos, indefinidos',q:'Peso de los contratos indefinidos sobre el total del mes',src:'sepe',est:'oficial',per:'Noviembre de 2026',via:['pr_paro'],dir:1,ok:'2026-12-02T13:25:09Z',cot:{url:'https://www.sepe.es/SiteSepe/contenidos/que_es_el_sepe/estadisticas/datos_avance/pdf/contratos/evolconindef_temp.pdf',periodo:'NOVIEMBRE 2026',fila:'^TOTAL CONTRATOS INDEFINIDOS',col:0,div:{fila:'^TOTAL CONTRATOS [0-9]',col:0},dec:2}},
+  afil_media:{v:'22.613.129',u:'afiliados de media',q:'Afiliación media a la Seguridad Social en el mes',src:'inclusion',est:'oficial',per:'Noviembre de 2026',via:['pr_afil'],dir:1,ok:'2026-12-02T13:25:09Z',cot:{url:'https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/021226-afiliados-seguridad-social-noviembre.aspx',periodo:'en noviembre',patron:'registrado ([0-9.]+) ocupados de media'}},
+  afil_var:{v:'−11.036',u:'afiliados respecto a octubre',q:'Variación mensual de la afiliación media',src:'inclusion',est:'oficial',per:'Noviembre de 2026',via:['pr_afil'],dir:1,ok:'2026-12-02T13:25:09Z',cot:{url:'https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/021226-afiliados-seguridad-social-noviembre.aspx',periodo:'en noviembre',patron:'es de menos ([0-9.]+) afiliados',signo:'-'}},
+  afil_desest:{v:'+48.106',u:'afiliados, sin el efecto estacional',q:'Variación mensual de la afiliación corregida de estacionalidad',src:'inclusion',est:'oficial',per:'Noviembre de 2026',via:['pr_afil'],dir:1,ok:'2026-12-02T13:25:09Z',cot:{url:'https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/021226-afiliados-seguridad-social-noviembre.aspx',periodo:'en noviembre',patron:'de sumar ([0-9.]+) este mes',signo:'+'}},
+  epa_ocup:{v:'22.852.600',u:'ocupados',q:'Personas con empleo según la Encuesta de Población Activa',src:'epa',est:'oficial',per:'Tercer trimestre de 2026',ok:'2026-12-01'},
+  epa_ocup_var:{v:'465.500',u:'ocupados más que hace un año',q:'Variación interanual de los ocupados (EPA)',src:'epa',est:'oficial',per:'Tercer trimestre de 2026',ok:'2026-12-01'},
+  epa_tasa:{v:'10,18 %',u:'tasa de paro (EPA)',q:'Parados sobre la población activa, según la Encuesta de Población Activa. No es el paro registrado',src:'epa',est:'oficial',per:'Tercer trimestre de 2026',ok:'2026-12-01'},
+  epa_parados:{v:'2.591.200',u:'parados (EPA)',q:'Personas sin empleo que buscan trabajo, según la EPA',src:'epa',est:'oficial',per:'Tercer trimestre de 2026',ok:'2026-12-01'},
+  epa_parados_var:{v:'95.900',u:'parados más que en el trimestre anterior',q:'Variación trimestral de los parados (EPA)',src:'epa',est:'oficial',per:'Tercer trimestre de 2026',ok:'2026-12-01'},
+  ipc_nov:{v:'4,1 %',u:'de inflación anual',q:'Variación anual del IPC general',src:'ine11',est:'provisional',per:'Noviembre de 2026 (indicador adelantado)',ok:'2026-11-27'},
+  ipc_oct:{v:'4,9 %',u:'de inflación en octubre',q:'Variación anual del IPC general en octubre',src:'ine',est:'oficial',per:'Octubre de 2026',ok:'2026-11-27'},
+  ipc_sub:{v:'2,6 %',u:'de inflación subyacente',q:'IPC sin alimentos no elaborados ni productos energéticos',src:'ine11',est:'provisional',per:'Noviembre de 2026 (indicador adelantado)',ok:'2026-11-27'},
+  ipc_mes:{v:'−0,6 %',u:'respecto a octubre',q:'Variación mensual del IPC general',src:'ine11',est:'provisional',per:'Noviembre de 2026 (indicador adelantado)',ok:'2026-11-27'},
+  ipca_nov:{v:'4,1 %',u:'IPCA',q:'Índice de precios de consumo armonizado, el que se usa para comparar con la zona euro',src:'ine11',est:'provisional',per:'Noviembre de 2026 (indicador adelantado)',ok:'2026-11-27'},
+  deuda_pib:{v:'100,3 %',u:'del PIB',q:'Deuda de las Administraciones Públicas según el Protocolo de Déficit Excesivo, sobre el PIB',src:'bde',est:'oficial',per:'Septiembre de 2026',ok:'2026-12-01'},
+  deuda_eur:{v:'1,767 billones',u:'de euros de deuda pública',q:'Deuda de las Administraciones Públicas según el Protocolo de Déficit Excesivo',src:'bde',est:'oficial',per:'Septiembre de 2026',ok:'2026-12-01'},
+  techo:{v:'226.032 M€',u:'techo de gasto no financiero del Estado',q:'Límite de gasto no financiero del Estado para 2027 aprobado por el Consejo de Ministros',src:'hac',est:'oficial',per:'Presupuestos de 2027',ok:'2026-12-01'},
+  pens_2027:{v:'3,5 %',u:'de subida de las pensiones en 2027',q:'Media de las tasas anuales del IPC de diciembre de 2025 a noviembre de 2026, con el dato adelantado de noviembre',src:'pr_pens',est:'atribuido',per:'Enero de 2027 (provisional)',ok:'2026-11-28'},
+  pens_2026:{v:'2,7 %',u:'de subida de las pensiones en 2026',q:'Revalorización de las pensiones contributivas en 2026',src:'lpens',est:'oficial',per:'2026',ok:'2026-11-28'},
+  reg_15:{v:'15',u:'diputados para formar grupo propio',q:'Mínimo general de diputados para constituir grupo parlamentario',src:'reglamento',est:'oficial',per:'Reglamento del Congreso, art. 23',dir:1,ok:'2026-12-01'},
+  reg_5:{v:'5',u:'diputados como mínimo en la vía alternativa',q:'Mínimo de diputados si se cumple además el requisito de voto',src:'reglamento',est:'oficial',per:'Reglamento del Congreso, art. 23',dir:1,ok:'2026-12-01'},
+  reg_10:{v:'10 %',u:'de los votos en sus circunscripciones',q:'Media de voto exigida en las circunscripciones donde se obtuvo escaño (vía alternativa)',src:'reglamento',est:'oficial',per:'Reglamento del Congreso, art. 23',dir:1,ok:'2026-12-01'},
+  reg_3:{v:'3 %',u:'de los votos en toda España',q:'Porcentaje de voto nacional exigido (vía alternativa)',src:'reglamento',est:'oficial',per:'Reglamento del Congreso, art. 23',dir:1,ok:'2026-12-01'},
+  gestora_90:{v:'90 días',u:'para convocar el congreso extraordinario',q:'Plazo de la gestora del PSOE para convocar un congreso, prorrogable, según fuentes socialistas citadas por Europa Press',src:'pr_armengol',est:'atribuido',per:'Diciembre de 2026',ok:'2026-12-01T19:15:00Z'},
+  pens_774:{v:'774 €',u:'más al año para la pensión media de jubilación',q:'Cálculo del Ministerio de Inclusión recogido por la prensa',src:'pr_pens',est:'atribuido',per:'2027',ok:'2026-11-28'}
+},
+
+portada: ['a-29n','a-puigdemont','a-paro','a-feijoo','a-pacto','a-gestora','a-nacionalistas'],
 
 partidos: [
   {id:'aa',n:'Adelante Andalucía',s:4,p:1.91,d:null,c:'#7FA05E'},
@@ -456,27 +547,27 @@ bloques: [
 ],
 
 ultimaHora: [
+  ['13:55','Puigdemont pide al PSOE que se abstenga para dejar a Vox fuera del Gobierno','a-puigdemont'],
+  ['13:50','El paro baja en 4.234 personas en noviembre: 2.418.399 parados','a-paro'],
   ['22:50','Vox admite contactos con el PP, pero niega que haya negociación','a-pacto'],
   ['20:15','El PSOE propone a Armengol para presidir la gestora','a-gestora'],
   ['17:35','Feijóo promete un Gobierno estable «cuyo objetivo sea gobernar»','a-feijoo'],
   ['13:40','Escrutado el 99,99 %: PP 132, PSOE 116, Vox 52','a-29n'],
   ['12:20','Sánchez deja la Secretaría General del PSOE','a-sanchez'],
-  ['11:05','Las Cortes se constituyen el 23 de diciembre','a-cortes'],
-  ['10:30','2027 empezará con presupuestos prorrogados','a-pge']
+  ['11:05','Las Cortes se constituyen el 23 de diciembre','a-cortes']
 ],
 
 minuto: [
-  {t:'22:50',k:'Investidura',x:'Vox admite contactos con el PP, pero niega que haya negociación',a:'a-pacto'},
-  {t:'20:15',k:'PSOE',x:'Ferraz propone a Armengol para presidir la gestora',a:'a-gestora'},
-  {t:'17:35',k:'PP',x:'Feijóo pide «lealtad» al Gobierno en funciones y promete estabilidad',a:'a-feijoo'},
-  {t:'16:30',k:'Congreso',x:'El PNV, con 3 escaños, se queda sin grupo propio',a:'a-nacionalistas'},
-  {t:'13:40',k:'Datos',x:'99,99 % escrutado: PP 132, PSOE 116, Vox 52',a:'a-29n'}
+  {d:'2 dic. 2026',t:'13:55',k:'Investidura',x:'Puigdemont se suma al PNV y pide la abstención del PSOE',a:'a-puigdemont'},
+  {d:'2 dic. 2026',t:'13:50',k:'Empleo',x:'El paro baja en 4.234 personas; la afiliación cae en 11.036',a:'a-paro'},
+  {d:'1 dic. 2026',t:'22:50',k:'Investidura',x:'Vox admite contactos con el PP, pero niega que haya negociación',a:'a-pacto'},
+  {d:'1 dic. 2026',t:'20:15',k:'PSOE',x:'Ferraz propone a Armengol para presidir la gestora',a:'a-gestora'},
+  {d:'1 dic. 2026',t:'17:35',k:'PP',x:'Feijóo pide «lealtad» al Gobierno en funciones y promete estabilidad',a:'a-feijoo'}
 ],
 
 agenda: [
-  {t:'Hoy',k:'Navarra',x:'Debate de 806 enmiendas a los presupuestos'},
   {t:'4–7 dic.',k:'Juntas electorales',x:'Escrutinio general'},
-  {t:'5 dic.',k:'PSOE',x:'Comité Federal: elección de la gestora'},
+  {t:'Sáb. 5 dic.',k:'PSOE',x:'Comité Federal: elección de la gestora'},
   {t:'8 dic.',k:'Juntas electorales',x:'Proclamación de electos'},
   {t:'22 dic.',k:'Diputación Permanente',x:'Votación de los últimos decretos'},
   {t:'23 dic.',k:'Cortes',x:'Sesión constitutiva, 10.00'},
@@ -489,7 +580,8 @@ rotulos: [
   ['PP + Vox + UPN-PP: 186','Mayoría absoluta: 176'],
   ['Cortes: 23 de diciembre','Escrutinio general del 4 al 7'],
   ['Deuda: 100,3 % del PIB','Banco de España · septiembre'],
-  ['IPC de noviembre: 4,1 %','INE · dato adelantado']
+  ['IPC de noviembre: 4,1 %','INE · dato adelantado'],
+  ['Paro registrado: 2.418.399','−4.234 en noviembre · Trabajo']
 ],
 
 examenes: [
