@@ -39,7 +39,8 @@ Actualizada: 2 dic. 2026, 14:45. Marca **(tú)** = depende de la dirección; el 
 - [x] Portada al estilo El País: toda noticia de portada lleva foto (lo exige `comprobar.js`); las cifras van dentro de la noticia.
 - [ ] **(tú)** Pedir acreditación de prensa a partidos y a Moncloa (gratis) para recibir fotos.
 - [ ] **(tú)** Valorar suscripción a una agencia (Europa Press o EFE) cuando haya presupuesto.
-- [ ] Sustituir las fotos de Armengol y de los edificios (aún de Wikimedia Commons).
+- [x] Foto con licencia comprobada en las 30 noticias (9 nuevas: Parlament de Catalunya, Pool Moncloa, Flickr CC0 y Commons CC0/CC BY-SA).
+- [ ] Sustituir las fotos de Armengol y de los edificios (aún de Wikimedia Commons) por fotos oficiales recientes.
 
 ## 6. Lanzamiento
 - [ ] **(tú)** Datos de la sociedad editora para el aviso legal, la privacidad y el contacto.

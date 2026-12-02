@@ -23,7 +23,16 @@ imagenes: {
   parland:{"f":"img/parland.jpg","autor":"Parlamento de Andalucía","licencia":"CC BY 2.0","url":"https://commons.wikimedia.org/wiki/File:30A_PLENO_180524_(41603201804).jpg"},
   leones:{"f":"img/leones.jpg","autor":"Rafesmar","licencia":"CC BY-SA 3.0 es","url":"https://commons.wikimedia.org/wiki/File:Leon_Cortes.jpg"},
   aljaferia:{"f":"img/aljaferia.jpg","autor":"Fernando","licencia":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:Aljafer%C3%ADa_Palace.jpg"},
-  debate:{"f":"img/debate.jpg","autor":"Vox España (Flickr)","licencia":"CC0","url":"https://www.flickr.com/photos/voxespana/55683973526/"}
+  debate:{"f":"img/debate.jpg","autor":"Vox España (Flickr)","licencia":"CC0","url":"https://www.flickr.com/photos/voxespana/55683973526/"},
+  puigdemont:{"f":"img/puigdemont.jpg","autor":"Parlament de Catalunya","licencia":"Parlament de Catalunya (uso libre citando la fuente)","url":"https://commons.wikimedia.org/wiki/File:Carles_Puigdemont_and_Josep_Rull.jpg"},
+  oficinaempleo:{"f":"img/oficinaempleo.jpg","autor":"Lojwe","licencia":"CC0","url":"https://commons.wikimedia.org/wiki/File:Oficina_de_Empleo_de_Moratalaz,_Madrid.jpg"},
+  constitutiva:{"f":"img/constitutiva.jpg","autor":"VOX Congreso (Flickr)","licencia":"CC0","url":"https://www.flickr.com/photos/184387553@N07/53122166152/"},
+  urnas:{"f":"img/urnas.jpg","autor":"MiguelAlanCS, Wikimedia Commons","licencia":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:Elecciones_generales_2023_Valladolid_01.jpg"},
+  senadopleno:{"f":"img/senadopleno.jpg","autor":"Rastrojo","licencia":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:Hemiciclo_del_nuevo_edificio_del_Senado_de_Espa%C3%B1a_(2012).jpg"},
+  mercado:{"f":"img/mercado.jpg","autor":"Benjamín Núñez González","licencia":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:Mercado_de_la_Cebada,_un_puesto_de_fruta,_Madrid,_Espa%C3%B1a,_2015_09.JPG"},
+  saiz:{"f":"img/saiz.jpg","autor":"Pool Moncloa/Sandra Armada","licencia":"Pool Moncloa (uso libre citando la fuente)","url":"https://www.lamoncloa.gob.es/multimedia/galeriasfotograficas/consejoministros/Paginas/2026/011226-rueda-prensa-ministros.aspx?galf1er=0&galf2r=3"},
+  arcadi:{"f":"img/arcadi.jpg","autor":"Pool Moncloa/Fernando Calvo","licencia":"Pool Moncloa (uso libre citando la fuente)","url":"https://www.lamoncloa.gob.es/multimedia/galeriasfotograficas/consejoministros/Paginas/2026/171126-rueda-prensa-ministros.aspx?galf1er=0&galf2r=4"},
+  sedeine:{"f":"img/sedeine.jpg","autor":"Zarateman","licencia":"CC0","url":"https://commons.wikimedia.org/wiki/File:Madrid_-_Instituto_Nacional_de_Estad%C3%ADstica_(INE)_10.jpg"}
 },
 
 fuentes: {
@@ -91,7 +100,8 @@ fuentes: {
 },
 
 noticias: [
-{ id:'a-puigdemont', sec:['politica'], kicker:'Investidura', fig:{n:'116',l:'Abstenciones que se piden',lt:1},
+{ id:'a-puigdemont', sec:['politica'], kicker:'Investidura', img:'puigdemont', pos:'30% 30%', fig:{n:'116',l:'Abstenciones que se piden',lt:1},
+  alt:'Carles Puigdemont y Josep Rull posan de pie ante un edificio', cap:'Carles Puigdemont (izquierda), con el presidente del Parlament, Josep Rull, en Bélgica (20 de junio de 2024).',
   title:'Puigdemont pide al PSOE que se abstenga para que Feijóo gobierne sin Vox',
   dek:'El líder de Junts descarta pactar con el PP y propone un Govern «de confrontación nacional» en Cataluña. El socialista Óscar Puente le responde que la petición es «increíble».',
   by:'Redacción', time:'2 dic. 2026 · 13:55', seal:'Prensa · Constitución', src:['pr_puig3','pr_puig1','pr_puig2','pr_puig4','pr_puente','ce'],
@@ -109,7 +119,8 @@ noticias: [
    '## Lo que viene',
    'Puigdemont prevé regresar a Cataluña el 12 de diciembre y participar el 17 de diciembre en una conferencia para redefinir la estrategia independentista, según Europa Press. Dice que aún no ha decidido si será candidato a la Generalitat.'
   ]},
-{ id:'a-paro', sec:['economia','datos'], kicker:'Empleo', fig:{n:'2,42 M',l:'Parados · noviembre'},
+{ id:'a-paro', sec:['economia','datos'], kicker:'Empleo', img:'oficinaempleo', pos:'50% 60%', fig:{n:'2,42 M',l:'Parados · noviembre'},
+  alt:'Fachada de una oficina de empleo del SEPE y de la Comunidad de Madrid', cap:'Oficina de empleo del SEPE y la Comunidad de Madrid en Moratalaz, Madrid (julio de 2025).',
   title:'El paro baja en 4.234 personas en noviembre, su menor descenso en seis años',
   dek:'Hay 2.418.399 parados registrados. Baja entre las mujeres y sube entre los hombres. La afiliación cae en 11.036 personas por el fin de la temporada en la hostelería.',
   by:'Unidad de Datos', time:'2 dic. 2026 · 13:50', seal:'SEPE · Inclusión', src:['sepe','inclusion','pr_paro','pr_afil'],
@@ -170,8 +181,8 @@ noticias: [
    '## Contexto',
    'Es el peor resultado del PSOE desde junio de 2016 (85 escaños). En 2023 obtuvo 121 y Sánchez fue investido con 179 votos.'
   ]},
-{ id:'a-cortes', sec:['congreso','politica'], kicker:'Calendario', fig:{n:'23 dic.',l:'Sesión constitutiva'},
-  alt:'Alberto Núñez Feijóo', cap:'Alberto Núñez Feijóo, en el debate de Academia de Televisión (26 nov. 2026).',
+{ id:'a-cortes', sec:['congreso','politica'], kicker:'Calendario', img:'constitutiva', pos:'55% 50%', fig:{n:'23 dic.',l:'Sesión constitutiva'},
+  alt:'El hemiciclo del Congreso, lleno, durante una sesión constitutiva', cap:'El hemiciclo del Congreso, durante la sesión constitutiva de la XV Legislatura (17 de agosto de 2023).',
   title:'El camino hasta la investidura, fecha a fecha',
   dek:'Las Cortes se constituyen el 23 de diciembre. Si en dos meses no hay presidente, habrá nuevas elecciones.',
   by:'Redacción', time:'1 dic. 2026 · 11:05', seal:'BOE · JEC', src:['ce','jec','congreso'],
@@ -397,7 +408,8 @@ noticias: [
    '## Lo que viene',
    'Los grupos se solicitan en los {{reg_plazo}} siguientes a la sesión constitutiva del Congreso, el {{cortes}} (art. 24 del Reglamento). Quien no obtenga grupo propio pasará al Grupo Mixto.'
   ]},
-{ id:'a-debutantes', sec:['congreso','datos'], kicker:'Nuevo Congreso', fig:{n:'174',l:'Diputados nuevos'},
+{ id:'a-debutantes', sec:['congreso','datos'], kicker:'Nuevo Congreso', img:'hemiciclo', pos:'50% 50%', fig:{n:'174',l:'Diputados nuevos'},
+  alt:'Vista general del hemiciclo del Congreso con los diputados en sus escaños', cap:'Los diputados, en el hemiciclo del Congreso durante la solemne apertura de la XIV Legislatura (3 de febrero de 2020).',
   title:'174 diputados se estrenarán en el Congreso, según un primer recuento',
   dek:'Casi la mitad de la Cámara. Es un cálculo preliminar que puede cambiar con el voto exterior y las renuncias.',
   by:'Unidad de Datos', time:'1 dic. 2026 · 12:45', seal:'Prensa (Público)', src:['pr_publico','jec'],
@@ -420,7 +432,8 @@ noticias: [
    '## El precedente',
    'El 12 de noviembre, la Diputación convalidó un decreto por 35 votos a 34 y tumbó el de la renovación automática de alquileres, según Infobae.'
   ]},
-{ id:'a-dhondt', sec:['congreso','datos'], kicker:'Claves', fig:{n:'3 %',l:'Umbral por provincia'},
+{ id:'a-dhondt', sec:['congreso','datos'], kicker:'Claves', img:'urnas', pos:'50% 45%', fig:{n:'3 %',l:'Umbral por provincia'},
+  alt:'Dos urnas, una para el Congreso y otra para el Senado, en una mesa electoral', cap:'Urnas del Congreso y del Senado en una mesa electoral de Valladolid durante las elecciones generales (23 de julio de 2023).',
   title:'Cómo se reparten los 350 escaños',
   dek:'Dos por provincia, el resto según la población y la ley D’Hondt dentro de cada circunscripción.',
   by:'Redacción', time:'30 nov. 2026', seal:'BOE (LOREG)', src:['loreg','ce'],
@@ -433,7 +446,8 @@ noticias: [
    '## El efecto',
    'En las provincias con pocos escaños hace falta mucho más del 3 % para lograr un diputado. Por eso no todos los votos pesan igual. Lo explicamos en el vídeo «350 escaños».'
   ]},
-{ id:'a-senado-poder', sec:['congreso'], kicker:'Claves', fig:{n:'2 meses',l:'Plazo de veto',lt:1},
+{ id:'a-senado-poder', sec:['congreso'], kicker:'Claves', img:'senadopleno', pos:'50% 50%', fig:{n:'2 meses',l:'Plazo de veto',lt:1},
+  alt:'El salón de plenos del Senado, vacío', cap:'Salón de plenos del edificio nuevo del Senado, en Madrid (abril de 2012).',
   title:'Qué puede hacer, y qué no, el Senado',
   dek:'Puede vetar o enmendar leyes, pero el Congreso tiene la última palabra. Es decisivo para el 155 y las reformas constitucionales.',
   by:'Redacción', time:'1 dic. 2026 · 08:15', seal:'Constitución', src:['ce','senado'],
@@ -446,7 +460,8 @@ noticias: [
    '## Lo que no vota',
    'La investidura del presidente del Gobierno: solo la vota el Congreso (art. 99).'
   ]},
-{ id:'a-ipc', sec:['economia','datos'], kicker:'Inflación', fig:{n:'4,1 %',l:'IPC · noviembre'},
+{ id:'a-ipc', sec:['economia','datos'], kicker:'Inflación', img:'mercado', pos:'60% 55%', fig:{n:'4,1 %',l:'IPC · noviembre'},
+  alt:'Puesto de frutas y verduras con carteles de precios en un mercado', cap:'Puesto de frutas y verduras en el Mercado de la Cebada, en Madrid (noviembre de 2015).',
   title:'La inflación baja al 4,1 % en noviembre',
   dek:'Ocho décimas menos que en octubre, por el abaratamiento de los carburantes. La subyacente cae al 2,6 %.',
   by:'Unidad de Datos', time:'27 nov. 2026', seal:'INE', src:['ine11','ine'],
@@ -461,7 +476,8 @@ noticias: [
    '## Pendiente',
    'Es un dato adelantado. El definitivo, con el desglose por grupos, se publica el próximo mes.'
   ]},
-{ id:'a-pensiones', sec:['economia'], kicker:'Pensiones', fig:{n:'3,5 %',l:'Pensiones 2027',lt:1},
+{ id:'a-pensiones', sec:['economia'], kicker:'Pensiones', img:'saiz', pos:'56% 30%', fig:{n:'3,5 %',l:'Pensiones 2027',lt:1},
+  alt:'Elma Saiz, en la sala de prensa de La Moncloa', cap:'La ministra de Inclusión, Seguridad Social y Migraciones, Elma Saiz, en la rueda de prensa posterior al Consejo de Ministros (1 de diciembre de 2026).',
   title:'Las pensiones subirían un 3,5 % en 2027',
   dek:'Es la media del IPC de diciembre a noviembre con el dato adelantado. Falta el definitivo de noviembre.',
   by:'Unidad de Datos', time:'28 nov. 2026', seal:'BOE · INE', src:['lpens','ine11','ss','pr_pens'],
@@ -473,7 +489,8 @@ noticias: [
    '## Cuándo será oficial',
    'Falta el IPC definitivo de noviembre. Después, el Gobierno, aunque esté en funciones, puede aprobar la subida por real decreto-ley, como en años anteriores. Lo analizamos en El Examen de los Datos.'
   ]},
-{ id:'a-financiacion', sec:['economia','autonomias'], kicker:'Financiación', fig:{n:'+8,1 %',l:'Entregas a cuenta'},
+{ id:'a-financiacion', sec:['economia','autonomias'], kicker:'Financiación', img:'arcadi', pos:'50% 25%', fig:{n:'+8,1 %',l:'Entregas a cuenta'},
+  alt:'Arcadi España, en la sala de prensa de La Moncloa', cap:'El ministro de Hacienda, Arcadi España, en la rueda de prensa posterior al Consejo de Ministros que aprobó las entregas a cuenta (17 de noviembre de 2026).',
   title:'Las comunidades recibirán 170.529 millones a cuenta en 2027',
   dek:'Un 8,1 % más. Con la liquidación de 2025, el total llega a 185.593 millones. El decreto debe convalidarse.',
   by:'Unidad de Datos', time:'17 nov. 2026', seal:'Hacienda · Prensa', src:['hac','pr_fin','pr_art14'],
@@ -487,7 +504,8 @@ noticias: [
    '## Cómo funciona',
    'El Estado adelanta lo que prevé recaudar por el tramo autonómico del IRPF y por la parte del IVA y los impuestos especiales que corresponde a cada comunidad. Dos años después se liquida la diferencia.'
   ]},
-{ id:'a-indicadores', sec:['economia','datos'], kicker:'Datos', fig:{n:'10,18 %',l:'Tasa de paro'},
+{ id:'a-indicadores', sec:['economia','datos'], kicker:'Datos', img:'sedeine', pos:'50% 45%', fig:{n:'10,18 %',l:'Tasa de paro'},
+  alt:'Edificio de la sede del Instituto Nacional de Estadística en Madrid', cap:'Sede del Instituto Nacional de Estadística (INE), en el paseo de la Castellana de Madrid (diciembre de 2016).',
   title:'Cinco cifras que hereda el próximo Gobierno',
   dek:'Más empleo y más paro, inflación a la baja y deuda por encima del 100 % del PIB.',
   by:'Unidad de Datos', time:'1 dic. 2026 · 07:00', seal:'INE · Banco de España', src:['epa','ine11','bde'],
