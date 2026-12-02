@@ -6,10 +6,13 @@ Medio digital de política, Congreso y economía con datos verificados. *Se habl
 
 | Ruta | Qué es |
 |---|---|
-| `index.html` | La portada: diseño y funcionamiento. Rara vez cambia. |
-| `datos/noticias.js` | **Todo el contenido editorial**: noticias, fuentes, fotos, última hora, minuto a minuto, agenda, examen de los datos y vídeos. Es lo que se actualiza cada día. |
+| `index.html` | Estructura de la página. Rara vez cambia. |
+| `css/estilos.css` | Diseño: colores, tipografía, maquetación. |
+| `js/app.js` | Funcionamiento: portada, noticias, fichas de cifras, buscador, participación. |
+| `datos/noticias.js` | **Todo el contenido editorial**: noticias, fuentes, cifras con su ficha, fotos, última hora, minuto a minuto, agenda, examen de los datos y vídeos. Es lo que se actualiza cada día. |
 | `img/` | Fotos, guardadas aquí con su autor y licencia (ver `datos/noticias.js` → `imagenes`). |
 | `herramientas/` | Utilidades para la redacción (ver abajo). |
+| `docs/TODO.md` | Lista de tareas pendientes y hechas. |
 
 ## Reglas editoriales
 

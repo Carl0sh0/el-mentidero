@@ -13,6 +13,8 @@
      o, para notas de prensa oficiales en HTML:
      cot:{url:'…', periodo:'en noviembre', patron:'registrado ([0-9.]+) ocupados', signo:'-'}
        patron   expresión regular con el dato entre paréntesis; signo se antepone si el texto lo dice con palabras («menos»)
+       escala   multiplica y redondea (p. ej. 0.001 para pasar miles de euros a millones; el número se escribe con puntos de miles)
+     En los CSV usa siempre patron (la coma separa campos, no decimales). En las expresiones, mejor [0-9] que \d.
    Para leer PDF hace falta pdftotext (poppler-utils) o Python con pypdf.
    Si un dato no coincide, NO se cambia: se avisa para que lo revise la redacción. */
 const fs = require('fs'), path = require('path'), os = require('os'), { execFileSync } = require('child_process');
@@ -63,6 +65,7 @@ function leer(txt, fila, col) {
       if (q.periodo && !sinAcentos(txt).includes(sinAcentos(q.periodo))) { filas.periodo.push(k + ': el documento ya no es de «' + q.periodo + '» (puede haber dato nuevo) · ' + q.url); continue; }
       let oficial = q.patron ? ((new RegExp(q.patron).exec(txt) || [])[1] || null) : leer(txt, q.fila, q.col || 0);
       if (oficial !== null && q.signo) oficial = q.signo + oficial;
+      if (oficial !== null && q.escala) oficial = Math.round(parseFloat(String(oficial).replace(',', '.')) * q.escala).toString().replace(/\B(?=(\d{3})+(?!\d))/g, '.');
       if (oficial === null) { filas.error.push(k + ': no encuentro la fila /' + q.fila + '/ en ' + q.url); continue; }
       if (q.div) {
         const den = leer(txt, q.div.fila, q.div.col || 0);

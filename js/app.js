@@ -134,13 +134,44 @@ function datosHTML(a){
     ids.map(function(id){ var c = cifra(id); return '<li><b>'+esc(c.v)+'</b><span>'+esc(c.u||'')+'</span><i class="'+(c.dir||c.est==='calculo'?'chk-ok':'chk-no')+'">'+(c.dir||c.est==='calculo'?'✓':'Pendiente')+'</i>'+
       '<button type="button" class="stretch" data-cifra="'+id+'" data-from="'+a.id+'" aria-label="'+esc(c.v+' '+(c.u||'')+'. Ver ficha')+'"></button></li>'; }).join('')+'</ul></div>';
 }
-var LEVELS = '<div class="levels"><div><b class="n">1</b><span><strong>Dato oficial</strong>, con enlace a la fuente primaria.</span></div><div><b class="n">2</b><span><strong>Estimación propia</strong>, con el método publicado.</span></div><div><b class="n">3</b><span><strong>Información atribuida</strong>, siempre con «según».</span></div></div>';
+var LEVELS = '<div class="levels"><div><b class="n">1</b><span><strong>Dato oficial</strong>, con enlace a la fuente primaria.</span></div><div><b class="n">2</b><span><strong>Oficial provisional</strong>: avances y escrutinios que aún pueden cambiar.</span></div><div><b class="n">3</b><span><strong>Cálculo de la redacción</strong>, con el método y los datos de partida a la vista.</span></div><div><b class="n">4</b><span><strong>Información atribuida</strong>, siempre con «según».</span></div></div>';
+/* Correcciones: salen solas de los apartados «## Corrección» de las noticias */
+function correccionesList(){
+  var out = [];
+  ARTICLES.forEach(function(a){
+    var i = a.body.indexOf('## Corrección'); if(i<0) return;
+    var txt = []; for(var j=i+1; j<a.body.length && a.body[j].indexOf('## ')!==0; j++) txt.push(plainC(a.body[j]));
+    out.push({a:a, t:txt.join(' ')});
+  });
+  return out;
+}
+function correccionesHTML(){
+  var l = correccionesList();
+  if(!l.length) return '<p>No hay correcciones registradas.</p>';
+  return '<p>Cuando nos equivocamos, lo corregimos en la noticia y lo contamos aquí, con fecha, hora y motivo.</p><ul class="srclist">'+l.map(function(c){ return '<li><span class="org">'+esc(c.a.kicker)+'</span><span><a href="#articulo/'+c.a.id+'">'+esc(c.a.title)+'</a><br><small>'+esc(c.t)+'</small></span></li>'; }).join('')+'</ul>';
+}
+function cifrasResumen(){
+  var ids = Object.keys(CIF).filter(function(k){ return k.charAt(0)!=='_'; });
+  var cot = ids.filter(function(k){ return CIF[k].dir; }).length, calc = ids.filter(function(k){ return CIF[k].est==='calculo'; }).length;
+  return {total:ids.length, cot:cot, calc:calc, pend:ids.length-cot-calc, fuentes:Object.keys(SRC).length, corr:correccionesList().length};
+}
+function metodoHTML(){
+  var r = cifrasResumen();
+  return '<p>En El Mentidero no te pedimos que nos creas: <strong>cada número se puede comprobar</strong> con un toque.</p>'+
+    '<div class="proof-mini"><div><b>'+r.total+'</b><span>cifras con ficha</span></div><div><b>'+r.cot+'</b><span>cotejadas en la fuente oficial</span></div><div><b>'+r.calc+'</b><span>cálculos propios con su método</span></div><div><b>'+r.pend+'</b><span>pendientes de cotejo, y lo decimos</span></div></div>'+
+    '<h3>1. Cada cifra, su ficha</h3><p>Toca cualquier número subrayado: verás qué mide, de qué periodo es, la fuente oficial con su enlace, si es definitivo o provisional y cuándo lo comprobamos.</p>'+
+    '<h3>2. Cotejo automático con la fuente</h3><p>Un programa descarga los documentos oficiales (SEPE, Seguridad Social, Ministerios…) y compara cada cifra con lo que publicamos. Si no coincide, se revisa y se corrige. Si sale un dato nuevo, nos avisa.</p>'+
+    '<h3>3. Cuatro tipos de dato, siempre a la vista</h3>'+LEVELS+
+    '<h3>4. Corregimos en público</h3>'+correccionesHTML()+
+    '<h3>5. Lo que nunca hacemos</h3><ul><li>Inventar citas, cifras o firmas.</li><li>Usar fotos sin licencia o generadas.</li><li>Tratar distinto a unos partidos que a otros.</li><li>Publicar sin fuente: si no está comprobado, no sale, o sale atribuido.</li></ul>';
+}
 var PAGES = {
   principios:{e:'El periódico',t:'Principios editoriales',h:'<ul><li><strong>Dato antes que relato.</strong> Cada cifra, con fuente y fecha.</li><li><strong>Información separada de opinión.</strong></li><li><strong>Mismo nivel de exigencia</strong> para todos los partidos.</li><li><strong>Correcciones visibles</strong>, con hora y motivo.</li><li><strong>Imágenes reales</strong>, nunca generadas o manipuladas.</li></ul>'},
   estilo:{e:'El periódico',t:'Libro de estilo y verificación',h:'<p>Cada dato se clasifica en tres niveles:</p>'+LEVELS},
   metodologia:{e:'Verificación',t:'Fuentes y metodología',h:LEVELS+'<h3>Fuentes de referencia</h3><ul class="srclist">'+srcItems(['interior','jec','ce','bde','ine','airef','hac','congreso'])+'</ul>'},
   redaccion:{e:'El periódico',t:'Redacción',h:'<p>Política, Congreso, Economía, Autonomías, Unidad de Datos y Vídeo. La Unidad de Datos revisa cada cifra antes de publicarla.</p>'},
-  correcciones:{e:'El periódico',t:'Fe de errores',h:'<p>No hay correcciones registradas en esta edición.</p>'},
+  correcciones:{e:'El periódico',t:'Fe de errores',h:correccionesHTML()},
+  metodo:{e:'El periódico',t:'Cómo trabajamos',h:metodoHTML()},
   legal:{e:'Legal',t:'Aviso legal',h:'<p>Titular: [Sociedad editora] · NIF: [pendiente] · Domicilio: [pendiente].</p>'},
   privacidad:{e:'Legal',t:'Privacidad',h:'<p><strong>Boletín.</strong> Usamos tu correo solo para enviarte el boletín. Puedes darte de baja en cualquier envío.</p><p><strong>Comentarios y propuestas.</strong> Guardamos el texto, la fecha y tu identificador de cuenta para moderarlo y publicarlo junto a tu nombre de perfil. Un comentario político puede revelar tu ideología: solo lo publicamos con tu consentimiento expreso, que puedes retirar pidiendo que lo borremos.</p><p>Responsable: [Sociedad editora] · Contacto de privacidad: [correo].</p>'},
   normas:{e:'Participación',t:'Normas de participación',h:'<ul><li><strong>Moderación previa.</strong> Ningún comentario se publica sin revisión.</li><li><strong>Respeto.</strong> No publicamos insultos, amenazas, discursos de odio ni ataques personales.</li><li><strong>Datos, no bulos.</strong> Si aportas una cifra, di de dónde sale.</li><li><strong>Nada de datos personales</strong> de terceros (teléfonos, direcciones, etc.).</li><li><strong>Denuncia</strong> lo que incumpla estas normas con el botón de cada comentario. Lo revisamos y, si procede, lo retiramos.</li><li>Tu comentario se publica con tu <strong>nombre de perfil</strong>. Puedes pedir que lo borremos en [correo].</li></ul>'},
@@ -220,6 +251,16 @@ function renderFeed(sec){
   }).join('');
   $('#stats').hidden = !h.stats;
   $('#grid').innerHTML = list.slice(1).map(cardHTML).join('');
+  var pr = $('#proof');
+  if(pr){
+    pr.hidden = sec!=='portada';
+    if(!pr.innerHTML){
+      var r = cifrasResumen();
+      var item = function(n, t){ return '<button type="button" class="proof-i" data-open="metodo"><b>'+n+'</b><span>'+t+'</span></button>'; };
+      pr.innerHTML = '<div class="proof-h"><span>Por qué fiarte de El Mentidero</span><button type="button" class="more" data-open="metodo">Cómo trabajamos →</button></div>'+
+        '<div class="proof-g">'+item(r.total,'cifras con ficha: toca cualquier número')+item(r.cot,'cotejadas con la fuente oficial')+item(r.calc,'cálculos propios con el método a la vista')+item(r.corr,(r.corr===1?'corrección publicada':'correcciones publicadas')+', con hora y motivo')+'</div>';
+    }
+  }
   $('#latest').hidden = list.length<2;
   var used = {}; list.forEach(function(a){ used[a.id] = 1; });
   $('#secrows').innerHTML = home ? ROWS.map(function(r){
@@ -298,8 +339,9 @@ function openArticle(id){
   openModal('<article class="reader">'+tag(a)+
     '<h2 class="reader-title" id="modalTitle">'+esc(a.title)+'</h2>'+
     '<p class="reader-dek">'+esc(a.dek)+'</p>'+
-    '<div class="reader-meta"><b>'+esc(a.by)+'</b><span>'+esc(a.time)+' · '+readMin(a)+' de lectura</span><button type="button" class="seal dark" data-seal="'+a.id+'" data-from="'+a.id+'">'+I.check+' '+esc(a.seal)+'</button></div>'+
+    '<div class="reader-meta"><b>'+esc(a.by)+'</b><span>'+(a.lugar ? esc(a.lugar)+' · ' : '')+esc(a.time)+(a.rev ? ' · Actualizado: '+esc(a.rev.replace(/ \d{4}/,'')) : '')+' · '+readMin(a)+' de lectura</span><button type="button" class="seal dark" data-seal="'+a.id+'" data-from="'+a.id+'">'+I.check+' '+esc(a.seal)+'</button></div>'+
     (a.fig ? '<figure>'+media(a)+'</figure>' : '<figure>'+ph(a.img,1280,a.alt,a.pos)+'<figcaption>'+esc(a.cap)+'<span class="credit"></span></figcaption></figure>')+
+    (a.claves && a.claves.length ? '<aside class="claves" aria-label="Lo esencial"><h4>Lo esencial</h4><ul>'+a.claves.map(function(c){ return '<li>'+esc(c)+'</li>'; }).join('')+'</ul></aside>' : '')+
     '<div class="reader-body">'+bodyHTML(a)+'</div>'+datosHTML(a)+
     '<div class="reader-src"><h4>Fuentes</h4><ul class="srclist">'+srcItems(a.src)+'</ul><div class="reader-actions"><button class="btn" type="button" data-copy="'+a.id+'">Copiar enlace</button></div></div>'+
     '<section class="talk" id="talk" data-art="'+a.id+'" aria-label="Comentarios"></section>'+
