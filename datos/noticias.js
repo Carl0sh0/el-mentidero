@@ -2,7 +2,7 @@
    Aquí van las noticias, fuentes, fotos y el directo. La página (index.html) solo los muestra.
    Cada foto lleva autor, licencia y enlace a su ficha original. */
 window.EL_MENTIDERO = {
-actualizado: "2026-12-02T12:58:44.530Z",
+actualizado: "2026-12-02T13:26:01.472Z",
 imagenes: {
   hemiciclo:{"f":"img/hemiciclo.jpg","autor":"Pool Moncloa/Fernando Calvo","licencia":"Attribution","url":"https://commons.wikimedia.org/wiki/File:Solemne_apertura_de_la_XIV_Legislatura_04.jpg"},
   cortes:{"f":"img/cortes.jpg","autor":"Luis García (Zaqarbal)","licencia":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_(Espa%C3%B1a)_17.jpg"},
@@ -73,6 +73,7 @@ fuentes: {
   pr_afil:{o:'Prensa',t:'El Español · La afiliación cae en noviembre en 11.035 personas',u:'https://www.elespanol.com/invertia/economia/empleo/20261202/afiliacion-cae-mes-noviembre-personas-destruccion-contratos-hosteleria/1003744479945_0.html'},
   pr_puig1:{o:'Prensa',t:'El Español · Puigdemont pide al PSOE abstenerse en la investidura de Feijóo',u:'https://www.elespanol.com/espana/politica/20261202/puigdemont-suma-pnv-pide-psoe-abstenerse-investidura-feijoo-vox-no-gobierno/1003744480134_0.html'},
   pr_puig2:{o:'Prensa',t:'Crónica Global · Puigdemont anima al PSOE a abstenerse',u:'https://cronicaglobal.elespanol.com/politica/20261202/puigdemont-anima-psoe-abstenerse-investidura-feijoo/1003742816956_0.html'},
+  inclusion:{o:'Inclusión',t:'Ministerio de Inclusión · Afiliación a la Seguridad Social, noviembre 2026',u:'https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/021226-afiliados-seguridad-social-noviembre.aspx'},
   pr_pens:{o:'Prensa',t:'Finect · Subida de las pensiones en 2027',u:'https://www.finect.com/usuario/davidcarmona/articulos/subida-pensiones-2027-ipc'}
 },
 
@@ -91,8 +92,8 @@ noticias: [
   ]},
 { id:'a-paro', sec:['economia','datos'], kicker:'Empleo', fig:{n:'2,42 M',l:'Parados · noviembre'},
   title:'El paro baja en 4.234 personas en noviembre, su menor descenso en seis años',
-  dek:'Hay 2.418.399 parados registrados. La afiliación cae en 11.035 personas por el fin de la temporada en la hostelería.',
-  by:'Unidad de Datos', time:'2 dic. 2026 · 13:50', seal:'Trabajo · Seguridad Social', src:['sepe','ss','pr_paro','pr_afil'],
+  dek:'Hay 2.418.399 parados registrados. La afiliación cae en 11.036 personas por el fin de la temporada en la hostelería.',
+  by:'Unidad de Datos', time:'2 dic. 2026 · 13:50', seal:'Trabajo · Seguridad Social', src:['sepe','inclusion','pr_paro','pr_afil'],
   body:[
    'El paro registrado en las oficinas de empleo bajó en noviembre en {{paro_var}} personas ({{paro_varpct}}), hasta {{paro_nov}}, según los datos publicados este miércoles por el Ministerio de Trabajo.',
    '- **{{paro_nov}}** parados registrados: {{paro_muj}} mujeres y {{paro_hom}} hombres.',
@@ -101,7 +102,9 @@ noticias: [
    '## Afiliación',
    'La Seguridad Social perdió {{afil_var}} afiliados de media, hasta {{afil_media}}, por el fin de la temporada en la hostelería, según El Español. Corregido el efecto de la estación, ganó {{afil_desest}}.',
    '## Ojo con las comparaciones',
-   'El paro registrado (SEPE) no es la tasa de paro de la EPA (INE), que mide otra cosa y se publica cada trimestre: fue del {{epa_tasa}} en el tercero.'
+   'El paro registrado (SEPE) no es la tasa de paro de la EPA (INE), que mide otra cosa y se publica cada trimestre: fue del {{epa_tasa}} en el tercero.',
+   '## Corrección',
+   '2 dic. 2026, 14:25. La afiliación bajó en 11.036 personas, según la nota oficial del Ministerio de Inclusión. Antes dábamos 11.035, la cifra publicada por la prensa. Lo detectó nuestro cotejo automático con la fuente oficial.'
   ]},
 { id:'a-29n', sec:['politica','congreso','datos'], kicker:'Elecciones 29-N', img:'debate', pos:'50% 40%',
   alt:'Abascal, Sánchez, Feijóo y Colau en el plató del debate', cap:'Abascal, Sánchez, Feijóo y Colau, antes del debate de Academia de Televisión (26 nov. 2026).',
@@ -487,16 +490,16 @@ cifras: {
   f_circ:{v:'40 de 52',u:'circunscripciones ganadas por el PP',q:'Circunscripciones en las que el PP fue primera fuerza, según Feijóo',per:'Elecciones generales del 29-N',src:'pr_feijoo',est:'atribuido',ok:'2026-12-01T16:35:00Z'},
   p_noes:{v:'100',u:'noes como máximo',q:'Votos en contra posibles si el PSOE se abstiene: los 350 escaños menos los 116 del PSOE y los 134 de PP y UPN-PP',per:'Investidura (segunda votación)',src:'interior',est:'calculo',m:'350 − 116 − 134. En la segunda votación basta con más síes que noes (art. 99 de la Constitución).',de:['esc_psoe','e_ppupn'],ok:'2026-12-02T12:55:00Z'},
   cortes:{v:'23 dic.',u:'sesión constitutiva de las Cortes',q:'Fecha en la que se constituyen el Congreso y el Senado, a las 10.00',per:'XVI legislatura',src:'congreso',est:'oficial',ok:'2026-12-01'},
-  paro_nov:{v:'2.418.399',u:'parados registrados',q:'Personas inscritas como paradas en las oficinas públicas de empleo, último día del mes',src:'sepe',est:'oficial',per:'Noviembre de 2026',via:['pr_paro'],ok:'2026-12-02T12:50:00Z'},
-  paro_var:{v:'−4.234',u:'parados respecto a octubre',q:'Variación mensual del paro registrado',src:'sepe',est:'oficial',per:'Noviembre de 2026',via:['pr_paro'],ok:'2026-12-02T12:50:00Z'},
-  paro_varpct:{v:'−0,2 %',u:'respecto a octubre',q:'Variación mensual del paro registrado, en porcentaje',src:'sepe',est:'oficial',per:'Noviembre de 2026',via:['pr_paro'],ok:'2026-12-02T12:50:00Z'},
-  paro_muj:{v:'1.444.681',u:'mujeres en paro registrado',q:'Paro registrado de mujeres',src:'sepe',est:'oficial',per:'Noviembre de 2026',via:['pr_paro'],ok:'2026-12-02T12:50:00Z'},
-  paro_hom:{v:'973.718',u:'hombres en paro registrado',q:'Paro registrado de hombres',src:'sepe',est:'oficial',per:'Noviembre de 2026',via:['pr_paro'],ok:'2026-12-02T12:50:00Z'},
-  contratos:{v:'1.382.956',u:'contratos registrados',q:'Contratos de trabajo comunicados a los servicios públicos de empleo en el mes',src:'sepe',est:'oficial',per:'Noviembre de 2026',via:['pr_paro'],ok:'2026-12-02T12:50:00Z'},
-  contratos_ind:{v:'41,21 %',u:'de los contratos, indefinidos',q:'Peso de los contratos indefinidos sobre el total del mes',src:'sepe',est:'oficial',per:'Noviembre de 2026',via:['pr_paro'],ok:'2026-12-02T12:50:00Z'},
-  afil_media:{v:'22.613.129',u:'afiliados de media',q:'Afiliación media a la Seguridad Social en el mes',src:'ss',est:'oficial',per:'Noviembre de 2026',via:['pr_afil'],ok:'2026-12-02T12:50:00Z'},
-  afil_var:{v:'−11.035',u:'afiliados respecto a octubre',q:'Variación mensual de la afiliación media',src:'ss',est:'oficial',per:'Noviembre de 2026',via:['pr_afil'],ok:'2026-12-02T12:50:00Z'},
-  afil_desest:{v:'+48.106',u:'afiliados, sin el efecto estacional',q:'Variación mensual de la afiliación corregida de estacionalidad',src:'ss',est:'oficial',per:'Noviembre de 2026',via:['pr_afil'],ok:'2026-12-02T12:50:00Z'},
+  paro_nov:{v:'2.418.399',u:'parados registrados',q:'Personas inscritas como paradas en las oficinas públicas de empleo, último día del mes',src:'sepe',est:'oficial',per:'Noviembre de 2026',via:['pr_paro'],dir:1,ok:'2026-12-02T13:25:09Z',cot:{url:'https://www.sepe.es/SiteSepe/contenidos/que_es_el_sepe/estadisticas/datos_avance/pdf/empleo/parosexedasect.pdf',periodo:'NOVIEMBRE DE 2026',fila:'^AMBOS SEXOS',col:0}},
+  paro_var:{v:'−4.234',u:'parados respecto a octubre',q:'Variación mensual del paro registrado',src:'sepe',est:'oficial',per:'Noviembre de 2026',via:['pr_paro'],dir:1,ok:'2026-12-02T13:25:09Z',cot:{url:'https://www.sepe.es/SiteSepe/contenidos/que_es_el_sepe/estadisticas/datos_avance/pdf/empleo/parosexedasect.pdf',periodo:'NOVIEMBRE DE 2026',fila:'^AMBOS SEXOS',col:1}},
+  paro_varpct:{v:'−0,17 %',u:'respecto a octubre',q:'Variación mensual del paro registrado, en porcentaje',src:'sepe',est:'oficial',per:'Noviembre de 2026',via:['pr_paro'],dir:1,ok:'2026-12-02T13:25:09Z',cot:{url:'https://www.sepe.es/SiteSepe/contenidos/que_es_el_sepe/estadisticas/datos_avance/pdf/empleo/parosexedasect.pdf',periodo:'NOVIEMBRE DE 2026',fila:'^AMBOS SEXOS',col:2}},
+  paro_muj:{v:'1.444.681',u:'mujeres en paro registrado',q:'Paro registrado de mujeres',src:'sepe',est:'oficial',per:'Noviembre de 2026',via:['pr_paro'],dir:1,ok:'2026-12-02T13:25:09Z',cot:{url:'https://www.sepe.es/SiteSepe/contenidos/que_es_el_sepe/estadisticas/datos_avance/pdf/empleo/parosexedasect.pdf',periodo:'NOVIEMBRE DE 2026',fila:'^MUJER',col:0}},
+  paro_hom:{v:'973.718',u:'hombres en paro registrado',q:'Paro registrado de hombres',src:'sepe',est:'oficial',per:'Noviembre de 2026',via:['pr_paro'],dir:1,ok:'2026-12-02T13:25:09Z',cot:{url:'https://www.sepe.es/SiteSepe/contenidos/que_es_el_sepe/estadisticas/datos_avance/pdf/empleo/parosexedasect.pdf',periodo:'NOVIEMBRE DE 2026',fila:'^HOMBRE',col:0}},
+  contratos:{v:'1.382.956',u:'contratos registrados',q:'Contratos de trabajo comunicados a los servicios públicos de empleo en el mes',src:'sepe',est:'oficial',per:'Noviembre de 2026',via:['pr_paro'],dir:1,ok:'2026-12-02T13:25:09Z',cot:{url:'https://www.sepe.es/SiteSepe/contenidos/que_es_el_sepe/estadisticas/datos_avance/pdf/contratos/evolconindef_temp.pdf',periodo:'NOVIEMBRE 2026',fila:'^TOTAL CONTRATOS [0-9]',col:0}},
+  contratos_ind:{v:'41,21 %',u:'de los contratos, indefinidos',q:'Peso de los contratos indefinidos sobre el total del mes',src:'sepe',est:'oficial',per:'Noviembre de 2026',via:['pr_paro'],dir:1,ok:'2026-12-02T13:25:09Z',cot:{url:'https://www.sepe.es/SiteSepe/contenidos/que_es_el_sepe/estadisticas/datos_avance/pdf/contratos/evolconindef_temp.pdf',periodo:'NOVIEMBRE 2026',fila:'^TOTAL CONTRATOS INDEFINIDOS',col:0,div:{fila:'^TOTAL CONTRATOS [0-9]',col:0},dec:2}},
+  afil_media:{v:'22.613.129',u:'afiliados de media',q:'Afiliación media a la Seguridad Social en el mes',src:'inclusion',est:'oficial',per:'Noviembre de 2026',via:['pr_afil'],dir:1,ok:'2026-12-02T13:25:09Z',cot:{url:'https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/021226-afiliados-seguridad-social-noviembre.aspx',periodo:'en noviembre',patron:'registrado ([0-9.]+) ocupados de media'}},
+  afil_var:{v:'−11.036',u:'afiliados respecto a octubre',q:'Variación mensual de la afiliación media',src:'inclusion',est:'oficial',per:'Noviembre de 2026',via:['pr_afil'],dir:1,ok:'2026-12-02T13:25:09Z',cot:{url:'https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/021226-afiliados-seguridad-social-noviembre.aspx',periodo:'en noviembre',patron:'es de menos ([0-9.]+) afiliados',signo:'-'}},
+  afil_desest:{v:'+48.106',u:'afiliados, sin el efecto estacional',q:'Variación mensual de la afiliación corregida de estacionalidad',src:'inclusion',est:'oficial',per:'Noviembre de 2026',via:['pr_afil'],dir:1,ok:'2026-12-02T13:25:09Z',cot:{url:'https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/inclusion/Paginas/2026/021226-afiliados-seguridad-social-noviembre.aspx',periodo:'en noviembre',patron:'de sumar ([0-9.]+) este mes',signo:'+'}},
   epa_ocup:{v:'22.852.600',u:'ocupados',q:'Personas con empleo según la Encuesta de Población Activa',src:'epa',est:'oficial',per:'Tercer trimestre de 2026',ok:'2026-12-01'},
   epa_ocup_var:{v:'465.500',u:'ocupados más que hace un año',q:'Variación interanual de los ocupados (EPA)',src:'epa',est:'oficial',per:'Tercer trimestre de 2026',ok:'2026-12-01'},
   epa_tasa:{v:'10,18 %',u:'tasa de paro (EPA)',q:'Parados sobre la población activa, según la Encuesta de Población Activa. No es el paro registrado',src:'epa',est:'oficial',per:'Tercer trimestre de 2026',ok:'2026-12-01'},
@@ -556,7 +559,7 @@ ultimaHora: [
 
 minuto: [
   {d:'2 dic. 2026',t:'13:55',k:'Investidura',x:'Puigdemont se suma al PNV y pide la abstención del PSOE',a:'a-puigdemont'},
-  {d:'2 dic. 2026',t:'13:50',k:'Empleo',x:'El paro baja en 4.234 personas; la afiliación cae en 11.035',a:'a-paro'},
+  {d:'2 dic. 2026',t:'13:50',k:'Empleo',x:'El paro baja en 4.234 personas; la afiliación cae en 11.036',a:'a-paro'},
   {d:'1 dic. 2026',t:'22:50',k:'Investidura',x:'Vox admite contactos con el PP, pero niega que haya negociación',a:'a-pacto'},
   {d:'1 dic. 2026',t:'20:15',k:'PSOE',x:'Ferraz propone a Armengol para presidir la gestora',a:'a-gestora'},
   {d:'1 dic. 2026',t:'17:35',k:'PP',x:'Feijóo pide «lealtad» al Gobierno en funciones y promete estabilidad',a:'a-feijoo'}
