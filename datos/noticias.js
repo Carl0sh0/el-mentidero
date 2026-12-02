@@ -499,11 +499,11 @@ ultimaHora: [
 ],
 
 minuto: [
-  {t:'13:55',k:'Investidura',x:'Puigdemont se suma al PNV y pide la abstención del PSOE',a:'a-puigdemont'},
-  {t:'13:50',k:'Empleo',x:'El paro baja en 4.234 personas; la afiliación cae en 11.035',a:'a-paro'},
-  {t:'22:50',k:'Investidura',x:'Vox admite contactos con el PP, pero niega que haya negociación',a:'a-pacto'},
-  {t:'20:15',k:'PSOE',x:'Ferraz propone a Armengol para presidir la gestora',a:'a-gestora'},
-  {t:'17:35',k:'PP',x:'Feijóo pide «lealtad» al Gobierno en funciones y promete estabilidad',a:'a-feijoo'}
+  {d:'2 dic. 2026',t:'13:55',k:'Investidura',x:'Puigdemont se suma al PNV y pide la abstención del PSOE',a:'a-puigdemont'},
+  {d:'2 dic. 2026',t:'13:50',k:'Empleo',x:'El paro baja en 4.234 personas; la afiliación cae en 11.035',a:'a-paro'},
+  {d:'1 dic. 2026',t:'22:50',k:'Investidura',x:'Vox admite contactos con el PP, pero niega que haya negociación',a:'a-pacto'},
+  {d:'1 dic. 2026',t:'20:15',k:'PSOE',x:'Ferraz propone a Armengol para presidir la gestora',a:'a-gestora'},
+  {d:'1 dic. 2026',t:'17:35',k:'PP',x:'Feijóo pide «lealtad» al Gobierno en funciones y promete estabilidad',a:'a-feijoo'}
 ],
 
 agenda: [
