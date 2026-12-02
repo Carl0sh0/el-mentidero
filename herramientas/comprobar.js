@@ -6,7 +6,7 @@ const fs = require('fs'), path = require('path');
 const ROOT = path.join(__dirname, '..');
 global.window = {};
 eval(fs.readFileSync(path.join(ROOT, 'datos', 'noticias.js'), 'utf8'));
-const D = window.EL_MENTIDERO, html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+const D = window.EL_MENTIDERO, html = ['index.html', 'js/app.js'].map(f => fs.readFileSync(path.join(ROOT, f), 'utf8')).join('\n');
 const P = []; const ok = (c, m) => { if (!c) P.push(m); };
 const SECCIONES = ['politica', 'congreso', 'economia', 'autonomias', 'datos'];
 const byId = {};
